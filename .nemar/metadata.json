@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "EEG-fNIRS Dataset for Visual Imagery (fNIRS part)",
-  "description": "This dataset provides functional near-infrared spectroscopy (fNIRS) recordings from 23 participants performing a visual imagery task, in which they imagined three images: a dog, a cup, and the letter 'A'. Data were acquired with a Hitachi ETG system (22 channels, 695/830 nm, 10 Hz) and converted to BIDS-NIRS (SNIRF) format. A simultaneous EEG recording exists in the original release, but this copy contains only the fNIRS part.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a Hitachi ETG system using a 3x5 probe holder, with 22 channels at two nominal wavelengths (695 and 830 nm) sampled at 10 Hz. Participants performed visual imagery of a dog, a cup, and the letter 'A'. Event markers were converted to events.tsv, and raw light-intensity values were stored unchanged as CW amplitude channels.",
+  "title": "EEG and fNIRS during visual image viewing (Li 2026)",
+  "description": "Simultaneous EEG and fNIRS recordings from 23 participants performing a visual imagery task, in which they imagined three images: a dog, a cup, and the letter \"A\". EEG was acquired with a 32-electrode BioSemi ActiveTwo system, and fNIRS with a Hitachi ETG continuous-wave system (22 channels, 695/830 nm). This copy is a BIDS-NIRS (SNIRF) conversion of the fNIRS recordings from the original figshare release.",
+  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system using 32 electrodes placed according to the 10-20 system. fNIRS was recorded with a Hitachi ETG continuous-wave system (22 channels, wavelengths 695/830 nm, 10 Hz sampling) during a visual imagery task in which participants imagined a dog, a cup, or the letter A.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,10 +18,16 @@
   },
   "keywords": [
     {
+      "term": "EEG"
+    },
+    {
       "term": "fNIRS"
     },
     {
       "term": "visual imagery"
+    },
+    {
+      "term": "brain-computer interface"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -29,15 +35,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "Imagination",
+      "term": "Electroencephalography",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007092"
-    },
-    {
-      "term": "brain-computer interface"
-    },
-    {
-      "term": "EEG-fNIRS"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -63,12 +63,20 @@
     "nirs"
   ],
   "sizes": [
-    "289 MB (93 files)"
+    "9.37 GB (237 files)"
   ],
   "formats": [
+    ".7z",
+    ".fif",
     ".json",
+    ".md",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt",
+    ".zip"
   ],
-  "source_hash": "98ba0dfa96591f54094c8632b4a58764f8735db8f0fee1b608d8facd3a489558"
+  "source_hash": "da16f20a5f5960107fd7c17e444ee54e006fa2f51b9ba4ac4520004e3fd94224"
 }
