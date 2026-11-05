@@ -1,4 +1,4 @@
-# EEG-fNIRS Dataset for Visual Imagery (fNIRS part)
+# EEG and fNIRS during visual image viewing (Li 2026)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
@@ -62,3 +62,10 @@ Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 
 - the sub<N>.7z/<n>.mat files are EEG (EEGLAB struct, 32 channels) and are excluded; header Name/ID fields are not copied.
 - the release's own dataset_description.json states License CC0 while the figshare record states CC-BY-4.0; the repository licence is used.
 - probe holder 'Mode: 3x5' (source fnirs.json); no optode coordinates are provided.
+
+## Source data, code and quality checks (version 1.0.2)
+
+- sourcedata/figshare_30958199/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK (raw (note): 9% of channels have non-positive samples, 7% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)); channel layout CONSISTENT, 1 outlier recordings.

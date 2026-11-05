@@ -1,0 +1,59 @@
+{
+ "reader": "table",
+ "include_regex": "/fnirs/sub-\\d+_ses-\\d+_task-VI_run-\\d+_fnirs\\.csv$",
+ "exclude_regex": "\\.mat$",
+ "table": {
+  "kind": "csv",
+  "sep": ",",
+  "skiprows": 40,
+  "header": true,
+  "time_col": null,
+  "fs": 10.0,
+  "fs_source": "file header 'Sampling Period[s],0.1' (census fs_src 'header: Sampling Period[s],0.1')",
+  "columns": "^CH\\d+\\(\\d+(\\.\\d+)?\\)$",
+  "kind_map": {
+   "raw:695": "^CH\\d+\\([67]\\d\\d(\\.\\d+)?\\)$",
+   "raw:830": "^CH\\d+\\(8\\d\\d(\\.\\d+)?\\)$"
+  },
+  "channel_regex": "^CH(\\d+)\\(",
+  "marker_col": "Mark"
+ },
+ "task": "VI",
+ "name": "EEG-fNIRS Dataset for Visual Imagery (fNIRS part)",
+ "authors": [
+  "Li Zhengshaung",
+  "Liu Yao",
+  "Gao Jing'ao",
+  "Huang Kaixin",
+  "Wang fan",
+  "Zhao Lei",
+  "Li Tianwen",
+  "Fu Yunfa"
+ ],
+ "participants_csv": {
+  "path": "participants.tsv",
+  "id_col": "participant_id",
+  "id_regex": "sub-(\\d+)",
+  "cols": {
+   "gender": "sex",
+   "age      hand": "age"
+  }
+ },
+ "participants_note": [
+  "The source participants.tsv header joins 'age' and 'hand' with spaces while rows carry four fields; handedness (4th field) is not carried over."
+ ],
+ "table_note": "Hitachi ETG continuous-mode CSV export (header block, 'Data' line, then 'Probe1' sample-index column and CH<k>(<wavelength>) raw-intensity columns, 22 channels x 2 wavelengths, Wave[nm] 695/830).",
+ "known_gaps": [
+  "skiprows 40 counted on the inspected header block (Header ... Exception Ch, 6 blank lines, 'Data'); a file with a different header length fails loudly (no CH columns selected)",
+  "per-channel measured wavelengths (e.g. 700.6-704.6 / 826.5-827.3 nm) are mapped to the nominal 695/830 nm stated in 'Wave[nm]'",
+  "signal unit not stated -> n/a; trailing Hitachi columns Mark (-> events, non-zero codes), Time (clock string), BodyMovement, RemovalMark, PreScan; only Mark is used (column names read from the run-1 file of sub-21, the inspection row was truncated)",
+  "the sub<N>.7z/<n>.mat files are EEG (EEGLAB struct, 32 channels) and are excluded; header Name/ID fields are not copied",
+  "the release's own dataset_description.json states License CC0 while the figshare record states CC-BY-4.0; the repository licence is used",
+  "probe holder 'Mode: 3x5' (source fnirs.json); no optode coordinates are provided"
+ ],
+ "signal_type": "raw CW light intensity of the Hitachi export (SNIRF dataType 1; nominal wavelengths 695/830 nm, 'Wave[nm]'); signal unit not stated (n/a). The census value 'units: V; uV' comes from the release's EEG sidecars and does not apply to the fNIRS files.",
+ "known_issues": [
+  "Raw light intensity as released contains zero or negative samples in 39 of 92 runs (95 of 4048 channel recordings; 1.5% of all samples). Light intensity is positive, so these are dark or disconnected channels, or values from which the device or export subtracted an offset; the release does not say which. The values are kept as released, so a logarithmic optical-density conversion is undefined for these samples"
+ ],
+ "known_issues_evidence": "lane 9 U (5 Nov 2026): QC (R6/qc/units/figshare_30958199.json) raw NOTE, '>1% non-positive samples'; full scan of the converted SNIRF files (l9/U/scan_raw.py; SNIRF copied/converted without rescaling): 522881 negative and 55 zero samples of 35571580, 95 channel recordings with any non-positive sample, 55 with more than half; no source document states a dark-offset subtraction or another scale, so no relabel"
+}
