@@ -1,0 +1,69 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Li Zhengshaung": {},
+    "Liu Yao": {},
+    "Gao Jing'ao": {},
+    "Huang Kaixin": {},
+    "Wang fan": {},
+    "Zhao Lei": {},
+    "Li Tianwen": {},
+    "Fu Yunfa": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.30958199.v4",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000789",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000789",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "EEG-fNIRS Dataset for Visual Imagery (fNIRS part)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "289 MB (93 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 23 participants performing a visual imagery task, imagining three images: a dog, a cup, and the letter 'A'. It is the fNIRS part of a simultaneous EEG-fNIRS release. The data are continuous-wave raw light-intensity recordings (695/830 nm, 22 channels, 10 Hz) from a Hitachi ETG system, converted to BIDS-NIRS (SNIRF).",
+  "methods_description": "Hitachi ETG continuous-wave fNIRS recorded at 10 Hz with 22 channels at two wavelengths (695 and 830 nm) using a 3x5 probe holder. Participants performed visual imagery of a dog, a cup and the letter 'A'. The original export tables were converted to SNIRF without filtering or resampling, and stimulus markers became events.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "visual imagery"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "EEG-fNIRS"
+    }
+  ],
+  "source_hash": "4533f1a1c6ee13b256abf8fa227914effb076ec8db66200d52f90a84ba5430c8"
+}
