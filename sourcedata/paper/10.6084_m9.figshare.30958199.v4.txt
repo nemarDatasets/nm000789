@@ -1,0 +1,80 @@
+# Plain text of the repository record: Zhengshuang Li (first author) (2026). EEG-fNIRS视觉影像数据集. https://doi.org/10.6084/m9.figshare.30958199.v4
+# Source of this copy: https://api.datacite.org/dois/10.6084%2Fm9.figshare.30958199.v4 (4), retrieved 2026-11-08T15:27:25Z; source sha256 1e6a5a8ca4d7554b598feb65ded396b584d7e741ae2cebd578a369221081f4ba.
+# Licence of this copy: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
+# Converted to plain text by the facts lane (html). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
+
+## record
+
+Title: EEG-fNIRS视觉影像数据集
+
+Creators: Zhengshuang Li
+
+Publisher: figshare; publication year 2026; DOI 10.6084/m9.figshare.30958199.v4; version 4
+
+## record > rights
+
+Rights: Creative Commons Attribution 4.0 International https://creativecommons.org/licenses/by/4.0/legalcode
+
+## record > description (Abstract)
+
+数据集描述 该数据集包含23名参与者的脑电图和fNIRS数据。该任务是视觉意象，参与者需想象三种不同的图像：狗、杯子和字母“A”。实验过程中，参与者被要求对每张展示的图像进行视觉意象反应。 ###EEG 设备：使用BioSemi ActiveTwo系统收集脑电图数据。 电极配置：根据国际10-20系统放置了32个电极。电极的位置和名称如下： 火力障碍，火力1，火力2，火车，火车3，火车4，火车7，火车8，火车电车，火山车3，火车4，火车火车7，火车火车7，火车火车7，火车火车，火车3，火车4，火车火车，火车3，火车3，火车7，火车火车，火车火车4，火车车，火车3，火车车手7，火车车手，火车车3，火车车手，火车车4，火车车，水火车，水火车，水车，水火车，水车，水 电极名称可以映射到默认的BioSemi命名方案。具体布局请参阅BioSemi文档：BioSemi布局以及BioSemi头顶帽. Sampling Rate: 1000Hz Reference Electrode: CPz Ground Electrode: Fpz Data Type: EEG signals are measured in microvolts (μV), with "good" quality labels indicating high-quality data. ###fNIRS Device: fNIRS data were collected using the ETG-one system. Optode Configuration: The system is equipped with 8 light sources and 7 detectors to measure the absorption of light by the brain. Acquisition Method: Continuous Wave (CW) method for data collection. ###Stimulus Images The participants viewed three different images during the task: a dog, a cup, and the letter "A". Each image was presented 10 times in each run of the visual imagery task, where participants were required to imagine the corresponding object. Data Collection Details Stimulus System: Stimulus presentation was controlled using E-Prime software. Experimental Conditions: Each participant went through multiple trials, with each trial presenting one of the three images. Participants were asked to perform mental imagery based on the image presented. Stimulus Mode: Each stimulus (dog, cup, and letter A) was presented as an image to the participants. These data are intended for analyzing the collaborative effect of EEG and fNIRS signals during a visual imagery task, particularly exploring the synergistic use of fNIRS and EEG data in brain function research. ###License This dataset and accompanying code are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).You are free to share and adapt the material for any purpose, even commercially, provided that appropriate credit is given. For full license details, please see: https://creativecommons.org/licenses/by/4.0/
+
+## record > related identifiers
+
+IsIdenticalTo DOI 10.6084/m9.figshare.30958199
+
+## record > subjects
+
+Subject: Cognitive and computational psychology not elsewhere classified
+
+## attached document README.txt > README.txt
+
+Dataset Description
+
+This dataset contains EEG and fNIRS data from 23 participants. The task is visual imagery, where participants are asked to imagine three different images: a dog, a cup, and the letter "A". During the experiment, participants were asked to perform visual imagery in response to each image presented.
+
+###EEG
+
+Device: EEG data were collected using the BioSemi ActiveTwo system.
+
+Electrode Configuration: 32 electrodes were placed according to the international 10-20 system. The electrode locations and names are as follows:
+
+Fpz, Fp1, Fp2, Fz, F3, F4, F7, F8, FCz, FC3, FC4, FT7, FT8, Cz, C3, C4, T7, T8, CP3, CP4, TP7, TP8, Pz, P3, P4, P7, P8, PO3, PO4, Oz, O1, O2
+
+The electrode names can be mapped to the default BioSemi naming scheme. Please refer to the BioSemi documentation for the exact layout: BioSemi Layout and BioSemi Headcap .
+
+Sampling Rate: 1000Hz
+
+Reference Electrode: CPz
+
+Ground Electrode: Fpz
+
+Data Type: EEG signals are measured in microvolts (μV), with "good" quality labels indicating high-quality data.
+
+###fNIRS
+
+Device: fNIRS data were collected using the ETG-one system.
+
+Optode Configuration: The system is equipped with 8 light sources and 7 detectors to measure the absorption of light by the brain.
+
+Acquisition Method: Continuous Wave (CW) method for data collection.
+
+###Stimulus Images
+
+The participants viewed three different images during the task: a dog, a cup, and the letter "A". Each image was presented 10 times in each run of the visual imagery task, where participants were required to imagine the corresponding object.
+
+Data Collection Details
+
+Stimulus System: Stimulus presentation was controlled using E-Prime software.
+
+Experimental Conditions: Each participant went through multiple trials, with each trial presenting one of the three images. Participants were asked to perform mental imagery based on the image presented.
+
+Stimulus Mode: Each stimulus (dog, cup, and letter A) was presented as an image to the participants.
+
+These data are intended for analyzing the collaborative effect of EEG and fNIRS signals during a visual imagery task, particularly exploring the synergistic use of fNIRS and EEG data in brain function research.
+
+###License
+
+This dataset and accompanying code are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). You are free to share and adapt the material for any purpose, even commercially, provided that appropriate credit is given.
+
+For full license details, please see: https://creativecommons.org/licenses/by/4.0/

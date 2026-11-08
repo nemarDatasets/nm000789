@@ -42,6 +42,8 @@ Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 
 ## Known issues
 
 - Raw light intensity as released contains zero or negative samples in 39 of 92 runs (95 of 4048 channel recordings; 1.5% of all samples). Light intensity is positive, so these are dark or disconnected channels, or values from which the device or export subtracted an offset; the release does not say which. The values are kept as released, so a logarithmic optical-density conversion is undefined for these samples.
+- Paper/report check, placement.n_sources: the repository record states 8 (doi:10.6084/m9.figshare.30958199.v4, record > description (Abstract), paragraph 4); the deposited data show 22. The data were kept as released (raw data are the reference).
+- Paper/report check, placement.n_detectors: the repository record states 7 (doi:10.6084/m9.figshare.30958199.v4, record > description (Abstract), paragraph 4); the deposited data show 22. The data were kept as released (raw data are the reference).
 
 ## Optode positions
 
@@ -77,3 +79,13 @@ Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK (raw (note): 9% of channels have non-positive samples, 7% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)); channel layout CONSISTENT, 1 outlier recordings.
+
+## Paper and verification
+
+- Repository record: Zhengshuang Li (first author) (2026). EEG-fNIRS视觉影像数据集. https://doi.org/10.6084/m9.figshare.30958199.v4
+- Association with this dataset: no-paper (data statement: figshare record + attached README.txt of this release / deposit ReferencesAndLinks doi:10.6084/m9.figshare.30958199.v4; N: 23 participants / deposit Current exact main: 23 subjects; nirs92, eeg92; task: visual imagery of a dog, a cup and the letter A / deposit Current tasks {"VI": 92}; device: 'ETG-one system', 8 light sources and 7 detectors, CW / deposit Current NIRS metadata: {"Manufacturer": null, "ManufacturersModelName": null, "SamplingF [...]; authors: Zhengshuang Li (figshare creator) / deposit Authors: Li Zhengshaung; Liu Yao; ... Fu Yunfa).
+- Checked against this deposit at commit 69ffb5516a10 (facts-lane match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- Copy in this deposit: sourcedata/paper/10.6084_m9.figshare.30958199.v4.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
+- Agrees (1): participants.n (23).
+- Filled in from the repository record (1): ManufacturersModelName = ETG-one in *_nirs.json (92 files) (doi:10.6084/m9.figshare.30958199.v4, record > description (Abstract), paragraph 4; note: model name as written in the README; manufacturer not named).
+- Disagrees (2): placement.n_sources: deposit 22, repository record 8; placement.n_detectors: deposit 22, repository record 7. The data were kept; see Known issues.

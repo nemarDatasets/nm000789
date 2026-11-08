@@ -1,3 +1,9 @@
+1.0.4
+  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 69ffb5516a10; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
+  - sourcedata/paper/ added: 10.6084_m9.figshare.30958199.v4.txt, LICENSE.txt (CC-BY).
+  - *_nirs.json: ManufacturersModelName added to 92 sidecar files (descriptive fields stated by the repository record); no value from the data changed.
+  - README Known issues: 2 disagreement(s) between the repository record and the data recorded; the data were kept.
+
 1.0.3
   - Added EEG: 92 BioSemi BDF recordings (23 subjects, one per fNIRS run) under sub-*/ses-01/eeg/, copied from the per-subject archives with anonymised BDF headers; events from the release's EEG events.tsv (checked against the Status triggers); code/modalities/ (converter and per-run report); README section 'EEG (added to this copy)'; dataset_description GeneratedBy entry for the conversion.
 1.0.2
