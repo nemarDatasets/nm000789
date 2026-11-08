@@ -1,3 +1,5 @@
+1.0.3
+  - Added EEG: 92 BioSemi BDF recordings (23 subjects, one per fNIRS run) under sub-*/ses-01/eeg/, copied from the per-subject archives with anonymised BDF headers; events from the release's EEG events.tsv (checked against the Status triggers); code/modalities/ (converter and per-run report); README section 'EEG (added to this copy)'; dataset_description GeneratedBy entry for the conversion.
 1.0.2
   - sourcedata/ added: the original release files exactly as downloaded (148 files, 9,753,295,183 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot ca02b73ce3, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.

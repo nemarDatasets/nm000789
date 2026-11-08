@@ -1,0 +1,5176 @@
+{
+ "modality": "EEG",
+ "date_policy": "unknown",
+ "line_noise_decision": null,
+ "skipped": [],
+ "summary": {
+  "n": 92,
+  "subjects": 23,
+  "sync": {
+   "partial": 26,
+   "shared": 62,
+   "none": 4
+  },
+  "types": {
+   "eeg": 2944,
+   "stim": 92
+  },
+  "hours": 23.545,
+  "eeg_median_abs_uV_range": [
+   1471.183,
+   23605.052
+  ],
+  "eeg_median_abs_dev_uV_range": [
+   17.646,
+   325.019
+  ],
+  "eeg_median_abs_diff_uV_range": [
+   0.0,
+   24.118
+  ],
+  "copies_equal": 92,
+  "sfreqs": [
+   1000.0
+  ]
+ },
+ "items": [
+  {
+   "sub": "01",
+   "ses": "01",
+   "task": "VI",
+   "run": "1",
+   "n_events": 30,
+   "duration_s": 881.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 4155.573,
+     "p5_uV": -13270.134,
+     "p95_uV": 6706.176,
+     "median_abs_dev_uV": 173.482,
+     "median_abs_diff_uV": 1.033
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 52.56,
+     "ratio_60": 0.91
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 23,
+    "offset_s": 170.149,
+    "drift_ppm": -69.3,
+    "fit_offset_s": 170.1681,
+    "resid_ms_median": 23.76,
+    "resid_ms_max": 58.31,
+    "verdict": "partial"
+   },
+   "files": [
+    "sub-01_ses-01_task-VI_run-1_channels.tsv",
+    "sub-01_ses-01_task-VI_run-1_eeg.bdf",
+    "sub-01_ses-01_task-VI_run-1_eeg.json",
+    "sub-01_ses-01_task-VI_run-1_events.json",
+    "sub-01_ses-01_task-VI_run-1_events.tsv"
+   ],
+   "source": "sub-01.zip!sub-01/ses-01/eeg/sub-01_ses-01_task-VI_run-1_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 881000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "01",
+   "ses": "01",
+   "task": "VI",
+   "run": "2",
+   "n_events": 30,
+   "duration_s": 878.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 6414.511,
+     "p5_uV": -13246.738,
+     "p95_uV": 6208.515,
+     "median_abs_dev_uV": 57.221,
+     "median_abs_diff_uV": 0.0
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 1.38,
+     "ratio_60": 0.7
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": -16.849,
+    "drift_ppm": -41.6,
+    "fit_offset_s": -16.8344,
+    "resid_ms_median": 19.58,
+    "resid_ms_max": 52.47,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-01_ses-01_task-VI_run-2_channels.tsv",
+    "sub-01_ses-01_task-VI_run-2_eeg.bdf",
+    "sub-01_ses-01_task-VI_run-2_eeg.json",
+    "sub-01_ses-01_task-VI_run-2_events.json",
+    "sub-01_ses-01_task-VI_run-2_events.tsv"
+   ],
+   "source": "sub-01.zip!sub-01/ses-01/eeg/sub-01_ses-01_task-VI_run-2_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 878000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "01",
+   "ses": "01",
+   "task": "VI",
+   "run": "3",
+   "n_events": 30,
+   "duration_s": 863.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 6076.905,
+     "p5_uV": -13155.184,
+     "p95_uV": 7089.723,
+     "median_abs_dev_uV": 57.221,
+     "median_abs_diff_uV": 0.0
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 5.43,
+     "ratio_60": 1.0
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": -6.0215,
+    "drift_ppm": -9.0,
+    "fit_offset_s": -6.0218,
+    "resid_ms_median": 22.16,
+    "resid_ms_max": 63.26,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-01_ses-01_task-VI_run-3_channels.tsv",
+    "sub-01_ses-01_task-VI_run-3_eeg.bdf",
+    "sub-01_ses-01_task-VI_run-3_eeg.json",
+    "sub-01_ses-01_task-VI_run-3_events.json",
+    "sub-01_ses-01_task-VI_run-3_events.tsv"
+   ],
+   "source": "sub-01.zip!sub-01/ses-01/eeg/sub-01_ses-01_task-VI_run-3_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 863000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "01",
+   "ses": "01",
+   "task": "VI",
+   "run": "4",
+   "n_events": 30,
+   "duration_s": 902.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 5155.642,
+     "p5_uV": -10717.556,
+     "p95_uV": 6620.508,
+     "median_abs_dev_uV": 102.998,
+     "median_abs_diff_uV": 0.0
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 1.66,
+     "ratio_60": 0.66
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": -39.1735,
+    "drift_ppm": -19.3,
+    "fit_offset_s": -39.168,
+    "resid_ms_median": 23.37,
+    "resid_ms_max": 53.64,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-01_ses-01_task-VI_run-4_channels.tsv",
+    "sub-01_ses-01_task-VI_run-4_eeg.bdf",
+    "sub-01_ses-01_task-VI_run-4_eeg.json",
+    "sub-01_ses-01_task-VI_run-4_events.json",
+    "sub-01_ses-01_task-VI_run-4_events.tsv"
+   ],
+   "source": "sub-01.zip!sub-01/ses-01/eeg/sub-01_ses-01_task-VI_run-4_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 902000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "02",
+   "ses": "01",
+   "task": "VI",
+   "run": "1",
+   "n_events": 30,
+   "duration_s": 880.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 23605.052,
+     "p5_uV": -34115.426,
+     "p95_uV": -12121.048,
+     "median_abs_dev_uV": 52.753,
+     "median_abs_diff_uV": 1.147
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 44.82,
+     "ratio_60": 0.95
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": -9.854,
+    "drift_ppm": -1.4,
+    "fit_offset_s": -9.8515,
+    "resid_ms_median": 25.23,
+    "resid_ms_max": 61.47,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-02_ses-01_task-VI_run-1_channels.tsv",
+    "sub-02_ses-01_task-VI_run-1_eeg.bdf",
+    "sub-02_ses-01_task-VI_run-1_eeg.json",
+    "sub-02_ses-01_task-VI_run-1_events.json",
+    "sub-02_ses-01_task-VI_run-1_events.tsv"
+   ],
+   "source": "sub-02.zip!sub-02/ses-01/eeg/sub-02_ses-01_task-VI_run-1_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 880000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "02",
+   "ses": "01",
+   "task": "VI",
+   "run": "2",
+   "n_events": 30,
+   "duration_s": 861.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 21933.151,
+     "p5_uV": -32358.933,
+     "p95_uV": -10650.911,
+     "median_abs_dev_uV": 32.238,
+     "median_abs_diff_uV": 1.075
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 46.46,
+     "ratio_60": 0.91
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": 1.828,
+    "drift_ppm": -16.9,
+    "fit_offset_s": 1.8312,
+    "resid_ms_median": 22.0,
+    "resid_ms_max": 64.25,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-02_ses-01_task-VI_run-2_channels.tsv",
+    "sub-02_ses-01_task-VI_run-2_eeg.bdf",
+    "sub-02_ses-01_task-VI_run-2_eeg.json",
+    "sub-02_ses-01_task-VI_run-2_events.json",
+    "sub-02_ses-01_task-VI_run-2_events.tsv"
+   ],
+   "source": "sub-02.zip!sub-02/ses-01/eeg/sub-02_ses-01_task-VI_run-2_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 861000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "02",
+   "ses": "01",
+   "task": "VI",
+   "run": "3",
+   "n_events": 30,
+   "duration_s": 880.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 21286.037,
+     "p5_uV": -29420.246,
+     "p95_uV": -9296.169,
+     "median_abs_dev_uV": 42.686,
+     "median_abs_diff_uV": 1.985
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 55.16,
+     "ratio_60": 1.07
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": -10.4835,
+    "drift_ppm": -0.9,
+    "fit_offset_s": -10.4844,
+    "resid_ms_median": 29.14,
+    "resid_ms_max": 60.8,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-02_ses-01_task-VI_run-3_channels.tsv",
+    "sub-02_ses-01_task-VI_run-3_eeg.bdf",
+    "sub-02_ses-01_task-VI_run-3_eeg.json",
+    "sub-02_ses-01_task-VI_run-3_events.json",
+    "sub-02_ses-01_task-VI_run-3_events.tsv"
+   ],
+   "source": "sub-02.zip!sub-02/ses-01/eeg/sub-02_ses-01_task-VI_run-3_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 880000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "02",
+   "ses": "01",
+   "task": "VI",
+   "run": "4",
+   "n_events": 30,
+   "duration_s": 903.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 20777.953,
+     "p5_uV": -29730.091,
+     "p95_uV": -8385.138,
+     "median_abs_dev_uV": 53.171,
+     "median_abs_diff_uV": 1.934
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 4.06,
+     "ratio_60": 1.62
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": -9.8645,
+    "drift_ppm": -42.1,
+    "fit_offset_s": -9.8444,
+    "resid_ms_median": 17.82,
+    "resid_ms_max": 60.51,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-02_ses-01_task-VI_run-4_channels.tsv",
+    "sub-02_ses-01_task-VI_run-4_eeg.bdf",
+    "sub-02_ses-01_task-VI_run-4_eeg.json",
+    "sub-02_ses-01_task-VI_run-4_events.json",
+    "sub-02_ses-01_task-VI_run-4_events.tsv"
+   ],
+   "source": "sub-02.zip!sub-02/ses-01/eeg/sub-02_ses-01_task-VI_run-4_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 903000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "03",
+   "ses": "01",
+   "task": "VI",
+   "run": "1",
+   "n_events": 30,
+   "duration_s": 866.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 15041.383,
+     "p5_uV": -32442.589,
+     "p95_uV": -379.431,
+     "median_abs_dev_uV": 43.918,
+     "median_abs_diff_uV": 1.021
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 18.01,
+     "ratio_60": 1.07
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": -6.4555,
+    "drift_ppm": -42.5,
+    "fit_offset_s": -6.4399,
+    "resid_ms_median": 18.6,
+    "resid_ms_max": 59.28,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-03_ses-01_task-VI_run-1_channels.tsv",
+    "sub-03_ses-01_task-VI_run-1_eeg.bdf",
+    "sub-03_ses-01_task-VI_run-1_eeg.json",
+    "sub-03_ses-01_task-VI_run-1_events.json",
+    "sub-03_ses-01_task-VI_run-1_events.tsv"
+   ],
+   "source": "sub-03.zip!sub-03/ses-01/eeg/sub-03_ses-01_task-VI_run-1_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 866000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "03",
+   "ses": "01",
+   "task": "VI",
+   "run": "2",
+   "n_events": 30,
+   "duration_s": 862.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 13314.968,
+     "p5_uV": -27268.868,
+     "p95_uV": 1375.581,
+     "median_abs_dev_uV": 109.657,
+     "median_abs_diff_uV": 1.769
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 2.83,
+     "ratio_60": 1.06
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": -0.1155,
+    "drift_ppm": -47.6,
+    "fit_offset_s": -0.0945,
+    "resid_ms_median": 17.65,
+    "resid_ms_max": 52.94,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-03_ses-01_task-VI_run-2_channels.tsv",
+    "sub-03_ses-01_task-VI_run-2_eeg.bdf",
+    "sub-03_ses-01_task-VI_run-2_eeg.json",
+    "sub-03_ses-01_task-VI_run-2_events.json",
+    "sub-03_ses-01_task-VI_run-2_events.tsv"
+   ],
+   "source": "sub-03.zip!sub-03/ses-01/eeg/sub-03_ses-01_task-VI_run-2_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 862000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "03",
+   "ses": "01",
+   "task": "VI",
+   "run": "3",
+   "n_events": 30,
+   "duration_s": 870.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 10668.555,
+     "p5_uV": -21470.824,
+     "p95_uV": 4093.92,
+     "median_abs_dev_uV": 81.453,
+     "median_abs_diff_uV": 1.442
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 2.66,
+     "ratio_60": 1.4
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": -10.952,
+    "drift_ppm": -35.9,
+    "fit_offset_s": -10.9319,
+    "resid_ms_median": 20.04,
+    "resid_ms_max": 57.62,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-03_ses-01_task-VI_run-3_channels.tsv",
+    "sub-03_ses-01_task-VI_run-3_eeg.bdf",
+    "sub-03_ses-01_task-VI_run-3_eeg.json",
+    "sub-03_ses-01_task-VI_run-3_events.json",
+    "sub-03_ses-01_task-VI_run-3_events.tsv"
+   ],
+   "source": "sub-03.zip!sub-03/ses-01/eeg/sub-03_ses-01_task-VI_run-3_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 870000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "03",
+   "ses": "01",
+   "task": "VI",
+   "run": "4",
+   "n_events": 30,
+   "duration_s": 1012.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 7959.487,
+     "p5_uV": -19117.647,
+     "p95_uV": 5029.755,
+     "median_abs_dev_uV": 45.777,
+     "median_abs_diff_uV": 0.0
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 2.79,
+     "ratio_60": 1.01
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 27,
+    "offset_s": -82.254,
+    "drift_ppm": 27.7,
+    "fit_offset_s": -82.2675,
+    "resid_ms_median": 18.96,
+    "resid_ms_max": 66.4,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-03_ses-01_task-VI_run-4_channels.tsv",
+    "sub-03_ses-01_task-VI_run-4_eeg.bdf",
+    "sub-03_ses-01_task-VI_run-4_eeg.json",
+    "sub-03_ses-01_task-VI_run-4_events.json",
+    "sub-03_ses-01_task-VI_run-4_events.tsv"
+   ],
+   "source": "sub-03.zip!sub-03/ses-01/eeg/sub-03_ses-01_task-VI_run-4_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 1012000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "04",
+   "ses": "01",
+   "task": "VI",
+   "run": "1",
+   "n_events": 30,
+   "duration_s": 858.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 4875.394,
+     "p5_uV": -12353.184,
+     "p95_uV": 6538.457,
+     "median_abs_dev_uV": 17.646,
+     "median_abs_diff_uV": 1.357
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 4.67,
+     "ratio_60": 1.39
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": -5.4455,
+    "drift_ppm": -40.0,
+    "fit_offset_s": -5.4243,
+    "resid_ms_median": 18.98,
+    "resid_ms_max": 55.85,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-04_ses-01_task-VI_run-1_channels.tsv",
+    "sub-04_ses-01_task-VI_run-1_eeg.bdf",
+    "sub-04_ses-01_task-VI_run-1_eeg.json",
+    "sub-04_ses-01_task-VI_run-1_events.json",
+    "sub-04_ses-01_task-VI_run-1_events.tsv"
+   ],
+   "source": "sub-04.zip!sub-04/ses-01/eeg/sub-04_ses-01_task-VI_run-1_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 858000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "04",
+   "ses": "01",
+   "task": "VI",
+   "run": "2",
+   "n_events": 30,
+   "duration_s": 873.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 6184.955,
+     "p5_uV": -14484.916,
+     "p95_uV": 5493.764,
+     "median_abs_dev_uV": 53.525,
+     "median_abs_diff_uV": 1.029
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 22.35,
+     "ratio_60": 0.98
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 29,
+    "offset_s": 27.042,
+    "drift_ppm": 21.3,
+    "fit_offset_s": 27.0331,
+    "resid_ms_median": 22.41,
+    "resid_ms_max": 65.76,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-04_ses-01_task-VI_run-2_channels.tsv",
+    "sub-04_ses-01_task-VI_run-2_eeg.bdf",
+    "sub-04_ses-01_task-VI_run-2_eeg.json",
+    "sub-04_ses-01_task-VI_run-2_events.json",
+    "sub-04_ses-01_task-VI_run-2_events.tsv"
+   ],
+   "source": "sub-04.zip!sub-04/ses-01/eeg/sub-04_ses-01_task-VI_run-2_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 873000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "04",
+   "ses": "01",
+   "task": "VI",
+   "run": "3",
+   "n_events": 30,
+   "duration_s": 866.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 6349.859,
+     "p5_uV": -12267.127,
+     "p95_uV": 6587.97,
+     "median_abs_dev_uV": 57.679,
+     "median_abs_diff_uV": 1.479
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 5.0,
+     "ratio_60": 0.94
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 28,
+    "offset_s": 44.4555,
+    "drift_ppm": -56.1,
+    "fit_offset_s": 44.4799,
+    "resid_ms_median": 17.3,
+    "resid_ms_max": 59.29,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-04_ses-01_task-VI_run-3_channels.tsv",
+    "sub-04_ses-01_task-VI_run-3_eeg.bdf",
+    "sub-04_ses-01_task-VI_run-3_eeg.json",
+    "sub-04_ses-01_task-VI_run-3_events.json",
+    "sub-04_ses-01_task-VI_run-3_events.tsv"
+   ],
+   "source": "sub-04.zip!sub-04/ses-01/eeg/sub-04_ses-01_task-VI_run-3_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 866000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "04",
+   "ses": "01",
+   "task": "VI",
+   "run": "4",
+   "n_events": 30,
+   "duration_s": 873.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 6492.102,
+     "p5_uV": -12272.249,
+     "p95_uV": 6568.157,
+     "median_abs_dev_uV": 71.829,
+     "median_abs_diff_uV": 4.225
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 2.55,
+     "ratio_60": 1.06
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": -10.799,
+    "drift_ppm": 49.8,
+    "fit_offset_s": -10.8209,
+    "resid_ms_median": 17.92,
+    "resid_ms_max": 60.08,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-04_ses-01_task-VI_run-4_channels.tsv",
+    "sub-04_ses-01_task-VI_run-4_eeg.bdf",
+    "sub-04_ses-01_task-VI_run-4_eeg.json",
+    "sub-04_ses-01_task-VI_run-4_events.json",
+    "sub-04_ses-01_task-VI_run-4_events.tsv"
+   ],
+   "source": "sub-04.zip!sub-04/ses-01/eeg/sub-04_ses-01_task-VI_run-4_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 873000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "05",
+   "ses": "01",
+   "task": "VI",
+   "run": "1",
+   "n_events": 30,
+   "duration_s": 1068.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 2637.992,
+     "p5_uV": -7944.654,
+     "p95_uV": 7271.54,
+     "median_abs_dev_uV": 20.896,
+     "median_abs_diff_uV": 1.334
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 1.19,
+     "ratio_60": 1.06
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": -19.7605,
+    "drift_ppm": 6.9,
+    "fit_offset_s": -19.7631,
+    "resid_ms_median": 25.6,
+    "resid_ms_max": 59.21,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-05_ses-01_task-VI_run-1_channels.tsv",
+    "sub-05_ses-01_task-VI_run-1_eeg.bdf",
+    "sub-05_ses-01_task-VI_run-1_eeg.json",
+    "sub-05_ses-01_task-VI_run-1_events.json",
+    "sub-05_ses-01_task-VI_run-1_events.tsv"
+   ],
+   "source": "sub-05.zip!sub-05/ses-01/eeg/sub-05_ses-01_task-VI_run-1_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 1068000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "05",
+   "ses": "01",
+   "task": "VI",
+   "run": "2",
+   "n_events": 30,
+   "duration_s": 870.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 2188.363,
+     "p5_uV": -7488.405,
+     "p95_uV": 7502.392,
+     "median_abs_dev_uV": 48.765,
+     "median_abs_diff_uV": 1.512
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 1.07,
+     "ratio_60": 0.7
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": -6.3695,
+    "drift_ppm": -47.1,
+    "fit_offset_s": -6.3501,
+    "resid_ms_median": 20.45,
+    "resid_ms_max": 53.97,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-05_ses-01_task-VI_run-2_channels.tsv",
+    "sub-05_ses-01_task-VI_run-2_eeg.bdf",
+    "sub-05_ses-01_task-VI_run-2_eeg.json",
+    "sub-05_ses-01_task-VI_run-2_events.json",
+    "sub-05_ses-01_task-VI_run-2_events.tsv"
+   ],
+   "source": "sub-05.zip!sub-05/ses-01/eeg/sub-05_ses-01_task-VI_run-2_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 870000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "05",
+   "ses": "01",
+   "task": "VI",
+   "run": "3",
+   "n_events": 30,
+   "duration_s": 871.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 2247.625,
+     "p5_uV": -7756.952,
+     "p95_uV": 7219.607,
+     "median_abs_dev_uV": 31.669,
+     "median_abs_diff_uV": 1.362
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 1.88,
+     "ratio_60": 1.03
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": -8.3955,
+    "drift_ppm": -45.7,
+    "fit_offset_s": -8.3731,
+    "resid_ms_median": 17.72,
+    "resid_ms_max": 50.22,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-05_ses-01_task-VI_run-3_channels.tsv",
+    "sub-05_ses-01_task-VI_run-3_eeg.bdf",
+    "sub-05_ses-01_task-VI_run-3_eeg.json",
+    "sub-05_ses-01_task-VI_run-3_events.json",
+    "sub-05_ses-01_task-VI_run-3_events.tsv"
+   ],
+   "source": "sub-05.zip!sub-05/ses-01/eeg/sub-05_ses-01_task-VI_run-3_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 871000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "05",
+   "ses": "01",
+   "task": "VI",
+   "run": "4",
+   "n_events": 30,
+   "duration_s": 860.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 2882.474,
+     "p5_uV": -8555.835,
+     "p95_uV": 6249.625,
+     "median_abs_dev_uV": 38.867,
+     "median_abs_diff_uV": 1.539
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 1.63,
+     "ratio_60": 0.95
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": -5.28,
+    "drift_ppm": -30.4,
+    "fit_offset_s": -5.2674,
+    "resid_ms_median": 30.24,
+    "resid_ms_max": 54.94,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-05_ses-01_task-VI_run-4_channels.tsv",
+    "sub-05_ses-01_task-VI_run-4_eeg.bdf",
+    "sub-05_ses-01_task-VI_run-4_eeg.json",
+    "sub-05_ses-01_task-VI_run-4_events.json",
+    "sub-05_ses-01_task-VI_run-4_events.tsv"
+   ],
+   "source": "sub-05.zip!sub-05/ses-01/eeg/sub-05_ses-01_task-VI_run-4_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 860000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "06",
+   "ses": "01",
+   "task": "VI",
+   "run": "1",
+   "n_events": 30,
+   "duration_s": 868.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 4830.325,
+     "p5_uV": -12497.373,
+     "p95_uV": 12779.321,
+     "median_abs_dev_uV": 36.302,
+     "median_abs_diff_uV": 1.21
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 5.1,
+     "ratio_60": 0.93
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": -18.506,
+    "drift_ppm": -48.8,
+    "fit_offset_s": -18.4831,
+    "resid_ms_median": 18.6,
+    "resid_ms_max": 50.33,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-06_ses-01_task-VI_run-1_channels.tsv",
+    "sub-06_ses-01_task-VI_run-1_eeg.bdf",
+    "sub-06_ses-01_task-VI_run-1_eeg.json",
+    "sub-06_ses-01_task-VI_run-1_events.json",
+    "sub-06_ses-01_task-VI_run-1_events.tsv"
+   ],
+   "source": "sub-06.zip!sub-06/ses-01/eeg/sub-06_ses-01_task-VI_run-1_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 868000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "06",
+   "ses": "01",
+   "task": "VI",
+   "run": "2",
+   "n_events": 30,
+   "duration_s": 897.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 5135.161,
+     "p5_uV": -11608.529,
+     "p95_uV": 12621.979,
+     "median_abs_dev_uV": 25.539,
+     "median_abs_diff_uV": 1.161
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 3.65,
+     "ratio_60": 1.06
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": -14.885,
+    "drift_ppm": -42.5,
+    "fit_offset_s": -14.8676,
+    "resid_ms_median": 17.07,
+    "resid_ms_max": 56.17,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-06_ses-01_task-VI_run-2_channels.tsv",
+    "sub-06_ses-01_task-VI_run-2_eeg.bdf",
+    "sub-06_ses-01_task-VI_run-2_eeg.json",
+    "sub-06_ses-01_task-VI_run-2_events.json",
+    "sub-06_ses-01_task-VI_run-2_events.tsv"
+   ],
+   "source": "sub-06.zip!sub-06/ses-01/eeg/sub-06_ses-01_task-VI_run-2_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 897000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "06",
+   "ses": "01",
+   "task": "VI",
+   "run": "3",
+   "n_events": 30,
+   "duration_s": 889.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 5879.059,
+     "p5_uV": -11479.333,
+     "p95_uV": 10385.966,
+     "median_abs_dev_uV": 29.879,
+     "median_abs_diff_uV": 1.013
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 1.71,
+     "ratio_60": 1.1
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": -12.4285,
+    "drift_ppm": 29.7,
+    "fit_offset_s": -12.4424,
+    "resid_ms_median": 21.0,
+    "resid_ms_max": 69.47,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-06_ses-01_task-VI_run-3_channels.tsv",
+    "sub-06_ses-01_task-VI_run-3_eeg.bdf",
+    "sub-06_ses-01_task-VI_run-3_eeg.json",
+    "sub-06_ses-01_task-VI_run-3_events.json",
+    "sub-06_ses-01_task-VI_run-3_events.tsv"
+   ],
+   "source": "sub-06.zip!sub-06/ses-01/eeg/sub-06_ses-01_task-VI_run-3_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 889000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "06",
+   "ses": "01",
+   "task": "VI",
+   "run": "4",
+   "n_events": 30,
+   "duration_s": 875.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 5583.769,
+     "p5_uV": -11319.069,
+     "p95_uV": 8150.5,
+     "median_abs_dev_uV": 29.497,
+     "median_abs_diff_uV": 1.427
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 2.19,
+     "ratio_60": 0.97
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 27,
+    "offset_s": 80.461,
+    "drift_ppm": -67.0,
+    "fit_offset_s": 80.4884,
+    "resid_ms_median": 16.7,
+    "resid_ms_max": 49.44,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-06_ses-01_task-VI_run-4_channels.tsv",
+    "sub-06_ses-01_task-VI_run-4_eeg.bdf",
+    "sub-06_ses-01_task-VI_run-4_eeg.json",
+    "sub-06_ses-01_task-VI_run-4_events.json",
+    "sub-06_ses-01_task-VI_run-4_events.tsv"
+   ],
+   "source": "sub-06.zip!sub-06/ses-01/eeg/sub-06_ses-01_task-VI_run-4_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 875000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "07",
+   "ses": "01",
+   "task": "VI",
+   "run": "1",
+   "n_events": 30,
+   "duration_s": 872.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 8776.204,
+     "p5_uV": -14560.928,
+     "p95_uV": 17972.9,
+     "median_abs_dev_uV": 49.39,
+     "median_abs_diff_uV": 1.353
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 5.98,
+     "ratio_60": 1.03
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": -2.5725,
+    "drift_ppm": -29.3,
+    "fit_offset_s": -2.5645,
+    "resid_ms_median": 21.35,
+    "resid_ms_max": 57.16,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-07_ses-01_task-VI_run-1_channels.tsv",
+    "sub-07_ses-01_task-VI_run-1_eeg.bdf",
+    "sub-07_ses-01_task-VI_run-1_eeg.json",
+    "sub-07_ses-01_task-VI_run-1_events.json",
+    "sub-07_ses-01_task-VI_run-1_events.tsv"
+   ],
+   "source": "sub-07.zip!sub-07/ses-01/eeg/sub-07_ses-01_task-VI_run-1_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 872000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "07",
+   "ses": "01",
+   "task": "VI",
+   "run": "2",
+   "n_events": 30,
+   "duration_s": 907.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 9458.937,
+     "p5_uV": -11837.566,
+     "p95_uV": 21410.083,
+     "median_abs_dev_uV": 49.713,
+     "median_abs_diff_uV": 0.69
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 11.42,
+     "ratio_60": 1.05
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 28,
+    "offset_s": 51.949,
+    "drift_ppm": 84.3,
+    "fit_offset_s": 51.913,
+    "resid_ms_median": 9.88,
+    "resid_ms_max": 74.12,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-07_ses-01_task-VI_run-2_channels.tsv",
+    "sub-07_ses-01_task-VI_run-2_eeg.bdf",
+    "sub-07_ses-01_task-VI_run-2_eeg.json",
+    "sub-07_ses-01_task-VI_run-2_events.json",
+    "sub-07_ses-01_task-VI_run-2_events.tsv"
+   ],
+   "source": "sub-07.zip!sub-07/ses-01/eeg/sub-07_ses-01_task-VI_run-2_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 907000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "07",
+   "ses": "01",
+   "task": "VI",
+   "run": "3",
+   "n_events": 30,
+   "duration_s": 865.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 7833.095,
+     "p5_uV": -9901.946,
+     "p95_uV": 21965.788,
+     "median_abs_dev_uV": 48.605,
+     "median_abs_diff_uV": 0.694
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 11.15,
+     "ratio_60": 1.11
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": -7.636,
+    "drift_ppm": 5.7,
+    "fit_offset_s": -7.6388,
+    "resid_ms_median": 26.85,
+    "resid_ms_max": 65.49,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-07_ses-01_task-VI_run-3_channels.tsv",
+    "sub-07_ses-01_task-VI_run-3_eeg.bdf",
+    "sub-07_ses-01_task-VI_run-3_eeg.json",
+    "sub-07_ses-01_task-VI_run-3_events.json",
+    "sub-07_ses-01_task-VI_run-3_events.tsv"
+   ],
+   "source": "sub-07.zip!sub-07/ses-01/eeg/sub-07_ses-01_task-VI_run-3_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 865000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "07",
+   "ses": "01",
+   "task": "VI",
+   "run": "4",
+   "n_events": 30,
+   "duration_s": 870.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 8601.008,
+     "p5_uV": -8862.475,
+     "p95_uV": 21350.824,
+     "median_abs_dev_uV": 49.52,
+     "median_abs_diff_uV": 0.66
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 12.3,
+     "ratio_60": 0.9
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": 2.391,
+    "drift_ppm": -16.3,
+    "fit_offset_s": 2.3944,
+    "resid_ms_median": 22.93,
+    "resid_ms_max": 57.2,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-07_ses-01_task-VI_run-4_channels.tsv",
+    "sub-07_ses-01_task-VI_run-4_eeg.bdf",
+    "sub-07_ses-01_task-VI_run-4_eeg.json",
+    "sub-07_ses-01_task-VI_run-4_events.json",
+    "sub-07_ses-01_task-VI_run-4_events.tsv"
+   ],
+   "source": "sub-07.zip!sub-07/ses-01/eeg/sub-07_ses-01_task-VI_run-4_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 870000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "08",
+   "ses": "01",
+   "task": "VI",
+   "run": "1",
+   "n_events": 30,
+   "duration_s": 874.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 7147.705,
+     "p5_uV": -7510.328,
+     "p95_uV": 23055.147,
+     "median_abs_dev_uV": 60.577,
+     "median_abs_diff_uV": 1.683
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 43.6,
+     "ratio_60": 1.09
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": 0.027,
+    "drift_ppm": -39.5,
+    "fit_offset_s": 0.0459,
+    "resid_ms_median": 17.27,
+    "resid_ms_max": 67.24,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-08_ses-01_task-VI_run-1_channels.tsv",
+    "sub-08_ses-01_task-VI_run-1_eeg.bdf",
+    "sub-08_ses-01_task-VI_run-1_eeg.json",
+    "sub-08_ses-01_task-VI_run-1_events.json",
+    "sub-08_ses-01_task-VI_run-1_events.tsv"
+   ],
+   "source": "sub-08.zip!sub-08/ses-01/eeg/sub-08_ses-01_task-VI_run-1_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 874000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "08",
+   "ses": "01",
+   "task": "VI",
+   "run": "2",
+   "n_events": 30,
+   "duration_s": 872.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 4599.935,
+     "p5_uV": -9284.559,
+     "p95_uV": 18143.374,
+     "median_abs_dev_uV": 52.249,
+     "median_abs_diff_uV": 1.148
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 4.03,
+     "ratio_60": 0.86
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": -6.3205,
+    "drift_ppm": 22.0,
+    "fit_offset_s": -6.3318,
+    "resid_ms_median": 24.06,
+    "resid_ms_max": 57.51,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-08_ses-01_task-VI_run-2_channels.tsv",
+    "sub-08_ses-01_task-VI_run-2_eeg.bdf",
+    "sub-08_ses-01_task-VI_run-2_eeg.json",
+    "sub-08_ses-01_task-VI_run-2_events.json",
+    "sub-08_ses-01_task-VI_run-2_events.tsv"
+   ],
+   "source": "sub-08.zip!sub-08/ses-01/eeg/sub-08_ses-01_task-VI_run-2_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 872000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "08",
+   "ses": "01",
+   "task": "VI",
+   "run": "3",
+   "n_events": 30,
+   "duration_s": 871.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 5082.056,
+     "p5_uV": -8998.507,
+     "p95_uV": 15206.612,
+     "median_abs_dev_uV": 48.176,
+     "median_abs_diff_uV": 1.521
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 10.85,
+     "ratio_60": 0.99
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": -6.209,
+    "drift_ppm": -13.1,
+    "fit_offset_s": -6.1997,
+    "resid_ms_median": 22.7,
+    "resid_ms_max": 68.45,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-08_ses-01_task-VI_run-3_channels.tsv",
+    "sub-08_ses-01_task-VI_run-3_eeg.bdf",
+    "sub-08_ses-01_task-VI_run-3_eeg.json",
+    "sub-08_ses-01_task-VI_run-3_events.json",
+    "sub-08_ses-01_task-VI_run-3_events.tsv"
+   ],
+   "source": "sub-08.zip!sub-08/ses-01/eeg/sub-08_ses-01_task-VI_run-3_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 871000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "08",
+   "ses": "01",
+   "task": "VI",
+   "run": "4",
+   "n_events": 30,
+   "duration_s": 874.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 6359.541,
+     "p5_uV": -10628.886,
+     "p95_uV": 11410.224,
+     "median_abs_dev_uV": 51.319,
+     "median_abs_diff_uV": 1.711
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 5.49,
+     "ratio_60": 0.91
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": -11.1845,
+    "drift_ppm": -37.5,
+    "fit_offset_s": -11.1712,
+    "resid_ms_median": 18.55,
+    "resid_ms_max": 64.48,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-08_ses-01_task-VI_run-4_channels.tsv",
+    "sub-08_ses-01_task-VI_run-4_eeg.bdf",
+    "sub-08_ses-01_task-VI_run-4_eeg.json",
+    "sub-08_ses-01_task-VI_run-4_events.json",
+    "sub-08_ses-01_task-VI_run-4_events.tsv"
+   ],
+   "source": "sub-08.zip!sub-08/ses-01/eeg/sub-08_ses-01_task-VI_run-4_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 874000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "09",
+   "ses": "01",
+   "task": "VI",
+   "run": "1",
+   "n_events": 30,
+   "duration_s": 876.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 5375.366,
+     "p5_uV": -19704.218,
+     "p95_uV": 11198.887,
+     "median_abs_dev_uV": 108.212,
+     "median_abs_diff_uV": 2.848
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 5.29,
+     "ratio_60": 1.04
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": -4.3825,
+    "drift_ppm": -45.6,
+    "fit_offset_s": -4.3605,
+    "resid_ms_median": 19.18,
+    "resid_ms_max": 58.71,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-09_ses-01_task-VI_run-1_channels.tsv",
+    "sub-09_ses-01_task-VI_run-1_eeg.bdf",
+    "sub-09_ses-01_task-VI_run-1_eeg.json",
+    "sub-09_ses-01_task-VI_run-1_events.json",
+    "sub-09_ses-01_task-VI_run-1_events.tsv"
+   ],
+   "source": "sub-09.zip!sub-09/ses-01/eeg/sub-09_ses-01_task-VI_run-1_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 876000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "09",
+   "ses": "01",
+   "task": "VI",
+   "run": "2",
+   "n_events": 30,
+   "duration_s": 890.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 4878.867,
+     "p5_uV": -14867.859,
+     "p95_uV": 12285.159,
+     "median_abs_dev_uV": 57.367,
+     "median_abs_diff_uV": 2.39
+    },
+    "line_noise": {
+     "detected_hz": null,
+     "ratio_50": 1.45,
+     "ratio_60": 0.89
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": -29.2535,
+    "drift_ppm": -4.7,
+    "fit_offset_s": -29.2524,
+    "resid_ms_median": 28.34,
+    "resid_ms_max": 61.64,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-09_ses-01_task-VI_run-2_channels.tsv",
+    "sub-09_ses-01_task-VI_run-2_eeg.bdf",
+    "sub-09_ses-01_task-VI_run-2_eeg.json",
+    "sub-09_ses-01_task-VI_run-2_events.json",
+    "sub-09_ses-01_task-VI_run-2_events.tsv"
+   ],
+   "source": "sub-09.zip!sub-09/ses-01/eeg/sub-09_ses-01_task-VI_run-2_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 890000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "09",
+   "ses": "01",
+   "task": "VI",
+   "run": "3",
+   "n_events": 30,
+   "duration_s": 865.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 4199.101,
+     "p5_uV": -10677.957,
+     "p95_uV": 12629.45,
+     "median_abs_dev_uV": 33.153,
+     "median_abs_diff_uV": 2.009
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 9.09,
+     "ratio_60": 1.06
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": -0.1195,
+    "drift_ppm": -23.9,
+    "fit_offset_s": -0.1055,
+    "resid_ms_median": 22.73,
+    "resid_ms_max": 62.07,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-09_ses-01_task-VI_run-3_channels.tsv",
+    "sub-09_ses-01_task-VI_run-3_eeg.bdf",
+    "sub-09_ses-01_task-VI_run-3_eeg.json",
+    "sub-09_ses-01_task-VI_run-3_events.json",
+    "sub-09_ses-01_task-VI_run-3_events.tsv"
+   ],
+   "source": "sub-09.zip!sub-09/ses-01/eeg/sub-09_ses-01_task-VI_run-3_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 865000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "09",
+   "ses": "01",
+   "task": "VI",
+   "run": "4",
+   "n_events": 30,
+   "duration_s": 871.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 3618.196,
+     "p5_uV": -9072.102,
+     "p95_uV": 12662.906,
+     "median_abs_dev_uV": 22.27,
+     "median_abs_diff_uV": 2.227
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 4.0,
+     "ratio_60": 0.91
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": -7.2065,
+    "drift_ppm": 43.0,
+    "fit_offset_s": -7.2244,
+    "resid_ms_median": 19.29,
+    "resid_ms_max": 63.34,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-09_ses-01_task-VI_run-4_channels.tsv",
+    "sub-09_ses-01_task-VI_run-4_eeg.bdf",
+    "sub-09_ses-01_task-VI_run-4_eeg.json",
+    "sub-09_ses-01_task-VI_run-4_events.json",
+    "sub-09_ses-01_task-VI_run-4_events.tsv"
+   ],
+   "source": "sub-09.zip!sub-09/ses-01/eeg/sub-09_ses-01_task-VI_run-4_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 871000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "10",
+   "ses": "01",
+   "task": "VI",
+   "run": "1",
+   "n_events": 30,
+   "duration_s": 951.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 4135.141,
+     "p5_uV": -2363.588,
+     "p95_uV": 19477.567,
+     "median_abs_dev_uV": 43.854,
+     "median_abs_diff_uV": 2.482
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 7.87,
+     "ratio_60": 0.93
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": -21.3205,
+    "drift_ppm": -25.0,
+    "fit_offset_s": -21.3053,
+    "resid_ms_median": 22.38,
+    "resid_ms_max": 57.35,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-10_ses-01_task-VI_run-1_channels.tsv",
+    "sub-10_ses-01_task-VI_run-1_eeg.bdf",
+    "sub-10_ses-01_task-VI_run-1_eeg.json",
+    "sub-10_ses-01_task-VI_run-1_events.json",
+    "sub-10_ses-01_task-VI_run-1_events.tsv"
+   ],
+   "source": "sub-10.zip!sub-10/ses-01/eeg/sub-10_ses-01_task-VI_run-1_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 951000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "10",
+   "ses": "01",
+   "task": "VI",
+   "run": "2",
+   "n_events": 30,
+   "duration_s": 879.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 3647.296,
+     "p5_uV": -2343.582,
+     "p95_uV": 20312.86,
+     "median_abs_dev_uV": 19.296,
+     "median_abs_diff_uV": 1.678
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 9.13,
+     "ratio_60": 1.07
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": -5.703,
+    "drift_ppm": -25.2,
+    "fit_offset_s": -5.6964,
+    "resid_ms_median": 20.59,
+    "resid_ms_max": 73.24,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-10_ses-01_task-VI_run-2_channels.tsv",
+    "sub-10_ses-01_task-VI_run-2_eeg.bdf",
+    "sub-10_ses-01_task-VI_run-2_eeg.json",
+    "sub-10_ses-01_task-VI_run-2_events.json",
+    "sub-10_ses-01_task-VI_run-2_events.tsv"
+   ],
+   "source": "sub-10.zip!sub-10/ses-01/eeg/sub-10_ses-01_task-VI_run-2_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 879000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "10",
+   "ses": "01",
+   "task": "VI",
+   "run": "3",
+   "n_events": 30,
+   "duration_s": 898.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 3390.395,
+     "p5_uV": -2276.384,
+     "p95_uV": 20955.096,
+     "median_abs_dev_uV": 30.279,
+     "median_abs_diff_uV": 1.682
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 22.15,
+     "ratio_60": 0.97
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": -1.258,
+    "drift_ppm": 55.1,
+    "fit_offset_s": -1.2775,
+    "resid_ms_median": 14.39,
+    "resid_ms_max": 70.86,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-10_ses-01_task-VI_run-3_channels.tsv",
+    "sub-10_ses-01_task-VI_run-3_eeg.bdf",
+    "sub-10_ses-01_task-VI_run-3_eeg.json",
+    "sub-10_ses-01_task-VI_run-3_events.json",
+    "sub-10_ses-01_task-VI_run-3_events.tsv"
+   ],
+   "source": "sub-10.zip!sub-10/ses-01/eeg/sub-10_ses-01_task-VI_run-3_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 898000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "10",
+   "ses": "01",
+   "task": "VI",
+   "run": "4",
+   "n_events": 30,
+   "duration_s": 870.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 3181.819,
+     "p5_uV": -2592.546,
+     "p95_uV": 21563.405,
+     "median_abs_dev_uV": 26.209,
+     "median_abs_diff_uV": 1.691
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 4.58,
+     "ratio_60": 1.14
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": -0.5895,
+    "drift_ppm": -42.2,
+    "fit_offset_s": -0.57,
+    "resid_ms_median": 17.44,
+    "resid_ms_max": 60.14,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-10_ses-01_task-VI_run-4_channels.tsv",
+    "sub-10_ses-01_task-VI_run-4_eeg.bdf",
+    "sub-10_ses-01_task-VI_run-4_eeg.json",
+    "sub-10_ses-01_task-VI_run-4_events.json",
+    "sub-10_ses-01_task-VI_run-4_events.tsv"
+   ],
+   "source": "sub-10.zip!sub-10/ses-01/eeg/sub-10_ses-01_task-VI_run-4_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 870000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "11",
+   "ses": "01",
+   "task": "VI",
+   "run": "1",
+   "n_events": 30,
+   "duration_s": 877.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 8726.794,
+     "p5_uV": -13417.732,
+     "p95_uV": 12636.393,
+     "median_abs_dev_uV": 92.878,
+     "median_abs_diff_uV": 1.161
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 9.28,
+     "ratio_60": 0.97
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": 8.514,
+    "drift_ppm": -19.8,
+    "fit_offset_s": 8.5259,
+    "resid_ms_median": 22.94,
+    "resid_ms_max": 52.77,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-11_ses-01_task-VI_run-1_channels.tsv",
+    "sub-11_ses-01_task-VI_run-1_eeg.bdf",
+    "sub-11_ses-01_task-VI_run-1_eeg.json",
+    "sub-11_ses-01_task-VI_run-1_events.json",
+    "sub-11_ses-01_task-VI_run-1_events.tsv"
+   ],
+   "source": "sub-11.zip!sub-11/ses-01/eeg/sub-11_ses-01_task-VI_run-1_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 877000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "11",
+   "ses": "01",
+   "task": "VI",
+   "run": "2",
+   "n_events": 30,
+   "duration_s": 881.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 6769.937,
+     "p5_uV": -14983.479,
+     "p95_uV": 12316.042,
+     "median_abs_dev_uV": 34.731,
+     "median_abs_diff_uV": 1.139
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 9.24,
+     "ratio_60": 0.89
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": -6.1745,
+    "drift_ppm": -48.3,
+    "fit_offset_s": -6.1554,
+    "resid_ms_median": 18.42,
+    "resid_ms_max": 54.16,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-11_ses-01_task-VI_run-2_channels.tsv",
+    "sub-11_ses-01_task-VI_run-2_eeg.bdf",
+    "sub-11_ses-01_task-VI_run-2_eeg.json",
+    "sub-11_ses-01_task-VI_run-2_events.json",
+    "sub-11_ses-01_task-VI_run-2_events.tsv"
+   ],
+   "source": "sub-11.zip!sub-11/ses-01/eeg/sub-11_ses-01_task-VI_run-2_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 881000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "11",
+   "ses": "01",
+   "task": "VI",
+   "run": "3",
+   "n_events": 30,
+   "duration_s": 868.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 6691.218,
+     "p5_uV": -14964.794,
+     "p95_uV": 13447.361,
+     "median_abs_dev_uV": 28.516,
+     "median_abs_diff_uV": 1.018
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 9.25,
+     "ratio_60": 1.06
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": -8.6925,
+    "drift_ppm": 53.0,
+    "fit_offset_s": -8.7178,
+    "resid_ms_median": 15.07,
+    "resid_ms_max": 75.13,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-11_ses-01_task-VI_run-3_channels.tsv",
+    "sub-11_ses-01_task-VI_run-3_eeg.bdf",
+    "sub-11_ses-01_task-VI_run-3_eeg.json",
+    "sub-11_ses-01_task-VI_run-3_events.json",
+    "sub-11_ses-01_task-VI_run-3_events.tsv"
+   ],
+   "source": "sub-11.zip!sub-11/ses-01/eeg/sub-11_ses-01_task-VI_run-3_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 868000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "11",
+   "ses": "01",
+   "task": "VI",
+   "run": "4",
+   "n_events": 30,
+   "duration_s": 858.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 5399.097,
+     "p5_uV": -13889.508,
+     "p95_uV": 14492.771,
+     "median_abs_dev_uV": 61.09,
+     "median_abs_diff_uV": 1.091
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 7.62,
+     "ratio_60": 1.08
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": 1.2285,
+    "drift_ppm": 12.3,
+    "fit_offset_s": 1.2242,
+    "resid_ms_median": 26.0,
+    "resid_ms_max": 65.77,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-11_ses-01_task-VI_run-4_channels.tsv",
+    "sub-11_ses-01_task-VI_run-4_eeg.bdf",
+    "sub-11_ses-01_task-VI_run-4_eeg.json",
+    "sub-11_ses-01_task-VI_run-4_events.json",
+    "sub-11_ses-01_task-VI_run-4_events.tsv"
+   ],
+   "source": "sub-11.zip!sub-11/ses-01/eeg/sub-11_ses-01_task-VI_run-4_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 858000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "12",
+   "ses": "01",
+   "task": "VI",
+   "run": "1",
+   "n_events": 30,
+   "duration_s": 905.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 19817.871,
+     "p5_uV": -33753.674,
+     "p95_uV": -4367.467,
+     "median_abs_dev_uV": 70.533,
+     "median_abs_diff_uV": 1.237
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 3.26,
+     "ratio_60": 1.08
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": -43.5385,
+    "drift_ppm": 47.7,
+    "fit_offset_s": -43.5609,
+    "resid_ms_median": 17.35,
+    "resid_ms_max": 74.47,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-12_ses-01_task-VI_run-1_channels.tsv",
+    "sub-12_ses-01_task-VI_run-1_eeg.bdf",
+    "sub-12_ses-01_task-VI_run-1_eeg.json",
+    "sub-12_ses-01_task-VI_run-1_events.json",
+    "sub-12_ses-01_task-VI_run-1_events.tsv"
+   ],
+   "source": "sub-12.7z!sub-12/ses-01/eeg/sub-12_ses-01_task-VI_run-1_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 905000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "12",
+   "ses": "01",
+   "task": "VI",
+   "run": "2",
+   "n_events": 30,
+   "duration_s": 872.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 20020.757,
+     "p5_uV": -35286.495,
+     "p95_uV": -6314.31,
+     "median_abs_dev_uV": 29.544,
+     "median_abs_diff_uV": 1.094
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 4.23,
+     "ratio_60": 0.97
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 27,
+    "offset_s": 71.45,
+    "drift_ppm": 54.1,
+    "fit_offset_s": 71.4284,
+    "resid_ms_median": 13.05,
+    "resid_ms_max": 79.33,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-12_ses-01_task-VI_run-2_channels.tsv",
+    "sub-12_ses-01_task-VI_run-2_eeg.bdf",
+    "sub-12_ses-01_task-VI_run-2_eeg.json",
+    "sub-12_ses-01_task-VI_run-2_events.json",
+    "sub-12_ses-01_task-VI_run-2_events.tsv"
+   ],
+   "source": "sub-12.7z!sub-12/ses-01/eeg/sub-12_ses-01_task-VI_run-2_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 872000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "12",
+   "ses": "01",
+   "task": "VI",
+   "run": "3",
+   "n_events": 30,
+   "duration_s": 862.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 19003.552,
+     "p5_uV": -31715.24,
+     "p95_uV": -4942.436,
+     "median_abs_dev_uV": 28.554,
+     "median_abs_diff_uV": 2.115
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 7.34,
+     "ratio_60": 1.06
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": 2.6675,
+    "drift_ppm": 22.6,
+    "fit_offset_s": 2.6585,
+    "resid_ms_median": 23.42,
+    "resid_ms_max": 71.63,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-12_ses-01_task-VI_run-3_channels.tsv",
+    "sub-12_ses-01_task-VI_run-3_eeg.bdf",
+    "sub-12_ses-01_task-VI_run-3_eeg.json",
+    "sub-12_ses-01_task-VI_run-3_events.json",
+    "sub-12_ses-01_task-VI_run-3_events.tsv"
+   ],
+   "source": "sub-12.7z!sub-12/ses-01/eeg/sub-12_ses-01_task-VI_run-3_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 862000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "12",
+   "ses": "01",
+   "task": "VI",
+   "run": "4",
+   "n_events": 30,
+   "duration_s": 863.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 18516.284,
+     "p5_uV": -30743.484,
+     "p95_uV": -1600.53,
+     "median_abs_dev_uV": 22.71,
+     "median_abs_diff_uV": 2.065
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 3.87,
+     "ratio_60": 0.9
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": 1.2585,
+    "drift_ppm": -31.5,
+    "fit_offset_s": 1.2687,
+    "resid_ms_median": 20.48,
+    "resid_ms_max": 60.61,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-12_ses-01_task-VI_run-4_channels.tsv",
+    "sub-12_ses-01_task-VI_run-4_eeg.bdf",
+    "sub-12_ses-01_task-VI_run-4_eeg.json",
+    "sub-12_ses-01_task-VI_run-4_events.json",
+    "sub-12_ses-01_task-VI_run-4_events.tsv"
+   ],
+   "source": "sub-12.7z!sub-12/ses-01/eeg/sub-12_ses-01_task-VI_run-4_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 863000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "13",
+   "ses": "01",
+   "task": "VI",
+   "run": "1",
+   "n_events": 30,
+   "duration_s": 1034.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 4823.805,
+     "p5_uV": -10650.412,
+     "p95_uV": 9614.045,
+     "median_abs_dev_uV": 55.723,
+     "median_abs_diff_uV": 4.388
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 26436.98,
+     "ratio_60": 1.03
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": -47.598,
+    "drift_ppm": 150.8,
+    "fit_offset_s": -47.695,
+    "resid_ms_median": 13.18,
+    "resid_ms_max": 77.7,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-13_ses-01_task-VI_run-1_channels.tsv",
+    "sub-13_ses-01_task-VI_run-1_eeg.bdf",
+    "sub-13_ses-01_task-VI_run-1_eeg.json",
+    "sub-13_ses-01_task-VI_run-1_events.json",
+    "sub-13_ses-01_task-VI_run-1_events.tsv"
+   ],
+   "source": "sub-13.zip!sub-13/ses-01/eeg/sub-13_ses-01_task-VI_run-1_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 1034000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "13",
+   "ses": "01",
+   "task": "VI",
+   "run": "2",
+   "n_events": 30,
+   "duration_s": 1019.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 6795.781,
+     "p5_uV": -10635.178,
+     "p95_uV": 6803.718,
+     "median_abs_dev_uV": 66.143,
+     "median_abs_diff_uV": 4.851
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 70986.56,
+     "ratio_60": 1.03
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 29,
+    "offset_s": -74.98,
+    "drift_ppm": 238.8,
+    "fit_offset_s": -75.1394,
+    "resid_ms_median": 22.25,
+    "resid_ms_max": 67.85,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-13_ses-01_task-VI_run-2_channels.tsv",
+    "sub-13_ses-01_task-VI_run-2_eeg.bdf",
+    "sub-13_ses-01_task-VI_run-2_eeg.json",
+    "sub-13_ses-01_task-VI_run-2_events.json",
+    "sub-13_ses-01_task-VI_run-2_events.tsv"
+   ],
+   "source": "sub-13.zip!sub-13/ses-01/eeg/sub-13_ses-01_task-VI_run-2_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 1019000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "13",
+   "ses": "01",
+   "task": "VI",
+   "run": "3",
+   "n_events": 30,
+   "duration_s": 1016.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 6071.926,
+     "p5_uV": -11495.509,
+     "p95_uV": 5501.738,
+     "median_abs_dev_uV": 191.286,
+     "median_abs_diff_uV": 5.182
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 15105.99,
+     "ratio_60": 1.07
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 29,
+    "offset_s": -17.724,
+    "drift_ppm": 175.4,
+    "fit_offset_s": -17.799,
+    "resid_ms_median": 15.52,
+    "resid_ms_max": 69.02,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-13_ses-01_task-VI_run-3_channels.tsv",
+    "sub-13_ses-01_task-VI_run-3_eeg.bdf",
+    "sub-13_ses-01_task-VI_run-3_eeg.json",
+    "sub-13_ses-01_task-VI_run-3_events.json",
+    "sub-13_ses-01_task-VI_run-3_events.tsv"
+   ],
+   "source": "sub-13.zip!sub-13/ses-01/eeg/sub-13_ses-01_task-VI_run-3_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 1016000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "13",
+   "ses": "01",
+   "task": "VI",
+   "run": "4",
+   "n_events": 30,
+   "duration_s": 1033.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 6946.104,
+     "p5_uV": -12486.68,
+     "p95_uV": 6315.337,
+     "median_abs_dev_uV": 46.025,
+     "median_abs_diff_uV": 5.698
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 46083.23,
+     "ratio_60": 1.15
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 29,
+    "offset_s": -17.532,
+    "drift_ppm": 180.2,
+    "fit_offset_s": -17.6368,
+    "resid_ms_median": 16.39,
+    "resid_ms_max": 67.02,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-13_ses-01_task-VI_run-4_channels.tsv",
+    "sub-13_ses-01_task-VI_run-4_eeg.bdf",
+    "sub-13_ses-01_task-VI_run-4_eeg.json",
+    "sub-13_ses-01_task-VI_run-4_events.json",
+    "sub-13_ses-01_task-VI_run-4_events.tsv"
+   ],
+   "source": "sub-13.zip!sub-13/ses-01/eeg/sub-13_ses-01_task-VI_run-4_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 1033000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "14",
+   "ses": "01",
+   "task": "VI",
+   "run": "1",
+   "n_events": 30,
+   "duration_s": 940.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 5430.088,
+     "p5_uV": -2613.147,
+     "p95_uV": 11136.324,
+     "median_abs_dev_uV": 98.882,
+     "median_abs_diff_uV": 24.118
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 184432.14,
+     "ratio_60": 1.01
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 25,
+    "offset_s": -104.636,
+    "drift_ppm": 399.4,
+    "fit_offset_s": -104.8469,
+    "resid_ms_median": 23.02,
+    "resid_ms_max": 68.72,
+    "verdict": "partial"
+   },
+   "files": [
+    "sub-14_ses-01_task-VI_run-1_channels.tsv",
+    "sub-14_ses-01_task-VI_run-1_eeg.bdf",
+    "sub-14_ses-01_task-VI_run-1_eeg.json",
+    "sub-14_ses-01_task-VI_run-1_events.json",
+    "sub-14_ses-01_task-VI_run-1_events.tsv"
+   ],
+   "source": "sub-14.zip!sub-14/ses-01/eeg/sub-14_ses-01_task-VI_run-1_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 940000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "14",
+   "ses": "01",
+   "task": "VI",
+   "run": "2",
+   "n_events": 30,
+   "duration_s": 912.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 5800.096,
+     "p5_uV": -3795.993,
+     "p95_uV": 10139.76,
+     "median_abs_dev_uV": 176.238,
+     "median_abs_diff_uV": 16.977
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 131132.98,
+     "ratio_60": 1.05
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 26,
+    "offset_s": 54.4605,
+    "drift_ppm": 424.3,
+    "fit_offset_s": 54.3104,
+    "resid_ms_median": 23.69,
+    "resid_ms_max": 51.82,
+    "verdict": "partial"
+   },
+   "files": [
+    "sub-14_ses-01_task-VI_run-2_channels.tsv",
+    "sub-14_ses-01_task-VI_run-2_eeg.bdf",
+    "sub-14_ses-01_task-VI_run-2_eeg.json",
+    "sub-14_ses-01_task-VI_run-2_events.json",
+    "sub-14_ses-01_task-VI_run-2_events.tsv"
+   ],
+   "source": "sub-14.zip!sub-14/ses-01/eeg/sub-14_ses-01_task-VI_run-2_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 912000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "14",
+   "ses": "01",
+   "task": "VI",
+   "run": "3",
+   "n_events": 30,
+   "duration_s": 903.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 5228.586,
+     "p5_uV": -3762.814,
+     "p95_uV": 10638.402,
+     "median_abs_dev_uV": 325.019,
+     "median_abs_diff_uV": 13.542
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 99258.86,
+     "ratio_60": 0.81
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 23,
+    "offset_s": 164.0585,
+    "drift_ppm": 414.9,
+    "fit_offset_s": 163.9203,
+    "resid_ms_median": 26.79,
+    "resid_ms_max": 52.39,
+    "verdict": "partial"
+   },
+   "files": [
+    "sub-14_ses-01_task-VI_run-3_channels.tsv",
+    "sub-14_ses-01_task-VI_run-3_eeg.bdf",
+    "sub-14_ses-01_task-VI_run-3_eeg.json",
+    "sub-14_ses-01_task-VI_run-3_events.json",
+    "sub-14_ses-01_task-VI_run-3_events.tsv"
+   ],
+   "source": "sub-14.zip!sub-14/ses-01/eeg/sub-14_ses-01_task-VI_run-3_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 903000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "14",
+   "ses": "01",
+   "task": "VI",
+   "run": "4",
+   "n_events": 30,
+   "duration_s": 909.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 6432.612,
+     "p5_uV": -3739.984,
+     "p95_uV": 12643.52,
+     "median_abs_dev_uV": 150.485,
+     "median_abs_diff_uV": 17.704
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 125189.16,
+     "ratio_60": 0.92
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 28,
+    "offset_s": -63.887,
+    "drift_ppm": 314.6,
+    "fit_offset_s": -63.9822,
+    "resid_ms_median": 17.6,
+    "resid_ms_max": 53.61,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-14_ses-01_task-VI_run-4_channels.tsv",
+    "sub-14_ses-01_task-VI_run-4_eeg.bdf",
+    "sub-14_ses-01_task-VI_run-4_eeg.json",
+    "sub-14_ses-01_task-VI_run-4_events.json",
+    "sub-14_ses-01_task-VI_run-4_events.tsv"
+   ],
+   "source": "sub-14.zip!sub-14/ses-01/eeg/sub-14_ses-01_task-VI_run-4_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 909000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "15",
+   "ses": "01",
+   "task": "VI",
+   "run": "1",
+   "n_events": 30,
+   "duration_s": 1209.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 3548.364,
+     "p5_uV": -6229.11,
+     "p95_uV": 5242.518,
+     "median_abs_dev_uV": 124.394,
+     "median_abs_diff_uV": 5.136
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 1113.55,
+     "ratio_60": 1.02
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 1,
+    "offset_s": 794.265,
+    "verdict": "none"
+   },
+   "files": [
+    "sub-15_ses-01_task-VI_run-1_channels.tsv",
+    "sub-15_ses-01_task-VI_run-1_eeg.bdf",
+    "sub-15_ses-01_task-VI_run-1_eeg.json",
+    "sub-15_ses-01_task-VI_run-1_events.json",
+    "sub-15_ses-01_task-VI_run-1_events.tsv"
+   ],
+   "source": "sub-15.zip!sub-15/ses-01/eeg/sub-15_ses-01_task-VI_run-1_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 1209000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "15",
+   "ses": "01",
+   "task": "VI",
+   "run": "2",
+   "n_events": 30,
+   "duration_s": 1120.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 2292.843,
+     "p5_uV": -4416.734,
+     "p95_uV": 5793.909,
+     "median_abs_dev_uV": 107.951,
+     "median_abs_diff_uV": 5.11
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 42.44,
+     "ratio_60": 1.15
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 1,
+    "offset_s": 795.954,
+    "verdict": "none"
+   },
+   "files": [
+    "sub-15_ses-01_task-VI_run-2_channels.tsv",
+    "sub-15_ses-01_task-VI_run-2_eeg.bdf",
+    "sub-15_ses-01_task-VI_run-2_eeg.json",
+    "sub-15_ses-01_task-VI_run-2_events.json",
+    "sub-15_ses-01_task-VI_run-2_events.tsv"
+   ],
+   "source": "sub-15.zip!sub-15/ses-01/eeg/sub-15_ses-01_task-VI_run-2_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 1120000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "15",
+   "ses": "01",
+   "task": "VI",
+   "run": "3",
+   "n_events": 30,
+   "duration_s": 1082.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 1471.183,
+     "p5_uV": -2975.465,
+     "p95_uV": 12214.966,
+     "median_abs_dev_uV": 44.132,
+     "median_abs_diff_uV": 3.804
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 287.07,
+     "ratio_60": 0.97
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 1,
+    "offset_s": 794.916,
+    "verdict": "none"
+   },
+   "files": [
+    "sub-15_ses-01_task-VI_run-3_channels.tsv",
+    "sub-15_ses-01_task-VI_run-3_eeg.bdf",
+    "sub-15_ses-01_task-VI_run-3_eeg.json",
+    "sub-15_ses-01_task-VI_run-3_events.json",
+    "sub-15_ses-01_task-VI_run-3_events.tsv"
+   ],
+   "source": "sub-15.zip!sub-15/ses-01/eeg/sub-15_ses-01_task-VI_run-3_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 1082000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "15",
+   "ses": "01",
+   "task": "VI",
+   "run": "4",
+   "n_events": 30,
+   "duration_s": 1093.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 1693.41,
+     "p5_uV": -3873.849,
+     "p95_uV": 8196.481,
+     "median_abs_dev_uV": 64.286,
+     "median_abs_diff_uV": 3.255
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 238.16,
+     "ratio_60": 1.18
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 1,
+    "offset_s": 795.953,
+    "verdict": "none"
+   },
+   "files": [
+    "sub-15_ses-01_task-VI_run-4_channels.tsv",
+    "sub-15_ses-01_task-VI_run-4_eeg.bdf",
+    "sub-15_ses-01_task-VI_run-4_eeg.json",
+    "sub-15_ses-01_task-VI_run-4_events.json",
+    "sub-15_ses-01_task-VI_run-4_events.tsv"
+   ],
+   "source": "sub-15.zip!sub-15/ses-01/eeg/sub-15_ses-01_task-VI_run-4_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 1093000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "16",
+   "ses": "01",
+   "task": "VI",
+   "run": "1",
+   "n_events": 30,
+   "duration_s": 1025.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 9518.893,
+     "p5_uV": -20290.32,
+     "p95_uV": 4904.299,
+     "median_abs_dev_uV": 32.071,
+     "median_abs_diff_uV": 4.276
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 645.78,
+     "ratio_60": 1.07
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 29,
+    "offset_s": -13.974,
+    "drift_ppm": 128.5,
+    "fit_offset_s": -14.0421,
+    "resid_ms_median": 1.37,
+    "resid_ms_max": 3.28,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-16_ses-01_task-VI_run-1_channels.tsv",
+    "sub-16_ses-01_task-VI_run-1_eeg.bdf",
+    "sub-16_ses-01_task-VI_run-1_eeg.json",
+    "sub-16_ses-01_task-VI_run-1_events.json",
+    "sub-16_ses-01_task-VI_run-1_events.tsv"
+   ],
+   "source": "sub-16.zip!sub-16/ses-01/eeg/sub-16_ses-01_task-VI_run-1_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 1025000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "16",
+   "ses": "01",
+   "task": "VI",
+   "run": "2",
+   "n_events": 30,
+   "duration_s": 1023.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 9863.658,
+     "p5_uV": -19733.581,
+     "p95_uV": 3264.176,
+     "median_abs_dev_uV": 27.272,
+     "median_abs_diff_uV": 3.685
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 526.36,
+     "ratio_60": 1.19
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 30,
+    "offset_s": -47.88,
+    "drift_ppm": 126.3,
+    "fit_offset_s": -47.9464,
+    "resid_ms_median": 3.31,
+    "resid_ms_max": 89.29,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-16_ses-01_task-VI_run-2_channels.tsv",
+    "sub-16_ses-01_task-VI_run-2_eeg.bdf",
+    "sub-16_ses-01_task-VI_run-2_eeg.json",
+    "sub-16_ses-01_task-VI_run-2_events.json",
+    "sub-16_ses-01_task-VI_run-2_events.tsv"
+   ],
+   "source": "sub-16.zip!sub-16/ses-01/eeg/sub-16_ses-01_task-VI_run-2_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 1023000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "16",
+   "ses": "01",
+   "task": "VI",
+   "run": "3",
+   "n_events": 30,
+   "duration_s": 1025.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 9205.897,
+     "p5_uV": -19702.259,
+     "p95_uV": 3862.576,
+     "median_abs_dev_uV": 39.673,
+     "median_abs_diff_uV": 5.877
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 293.42,
+     "ratio_60": 0.9
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 29,
+    "offset_s": -73.95,
+    "drift_ppm": 161.2,
+    "fit_offset_s": -74.0622,
+    "resid_ms_median": 14.74,
+    "resid_ms_max": 74.93,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-16_ses-01_task-VI_run-3_channels.tsv",
+    "sub-16_ses-01_task-VI_run-3_eeg.bdf",
+    "sub-16_ses-01_task-VI_run-3_eeg.json",
+    "sub-16_ses-01_task-VI_run-3_events.json",
+    "sub-16_ses-01_task-VI_run-3_events.tsv"
+   ],
+   "source": "sub-16.zip!sub-16/ses-01/eeg/sub-16_ses-01_task-VI_run-3_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 1025000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "16",
+   "ses": "01",
+   "task": "VI",
+   "run": "4",
+   "n_events": 30,
+   "duration_s": 1230.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 8269.298,
+     "p5_uV": -20152.901,
+     "p95_uV": 3248.666,
+     "median_abs_dev_uV": 50.638,
+     "median_abs_diff_uV": 5.213
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 538.77,
+     "ratio_60": 1.15
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 26,
+    "offset_s": -178.08,
+    "drift_ppm": 229.7,
+    "fit_offset_s": -178.1925,
+    "resid_ms_median": 23.96,
+    "resid_ms_max": 67.85,
+    "verdict": "partial"
+   },
+   "files": [
+    "sub-16_ses-01_task-VI_run-4_channels.tsv",
+    "sub-16_ses-01_task-VI_run-4_eeg.bdf",
+    "sub-16_ses-01_task-VI_run-4_eeg.json",
+    "sub-16_ses-01_task-VI_run-4_events.json",
+    "sub-16_ses-01_task-VI_run-4_events.tsv"
+   ],
+   "source": "sub-16.zip!sub-16/ses-01/eeg/sub-16_ses-01_task-VI_run-4_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 1230000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "17",
+   "ses": "01",
+   "task": "VI",
+   "run": "1",
+   "n_events": 30,
+   "duration_s": 888.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 6276.552,
+     "p5_uV": -9665.216,
+     "p95_uV": 6081.203,
+     "median_abs_dev_uV": 45.686,
+     "median_abs_diff_uV": 3.151
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 946.97,
+     "ratio_60": 0.9
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 23,
+    "offset_s": -142.9,
+    "drift_ppm": 335.1,
+    "fit_offset_s": -143.0104,
+    "resid_ms_median": 22.46,
+    "resid_ms_max": 58.19,
+    "verdict": "partial"
+   },
+   "files": [
+    "sub-17_ses-01_task-VI_run-1_channels.tsv",
+    "sub-17_ses-01_task-VI_run-1_eeg.bdf",
+    "sub-17_ses-01_task-VI_run-1_eeg.json",
+    "sub-17_ses-01_task-VI_run-1_events.json",
+    "sub-17_ses-01_task-VI_run-1_events.tsv"
+   ],
+   "source": "sub-17.zip!sub-17/ses-01/eeg/sub-17_ses-01_task-VI_run-1_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 888000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "17",
+   "ses": "01",
+   "task": "VI",
+   "run": "2",
+   "n_events": 30,
+   "duration_s": 938.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 5371.858,
+     "p5_uV": -10534.017,
+     "p95_uV": 7061.859,
+     "median_abs_dev_uV": 58.678,
+     "median_abs_diff_uV": 3.761
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 148.71,
+     "ratio_60": 1.01
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 25,
+    "offset_s": -5.782,
+    "drift_ppm": 388.5,
+    "fit_offset_s": -6.0145,
+    "resid_ms_median": 20.11,
+    "resid_ms_max": 56.43,
+    "verdict": "partial"
+   },
+   "files": [
+    "sub-17_ses-01_task-VI_run-2_channels.tsv",
+    "sub-17_ses-01_task-VI_run-2_eeg.bdf",
+    "sub-17_ses-01_task-VI_run-2_eeg.json",
+    "sub-17_ses-01_task-VI_run-2_events.json",
+    "sub-17_ses-01_task-VI_run-2_events.tsv"
+   ],
+   "source": "sub-17.zip!sub-17/ses-01/eeg/sub-17_ses-01_task-VI_run-2_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 938000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "17",
+   "ses": "01",
+   "task": "VI",
+   "run": "3",
+   "n_events": 30,
+   "duration_s": 943.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 4144.502,
+     "p5_uV": -7157.157,
+     "p95_uV": 8184.244,
+     "median_abs_dev_uV": 55.155,
+     "median_abs_diff_uV": 3.363
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 147.22,
+     "ratio_60": 1.0
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 24,
+    "offset_s": -139.894,
+    "drift_ppm": 409.6,
+    "fit_offset_s": -140.0772,
+    "resid_ms_median": 26.82,
+    "resid_ms_max": 55.39,
+    "verdict": "partial"
+   },
+   "files": [
+    "sub-17_ses-01_task-VI_run-3_channels.tsv",
+    "sub-17_ses-01_task-VI_run-3_eeg.bdf",
+    "sub-17_ses-01_task-VI_run-3_eeg.json",
+    "sub-17_ses-01_task-VI_run-3_events.json",
+    "sub-17_ses-01_task-VI_run-3_events.tsv"
+   ],
+   "source": "sub-17.zip!sub-17/ses-01/eeg/sub-17_ses-01_task-VI_run-3_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 943000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "17",
+   "ses": "01",
+   "task": "VI",
+   "run": "4",
+   "n_events": 30,
+   "duration_s": 919.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 5080.713,
+     "p5_uV": -8982.994,
+     "p95_uV": 9916.942,
+     "median_abs_dev_uV": 47.713,
+     "median_abs_diff_uV": 3.045
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 480.71,
+     "ratio_60": 0.92
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 27,
+    "offset_s": -88.89,
+    "drift_ppm": 424.4,
+    "fit_offset_s": -89.0887,
+    "resid_ms_median": 25.76,
+    "resid_ms_max": 60.33,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-17_ses-01_task-VI_run-4_channels.tsv",
+    "sub-17_ses-01_task-VI_run-4_eeg.bdf",
+    "sub-17_ses-01_task-VI_run-4_eeg.json",
+    "sub-17_ses-01_task-VI_run-4_events.json",
+    "sub-17_ses-01_task-VI_run-4_events.tsv"
+   ],
+   "source": "sub-17.zip!sub-17/ses-01/eeg/sub-17_ses-01_task-VI_run-4_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 919000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "18",
+   "ses": "01",
+   "task": "VI",
+   "run": "1",
+   "n_events": 30,
+   "duration_s": 888.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 6276.552,
+     "p5_uV": -9665.216,
+     "p95_uV": 6081.203,
+     "median_abs_dev_uV": 45.686,
+     "median_abs_diff_uV": 3.151
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 946.97,
+     "ratio_60": 0.9
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 26,
+    "offset_s": -154.886,
+    "drift_ppm": 412.5,
+    "fit_offset_s": -155.1121,
+    "resid_ms_median": 25.47,
+    "resid_ms_max": 55.41,
+    "verdict": "partial"
+   },
+   "files": [
+    "sub-18_ses-01_task-VI_run-1_channels.tsv",
+    "sub-18_ses-01_task-VI_run-1_eeg.bdf",
+    "sub-18_ses-01_task-VI_run-1_eeg.json",
+    "sub-18_ses-01_task-VI_run-1_events.json",
+    "sub-18_ses-01_task-VI_run-1_events.tsv"
+   ],
+   "source": "sub-18.zip!sub-18/ses-01/eeg/sub-18_ses-01_task-VI_run-1_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 888000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "18",
+   "ses": "01",
+   "task": "VI",
+   "run": "2",
+   "n_events": 30,
+   "duration_s": 938.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 5371.858,
+     "p5_uV": -10534.017,
+     "p95_uV": 7061.859,
+     "median_abs_dev_uV": 58.678,
+     "median_abs_diff_uV": 3.761
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 148.71,
+     "ratio_60": 1.01
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 24,
+    "offset_s": 5.5065,
+    "drift_ppm": 402.3,
+    "fit_offset_s": 5.3332,
+    "resid_ms_median": 24.58,
+    "resid_ms_max": 63.1,
+    "verdict": "partial"
+   },
+   "files": [
+    "sub-18_ses-01_task-VI_run-2_channels.tsv",
+    "sub-18_ses-01_task-VI_run-2_eeg.bdf",
+    "sub-18_ses-01_task-VI_run-2_eeg.json",
+    "sub-18_ses-01_task-VI_run-2_events.json",
+    "sub-18_ses-01_task-VI_run-2_events.tsv"
+   ],
+   "source": "sub-18.zip!sub-18/ses-01/eeg/sub-18_ses-01_task-VI_run-2_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 938000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "18",
+   "ses": "01",
+   "task": "VI",
+   "run": "3",
+   "n_events": 30,
+   "duration_s": 943.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 4144.502,
+     "p5_uV": -7157.157,
+     "p95_uV": 8184.244,
+     "median_abs_dev_uV": 55.155,
+     "median_abs_diff_uV": 3.363
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 147.22,
+     "ratio_60": 1.0
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 24,
+    "offset_s": -46.9105,
+    "drift_ppm": 444.6,
+    "fit_offset_s": -47.0621,
+    "resid_ms_median": 23.49,
+    "resid_ms_max": 53.27,
+    "verdict": "partial"
+   },
+   "files": [
+    "sub-18_ses-01_task-VI_run-3_channels.tsv",
+    "sub-18_ses-01_task-VI_run-3_eeg.bdf",
+    "sub-18_ses-01_task-VI_run-3_eeg.json",
+    "sub-18_ses-01_task-VI_run-3_events.json",
+    "sub-18_ses-01_task-VI_run-3_events.tsv"
+   ],
+   "source": "sub-18.zip!sub-18/ses-01/eeg/sub-18_ses-01_task-VI_run-3_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 943000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "18",
+   "ses": "01",
+   "task": "VI",
+   "run": "4",
+   "n_events": 30,
+   "duration_s": 943.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 4144.502,
+     "p5_uV": -7157.157,
+     "p95_uV": 8184.244,
+     "median_abs_dev_uV": 55.155,
+     "median_abs_diff_uV": 3.363
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 147.22,
+     "ratio_60": 1.0
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 26,
+    "offset_s": 61.301,
+    "drift_ppm": 399.8,
+    "fit_offset_s": 61.1707,
+    "resid_ms_median": 24.27,
+    "resid_ms_max": 54.23,
+    "verdict": "partial"
+   },
+   "files": [
+    "sub-18_ses-01_task-VI_run-4_channels.tsv",
+    "sub-18_ses-01_task-VI_run-4_eeg.bdf",
+    "sub-18_ses-01_task-VI_run-4_eeg.json",
+    "sub-18_ses-01_task-VI_run-4_events.json",
+    "sub-18_ses-01_task-VI_run-4_events.tsv"
+   ],
+   "source": "sub-18.zip!sub-18/ses-01/eeg/sub-18_ses-01_task-VI_run-4_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 943000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "19",
+   "ses": "01",
+   "task": "VI",
+   "run": "1",
+   "n_events": 30,
+   "duration_s": 906.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 7632.403,
+     "p5_uV": -18820.233,
+     "p95_uV": 6048.445,
+     "median_abs_dev_uV": 190.8,
+     "median_abs_diff_uV": 2.365
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 164.11,
+     "ratio_60": 1.0
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 26,
+    "offset_s": 33.281,
+    "drift_ppm": 419.1,
+    "fit_offset_s": 33.1017,
+    "resid_ms_median": 23.51,
+    "resid_ms_max": 60.1,
+    "verdict": "partial"
+   },
+   "files": [
+    "sub-19_ses-01_task-VI_run-1_channels.tsv",
+    "sub-19_ses-01_task-VI_run-1_eeg.bdf",
+    "sub-19_ses-01_task-VI_run-1_eeg.json",
+    "sub-19_ses-01_task-VI_run-1_events.json",
+    "sub-19_ses-01_task-VI_run-1_events.tsv"
+   ],
+   "source": "sub-19.zip!sub-19/ses-01/eeg/sub-19_ses-01_task-VI_run-1_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 906000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "19",
+   "ses": "01",
+   "task": "VI",
+   "run": "2",
+   "n_events": 30,
+   "duration_s": 895.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 9194.351,
+     "p5_uV": -16889.698,
+     "p95_uV": 3323.852,
+     "median_abs_dev_uV": 26.919,
+     "median_abs_diff_uV": 1.878
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 61.39,
+     "ratio_60": 0.8
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 27,
+    "offset_s": -67.8915,
+    "drift_ppm": 408.2,
+    "fit_offset_s": -68.0552,
+    "resid_ms_median": 24.61,
+    "resid_ms_max": 60.93,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-19_ses-01_task-VI_run-2_channels.tsv",
+    "sub-19_ses-01_task-VI_run-2_eeg.bdf",
+    "sub-19_ses-01_task-VI_run-2_eeg.json",
+    "sub-19_ses-01_task-VI_run-2_events.json",
+    "sub-19_ses-01_task-VI_run-2_events.tsv"
+   ],
+   "source": "sub-19.zip!sub-19/ses-01/eeg/sub-19_ses-01_task-VI_run-2_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 895000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "19",
+   "ses": "01",
+   "task": "VI",
+   "run": "3",
+   "n_events": 30,
+   "duration_s": 924.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 8457.857,
+     "p5_uV": -15966.772,
+     "p95_uV": 4031.625,
+     "median_abs_dev_uV": 40.99,
+     "median_abs_diff_uV": 1.301
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 34.14,
+     "ratio_60": 1.49
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 27,
+    "offset_s": 33.108,
+    "drift_ppm": 333.5,
+    "fit_offset_s": 33.0158,
+    "resid_ms_median": 19.87,
+    "resid_ms_max": 55.11,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-19_ses-01_task-VI_run-3_channels.tsv",
+    "sub-19_ses-01_task-VI_run-3_eeg.bdf",
+    "sub-19_ses-01_task-VI_run-3_eeg.json",
+    "sub-19_ses-01_task-VI_run-3_events.json",
+    "sub-19_ses-01_task-VI_run-3_events.tsv"
+   ],
+   "source": "sub-19.zip!sub-19/ses-01/eeg/sub-19_ses-01_task-VI_run-3_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 924000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "19",
+   "ses": "01",
+   "task": "VI",
+   "run": "4",
+   "n_events": 30,
+   "duration_s": 896.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 7656.87,
+     "p5_uV": -15509.583,
+     "p95_uV": 4217.278,
+     "median_abs_dev_uV": 41.715,
+     "median_abs_diff_uV": 2.167
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 34.04,
+     "ratio_60": 0.93
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 25,
+    "offset_s": 87.3855,
+    "drift_ppm": 412.5,
+    "fit_offset_s": 87.2367,
+    "resid_ms_median": 25.33,
+    "resid_ms_max": 59.87,
+    "verdict": "partial"
+   },
+   "files": [
+    "sub-19_ses-01_task-VI_run-4_channels.tsv",
+    "sub-19_ses-01_task-VI_run-4_eeg.bdf",
+    "sub-19_ses-01_task-VI_run-4_eeg.json",
+    "sub-19_ses-01_task-VI_run-4_events.json",
+    "sub-19_ses-01_task-VI_run-4_events.tsv"
+   ],
+   "source": "sub-19.zip!sub-19/ses-01/eeg/sub-19_ses-01_task-VI_run-4_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 896000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "20",
+   "ses": "01",
+   "task": "VI",
+   "run": "1",
+   "n_events": 30,
+   "duration_s": 953.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 2618.757,
+     "p5_uV": -8636.927,
+     "p95_uV": 5912.583,
+     "median_abs_dev_uV": 153.497,
+     "median_abs_diff_uV": 2.271
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 149.29,
+     "ratio_60": 1.14
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 24,
+    "offset_s": -194.514,
+    "drift_ppm": 439.3,
+    "fit_offset_s": -194.767,
+    "resid_ms_median": 23.04,
+    "resid_ms_max": 47.76,
+    "verdict": "partial"
+   },
+   "files": [
+    "sub-20_ses-01_task-VI_run-1_channels.tsv",
+    "sub-20_ses-01_task-VI_run-1_eeg.bdf",
+    "sub-20_ses-01_task-VI_run-1_eeg.json",
+    "sub-20_ses-01_task-VI_run-1_events.json",
+    "sub-20_ses-01_task-VI_run-1_events.tsv"
+   ],
+   "source": "sub-20.zip!sub-20/ses-01/eeg/sub-20_ses-01_task-VI_run-1_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 953000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "20",
+   "ses": "01",
+   "task": "VI",
+   "run": "2",
+   "n_events": 30,
+   "duration_s": 953.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 3292.754,
+     "p5_uV": -12229.589,
+     "p95_uV": 2501.437,
+     "median_abs_dev_uV": 91.904,
+     "median_abs_diff_uV": 2.357
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 166.61,
+     "ratio_60": 0.91
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 26,
+    "offset_s": 76.2095,
+    "drift_ppm": 415.0,
+    "fit_offset_s": 76.0702,
+    "resid_ms_median": 26.39,
+    "resid_ms_max": 47.56,
+    "verdict": "partial"
+   },
+   "files": [
+    "sub-20_ses-01_task-VI_run-2_channels.tsv",
+    "sub-20_ses-01_task-VI_run-2_eeg.bdf",
+    "sub-20_ses-01_task-VI_run-2_eeg.json",
+    "sub-20_ses-01_task-VI_run-2_events.json",
+    "sub-20_ses-01_task-VI_run-2_events.tsv"
+   ],
+   "source": "sub-20.zip!sub-20/ses-01/eeg/sub-20_ses-01_task-VI_run-2_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 953000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "20",
+   "ses": "01",
+   "task": "VI",
+   "run": "3",
+   "n_events": 30,
+   "duration_s": 930.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 3719.508,
+     "p5_uV": -11950.948,
+     "p95_uV": 1430.735,
+     "median_abs_dev_uV": 83.466,
+     "median_abs_diff_uV": 2.011
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 114.98,
+     "ratio_60": 0.9
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 26,
+    "offset_s": 46.491,
+    "drift_ppm": 423.1,
+    "fit_offset_s": 46.2905,
+    "resid_ms_median": 24.97,
+    "resid_ms_max": 65.28,
+    "verdict": "partial"
+   },
+   "files": [
+    "sub-20_ses-01_task-VI_run-3_channels.tsv",
+    "sub-20_ses-01_task-VI_run-3_eeg.bdf",
+    "sub-20_ses-01_task-VI_run-3_eeg.json",
+    "sub-20_ses-01_task-VI_run-3_events.json",
+    "sub-20_ses-01_task-VI_run-3_events.tsv"
+   ],
+   "source": "sub-20.zip!sub-20/ses-01/eeg/sub-20_ses-01_task-VI_run-3_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 930000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "20",
+   "ses": "01",
+   "task": "VI",
+   "run": "4",
+   "n_events": 30,
+   "duration_s": 936.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 3567.689,
+     "p5_uV": -11500.727,
+     "p95_uV": 2317.202,
+     "median_abs_dev_uV": 74.621,
+     "median_abs_diff_uV": 1.854
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 69.46,
+     "ratio_60": 0.94
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 25,
+    "offset_s": -33.702,
+    "drift_ppm": 445.8,
+    "fit_offset_s": -33.8841,
+    "resid_ms_median": 23.39,
+    "resid_ms_max": 51.92,
+    "verdict": "partial"
+   },
+   "files": [
+    "sub-20_ses-01_task-VI_run-4_channels.tsv",
+    "sub-20_ses-01_task-VI_run-4_eeg.bdf",
+    "sub-20_ses-01_task-VI_run-4_eeg.json",
+    "sub-20_ses-01_task-VI_run-4_events.json",
+    "sub-20_ses-01_task-VI_run-4_events.tsv"
+   ],
+   "source": "sub-20.zip!sub-20/ses-01/eeg/sub-20_ses-01_task-VI_run-4_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 936000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "21",
+   "ses": "01",
+   "task": "VI",
+   "run": "1",
+   "n_events": 30,
+   "duration_s": 927.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 6054.723,
+     "p5_uV": -11273.124,
+     "p95_uV": 15389.835,
+     "median_abs_dev_uV": 77.386,
+     "median_abs_diff_uV": 5.484
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 18518.6,
+     "ratio_60": 0.97
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 25,
+    "offset_s": -174.468,
+    "drift_ppm": 403.2,
+    "fit_offset_s": -174.6934,
+    "resid_ms_median": 28.71,
+    "resid_ms_max": 66.52,
+    "verdict": "partial"
+   },
+   "files": [
+    "sub-21_ses-01_task-VI_run-1_channels.tsv",
+    "sub-21_ses-01_task-VI_run-1_eeg.bdf",
+    "sub-21_ses-01_task-VI_run-1_eeg.json",
+    "sub-21_ses-01_task-VI_run-1_events.json",
+    "sub-21_ses-01_task-VI_run-1_events.tsv"
+   ],
+   "source": "sub-21.zip!sub-21/ses-01/eeg/sub-21_ses-01_task-VI_run-1_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 927000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "21",
+   "ses": "01",
+   "task": "VI",
+   "run": "2",
+   "n_events": 30,
+   "duration_s": 913.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 3444.567,
+     "p5_uV": -6258.696,
+     "p95_uV": 16901.354,
+     "median_abs_dev_uV": 53.467,
+     "median_abs_diff_uV": 4.061
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 11636.79,
+     "ratio_60": 1.0
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 27,
+    "offset_s": -126.9,
+    "drift_ppm": 377.0,
+    "fit_offset_s": -127.116,
+    "resid_ms_median": 22.71,
+    "resid_ms_max": 57.6,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-21_ses-01_task-VI_run-2_channels.tsv",
+    "sub-21_ses-01_task-VI_run-2_eeg.bdf",
+    "sub-21_ses-01_task-VI_run-2_eeg.json",
+    "sub-21_ses-01_task-VI_run-2_events.json",
+    "sub-21_ses-01_task-VI_run-2_events.tsv"
+   ],
+   "source": "sub-21.zip!sub-21/ses-01/eeg/sub-21_ses-01_task-VI_run-2_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 913000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "21",
+   "ses": "01",
+   "task": "VI",
+   "run": "3",
+   "n_events": 30,
+   "duration_s": 870.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 2076.409,
+     "p5_uV": -4000.903,
+     "p95_uV": 18265.658,
+     "median_abs_dev_uV": 47.973,
+     "median_abs_diff_uV": 4.172
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 10095.48,
+     "ratio_60": 1.04
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 27,
+    "offset_s": -46.685,
+    "drift_ppm": 414.7,
+    "fit_offset_s": -46.8843,
+    "resid_ms_median": 23.17,
+    "resid_ms_max": 91.78,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-21_ses-01_task-VI_run-3_channels.tsv",
+    "sub-21_ses-01_task-VI_run-3_eeg.bdf",
+    "sub-21_ses-01_task-VI_run-3_eeg.json",
+    "sub-21_ses-01_task-VI_run-3_events.json",
+    "sub-21_ses-01_task-VI_run-3_events.tsv"
+   ],
+   "source": "sub-21.zip!sub-21/ses-01/eeg/sub-21_ses-01_task-VI_run-3_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 870000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "21",
+   "ses": "01",
+   "task": "VI",
+   "run": "4",
+   "n_events": 30,
+   "duration_s": 945.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 1903.449,
+     "p5_uV": -3262.138,
+     "p95_uV": 18935.692,
+     "median_abs_dev_uV": 40.375,
+     "median_abs_diff_uV": 2.447
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 1323.52,
+     "ratio_60": 1.05
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 26,
+    "offset_s": -16.0975,
+    "drift_ppm": 409.8,
+    "fit_offset_s": -16.287,
+    "resid_ms_median": 24.36,
+    "resid_ms_max": 57.49,
+    "verdict": "partial"
+   },
+   "files": [
+    "sub-21_ses-01_task-VI_run-4_channels.tsv",
+    "sub-21_ses-01_task-VI_run-4_eeg.bdf",
+    "sub-21_ses-01_task-VI_run-4_eeg.json",
+    "sub-21_ses-01_task-VI_run-4_events.json",
+    "sub-21_ses-01_task-VI_run-4_events.tsv"
+   ],
+   "source": "sub-21.zip!sub-21/ses-01/eeg/sub-21_ses-01_task-VI_run-4_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 945000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "22",
+   "ses": "01",
+   "task": "VI",
+   "run": "1",
+   "n_events": 30,
+   "duration_s": 928.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 7161.029,
+     "p5_uV": -11570.615,
+     "p95_uV": 14233.303,
+     "median_abs_dev_uV": 95.342,
+     "median_abs_diff_uV": 7.527
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 99327.04,
+     "ratio_60": 0.99
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 24,
+    "offset_s": -206.874,
+    "drift_ppm": 386.9,
+    "fit_offset_s": -207.052,
+    "resid_ms_median": 19.75,
+    "resid_ms_max": 65.58,
+    "verdict": "partial"
+   },
+   "files": [
+    "sub-22_ses-01_task-VI_run-1_channels.tsv",
+    "sub-22_ses-01_task-VI_run-1_eeg.bdf",
+    "sub-22_ses-01_task-VI_run-1_eeg.json",
+    "sub-22_ses-01_task-VI_run-1_events.json",
+    "sub-22_ses-01_task-VI_run-1_events.tsv"
+   ],
+   "source": "sub-22.zip!sub-22/ses-01/eeg/sub-22_ses-01_task-VI_run-1_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 928000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "22",
+   "ses": "01",
+   "task": "VI",
+   "run": "2",
+   "n_events": 30,
+   "duration_s": 928.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 6568.039,
+     "p5_uV": -10237.732,
+     "p95_uV": 11421.185,
+     "median_abs_dev_uV": 106.35,
+     "median_abs_diff_uV": 4.947
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 16875.68,
+     "ratio_60": 1.02
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 28,
+    "offset_s": -19.638,
+    "drift_ppm": 336.9,
+    "fit_offset_s": -19.7368,
+    "resid_ms_median": 20.66,
+    "resid_ms_max": 57.27,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-22_ses-01_task-VI_run-2_channels.tsv",
+    "sub-22_ses-01_task-VI_run-2_eeg.bdf",
+    "sub-22_ses-01_task-VI_run-2_eeg.json",
+    "sub-22_ses-01_task-VI_run-2_events.json",
+    "sub-22_ses-01_task-VI_run-2_events.tsv"
+   ],
+   "source": "sub-22.zip!sub-22/ses-01/eeg/sub-22_ses-01_task-VI_run-2_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 928000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "22",
+   "ses": "01",
+   "task": "VI",
+   "run": "3",
+   "n_events": 30,
+   "duration_s": 870.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 5571.772,
+     "p5_uV": -10505.977,
+     "p95_uV": 10298.221,
+     "median_abs_dev_uV": 84.62,
+     "median_abs_diff_uV": 5.252
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 59637.81,
+     "ratio_60": 1.02
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 22,
+    "offset_s": -46.689,
+    "drift_ppm": 447.2,
+    "fit_offset_s": -46.9224,
+    "resid_ms_median": 24.78,
+    "resid_ms_max": 51.21,
+    "verdict": "partial"
+   },
+   "files": [
+    "sub-22_ses-01_task-VI_run-3_channels.tsv",
+    "sub-22_ses-01_task-VI_run-3_eeg.bdf",
+    "sub-22_ses-01_task-VI_run-3_eeg.json",
+    "sub-22_ses-01_task-VI_run-3_events.json",
+    "sub-22_ses-01_task-VI_run-3_events.tsv"
+   ],
+   "source": "sub-22.zip!sub-22/ses-01/eeg/sub-22_ses-01_task-VI_run-3_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 870000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "22",
+   "ses": "01",
+   "task": "VI",
+   "run": "4",
+   "n_events": 30,
+   "duration_s": 904.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 4886.415,
+     "p5_uV": -10798.146,
+     "p95_uV": 9897.95,
+     "median_abs_dev_uV": 62.14,
+     "median_abs_diff_uV": 5.598
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 19389.84,
+     "ratio_60": 1.1
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 28,
+    "offset_s": -102.812,
+    "drift_ppm": 319.5,
+    "fit_offset_s": -102.9244,
+    "resid_ms_median": 16.19,
+    "resid_ms_max": 60.53,
+    "verdict": "shared"
+   },
+   "files": [
+    "sub-22_ses-01_task-VI_run-4_channels.tsv",
+    "sub-22_ses-01_task-VI_run-4_eeg.bdf",
+    "sub-22_ses-01_task-VI_run-4_eeg.json",
+    "sub-22_ses-01_task-VI_run-4_events.json",
+    "sub-22_ses-01_task-VI_run-4_events.tsv"
+   ],
+   "source": "sub-22.zip!sub-22/ses-01/eeg/sub-22_ses-01_task-VI_run-4_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 904000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "23",
+   "ses": "01",
+   "task": "VI",
+   "run": "1",
+   "n_events": 30,
+   "duration_s": 1064.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 6421.935,
+     "p5_uV": -17156.404,
+     "p95_uV": 4304.883,
+     "median_abs_dev_uV": 35.526,
+     "median_abs_diff_uV": 1.64
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 1090.99,
+     "ratio_60": 0.84
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 24,
+    "offset_s": 60.11,
+    "drift_ppm": 411.0,
+    "fit_offset_s": 59.9216,
+    "resid_ms_median": 26.72,
+    "resid_ms_max": 52.53,
+    "verdict": "partial"
+   },
+   "files": [
+    "sub-23_ses-01_task-VI_run-1_channels.tsv",
+    "sub-23_ses-01_task-VI_run-1_eeg.bdf",
+    "sub-23_ses-01_task-VI_run-1_eeg.json",
+    "sub-23_ses-01_task-VI_run-1_events.json",
+    "sub-23_ses-01_task-VI_run-1_events.tsv"
+   ],
+   "source": "sub-23.zip!sub-23/ses-01/eeg/sub-23_ses-01_task-VI_run-1_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 1064000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "23",
+   "ses": "01",
+   "task": "VI",
+   "run": "2",
+   "n_events": 30,
+   "duration_s": 896.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 8826.355,
+     "p5_uV": -16990.642,
+     "p95_uV": 4626.616,
+     "median_abs_dev_uV": 26.382,
+     "median_abs_diff_uV": 1.684
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 259.65,
+     "ratio_60": 1.19
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 25,
+    "offset_s": 87.0945,
+    "drift_ppm": 415.7,
+    "fit_offset_s": 86.9482,
+    "resid_ms_median": 26.08,
+    "resid_ms_max": 65.09,
+    "verdict": "partial"
+   },
+   "files": [
+    "sub-23_ses-01_task-VI_run-2_channels.tsv",
+    "sub-23_ses-01_task-VI_run-2_eeg.bdf",
+    "sub-23_ses-01_task-VI_run-2_eeg.json",
+    "sub-23_ses-01_task-VI_run-2_events.json",
+    "sub-23_ses-01_task-VI_run-2_events.tsv"
+   ],
+   "source": "sub-23.zip!sub-23/ses-01/eeg/sub-23_ses-01_task-VI_run-2_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 896000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "23",
+   "ses": "01",
+   "task": "VI",
+   "run": "3",
+   "n_events": 30,
+   "duration_s": 866.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 6529.584,
+     "p5_uV": -16463.064,
+     "p95_uV": 6617.67,
+     "median_abs_dev_uV": 37.751,
+     "median_abs_diff_uV": 2.188
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 353.72,
+     "ratio_60": 1.0
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 24,
+    "offset_s": -46.7385,
+    "drift_ppm": 411.5,
+    "fit_offset_s": -46.9116,
+    "resid_ms_median": 24.92,
+    "resid_ms_max": 58.07,
+    "verdict": "partial"
+   },
+   "files": [
+    "sub-23_ses-01_task-VI_run-3_channels.tsv",
+    "sub-23_ses-01_task-VI_run-3_eeg.bdf",
+    "sub-23_ses-01_task-VI_run-3_eeg.json",
+    "sub-23_ses-01_task-VI_run-3_events.json",
+    "sub-23_ses-01_task-VI_run-3_events.tsv"
+   ],
+   "source": "sub-23.zip!sub-23/ses-01/eeg/sub-23_ses-01_task-VI_run-3_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 866000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  },
+  {
+   "sub": "23",
+   "ses": "01",
+   "task": "VI",
+   "run": "4",
+   "n_events": 30,
+   "duration_s": 868.0,
+   "units": {
+    "eeg": {
+     "median_abs_uV": 5842.298,
+     "p5_uV": -14437.129,
+     "p95_uV": 8389.716,
+     "median_abs_dev_uV": 27.201,
+     "median_abs_diff_uV": 1.665
+    },
+    "line_noise": {
+     "detected_hz": 50,
+     "ratio_50": 348.2,
+     "ratio_60": 1.08
+    }
+   },
+   "sync": {
+    "n_a": 30,
+    "n_b": 30,
+    "tol_s": 0.15,
+    "matched": 24,
+    "offset_s": -47.643,
+    "drift_ppm": 454.2,
+    "fit_offset_s": -47.8368,
+    "resid_ms_median": 26.79,
+    "resid_ms_max": 50.43,
+    "verdict": "partial"
+   },
+   "files": [
+    "sub-23_ses-01_task-VI_run-4_channels.tsv",
+    "sub-23_ses-01_task-VI_run-4_eeg.bdf",
+    "sub-23_ses-01_task-VI_run-4_eeg.json",
+    "sub-23_ses-01_task-VI_run-4_events.json",
+    "sub-23_ses-01_task-VI_run-4_events.tsv"
+   ],
+   "source": "sub-23.zip!sub-23/ses-01/eeg/sub-23_ses-01_task-VI_run-4_eeg",
+   "sampling_frequency": 1000.0,
+   "n_samples": 868000,
+   "channel_types": {
+    "eeg": 32,
+    "stim": 1
+   },
+   "copy_data_bytes_equal": true
+  }
+ ],
+ "events_vs_status": [
+  {
+   "sub": "01",
+   "run": "1",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "01",
+   "run": "2",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "01",
+   "run": "3",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "01",
+   "run": "4",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "02",
+   "run": "1",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "02",
+   "run": "2",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "02",
+   "run": "3",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "02",
+   "run": "4",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "03",
+   "run": "1",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "03",
+   "run": "2",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "03",
+   "run": "3",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "03",
+   "run": "4",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "04",
+   "run": "1",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": false
+  },
+  {
+   "sub": "04",
+   "run": "2",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "04",
+   "run": "3",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "04",
+   "run": "4",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "05",
+   "run": "1",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "05",
+   "run": "2",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "05",
+   "run": "3",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "05",
+   "run": "4",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "06",
+   "run": "1",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "06",
+   "run": "2",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "06",
+   "run": "3",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "06",
+   "run": "4",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "07",
+   "run": "1",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "07",
+   "run": "2",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "07",
+   "run": "3",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "07",
+   "run": "4",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "08",
+   "run": "1",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "08",
+   "run": "2",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "08",
+   "run": "3",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "08",
+   "run": "4",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "09",
+   "run": "1",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "09",
+   "run": "2",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "09",
+   "run": "3",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "09",
+   "run": "4",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "10",
+   "run": "1",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "10",
+   "run": "2",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "10",
+   "run": "3",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "10",
+   "run": "4",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "11",
+   "run": "1",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "11",
+   "run": "2",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "11",
+   "run": "3",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "11",
+   "run": "4",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "12",
+   "run": "1",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "12",
+   "run": "2",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "12",
+   "run": "3",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "12",
+   "run": "4",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "13",
+   "run": "1",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "13",
+   "run": "2",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "13",
+   "run": "3",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "13",
+   "run": "4",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "14",
+   "run": "1",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "14",
+   "run": "2",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "14",
+   "run": "3",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "14",
+   "run": "4",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "15",
+   "run": "1",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "15",
+   "run": "2",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "15",
+   "run": "3",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "15",
+   "run": "4",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "16",
+   "run": "1",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "16",
+   "run": "2",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "16",
+   "run": "3",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "16",
+   "run": "4",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "17",
+   "run": "1",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "17",
+   "run": "2",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "17",
+   "run": "3",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "17",
+   "run": "4",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "18",
+   "run": "1",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "18",
+   "run": "2",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "18",
+   "run": "3",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "18",
+   "run": "4",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "19",
+   "run": "1",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "19",
+   "run": "2",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "19",
+   "run": "3",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "19",
+   "run": "4",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "20",
+   "run": "1",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "20",
+   "run": "2",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "20",
+   "run": "3",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "20",
+   "run": "4",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "21",
+   "run": "1",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "21",
+   "run": "2",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "21",
+   "run": "3",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "21",
+   "run": "4",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "22",
+   "run": "1",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "22",
+   "run": "2",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "22",
+   "run": "3",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "22",
+   "run": "4",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "23",
+   "run": "1",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "23",
+   "run": "2",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "23",
+   "run": "3",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  },
+  {
+   "sub": "23",
+   "run": "4",
+   "events": 30,
+   "status_triggers": 30,
+   "equal": true
+  }
+ ]
+}
