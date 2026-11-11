@@ -1,24 +1,24 @@
-participant_id	sex	age      hand	age
-sub-01	M	25	25
-sub-02	M	21	21
-sub-03	M	21	21
-sub-04	M	21	21
-sub-05	M	21	21
-sub-06	M	21	21
-sub-07	M	21	21
-sub-08	M	19	19
-sub-09	M	19	19
-sub-10	M	20	20
-sub-11	M	20	20
-sub-12	M	20	20
-sub-13	M	23	23
-sub-14	M	23	23
-sub-15	M	23	23
-sub-16	M	23	23
-sub-17	M	23	23
-sub-18	M	23	23
-sub-19	M	23	23
-sub-20	M	23	23
-sub-21	M	23	23
-sub-22	M	24	24
-sub-23	M	24	24
+participant_id	sex	age      hand	age	handedness
+sub-01	M	25	25	R
+sub-02	M	21	21	R
+sub-03	M	21	21	R
+sub-04	M	21	21	R
+sub-05	M	21	21	R
+sub-06	M	21	21	R
+sub-07	M	21	21	R
+sub-08	M	19	19	R
+sub-09	M	19	19	R
+sub-10	M	20	20	R
+sub-11	M	20	20	R
+sub-12	M	20	20	R
+sub-13	M	23	23	R
+sub-14	M	23	23	R
+sub-15	M	23	23	R
+sub-16	M	23	23	R
+sub-17	M	23	23	R
+sub-18	M	23	23	R
+sub-19	M	23	23	R
+sub-20	M	23	23	R
+sub-21	M	23	23	R
+sub-22	M	24	24	R
+sub-23	M	24	24	R

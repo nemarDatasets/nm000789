@@ -14,5 +14,12 @@
   "age": {
     "Description": "age of the participant",
     "Units": "years"
+  },
+  "handedness": {
+    "Description": "Handedness of the participant, as given per participant by the source participants.tsv (fourth cell of each row; the source header names it 'hand' in the cell 'age      hand')",
+    "Levels": {
+      "R": "right"
+    },
+    "Source": "Per-participant values from the source table sourcedata/figshare_30958199/participants.tsv (column '(col 4)'); source rows matched to participant_id with the conversion subject map. Added by the wave E demographics lane."
   }
 }
