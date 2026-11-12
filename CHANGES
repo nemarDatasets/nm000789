@@ -1,3 +1,8 @@
+1.0.6
+  - Track 2 wave DCE follow-up (Bruno 2026-11-11), additions only: payload kinds that the earlier wave DCE commit did not add; nothing already in the deposit was changed.
+  - 93 events.json file(s): Levels of the "trial_type" column added (558 code(s)); existing Levels kept.
+  - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json, entry 1 of "followups" (the earlier record kept as it was).
+
 1.0.5
   - Track 2 wave DCE enrichment (Bruno 2026-11-11), additions only: nothing already in the deposit was changed.
   - participants.tsv: column(s) handedness added from per-participant source tables; descriptions in participants.json.

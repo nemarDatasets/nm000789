@@ -14,6 +14,14 @@
         "Description": "The event code (also known as trigger code or event ID) associated with the event."
     },
     "trial_type": {
-        "Description": "The type, category, or name of the event."
+        "Description": "The type, category, or name of the event.",
+        "Levels": {
+            "1": "imagery of the letter A",
+            "2": "imagery of a cup",
+            "3": "imagery of a dog",
+            "A": "meaning not stated in the source",
+            "cup": "meaning not stated in the source",
+            "dog": "meaning not stated in the source"
+        }
     }
 }
