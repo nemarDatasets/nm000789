@@ -84,7 +84,7 @@ Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 
 
 - Repository record: Zhengshuang Li (first author) (2026). EEG-fNIRS视觉影像数据集. https://doi.org/10.6084/m9.figshare.30958199.v4
 - Association with this dataset: no-paper (data statement: figshare record + attached README.txt of this release / deposit ReferencesAndLinks doi:10.6084/m9.figshare.30958199.v4; N: 23 participants / deposit Current exact main: 23 subjects; nirs92, eeg92; task: visual imagery of a dog, a cup and the letter A / deposit Current tasks {"VI": 92}; device: 'ETG-one system', 8 light sources and 7 detectors, CW / deposit Current NIRS metadata: {"Manufacturer": null, "ManufacturersModelName": null, "SamplingF [...]; authors: Zhengshuang Li (figshare creator) / deposit Authors: Li Zhengshaung; Liu Yao; ... Fu Yunfa).
-- Checked against this deposit at commit 69ffb5516a10 (facts-lane match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- Checked against this deposit at commit 69ffb5516a10 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
 - Copy in this deposit: sourcedata/paper/10.6084_m9.figshare.30958199.v4.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
 - Agrees (1): participants.n (23).
 - Filled in from the repository record (1): ManufacturersModelName = ETG-one in *_nirs.json (92 files) (doi:10.6084/m9.figshare.30958199.v4, record > description (Abstract), paragraph 4; note: model name as written in the README; manufacturer not named).
