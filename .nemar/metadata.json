@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS and EEG during visual imagery of a dog, a cup and a letter in young men (Li 2026)",
-  "description": "This dataset contains simultaneous EEG and fNIRS recordings from 23 young male participants performing a visual imagery task. Participants imagined three images, a dog, a cup and the letter 'A', in response to cued presentations. EEG was recorded with a 32-channel BioSemi ActiveTwo system at 1000 Hz, and fNIRS with a Hitachi ETG system (22 channels, 695/830 nm, 10 Hz). The data are organized in BIDS (SNIRF and BDF).",
-  "methods_description": "EEG was acquired with a BioSemi ActiveTwo system using 32 electrodes placed per the 10-20 system (reference CPz, ground Fpz), sampled at 1000 Hz. fNIRS was acquired with a Hitachi ETG continuous-wave system (22 channels, wavelengths 695 and 830 nm, 10 Hz sampling). Participants performed a visual imagery task with image cues (dog, cup, letter A) lasting 10 s each, across 92 runs in 23 subjects.",
+  "description": "Simultaneous EEG and fNIRS recordings from 23 young male participants performing a visual imagery task in which they imagined three images: a dog, a cup and the letter 'A'. EEG was acquired with a 32-channel BioSemi ActiveTwo system (10-20 placement) and fNIRS with a Hitachi ETG continuous-wave system (695/830 nm). This is a BIDS-converted copy of the public figshare release, with 92 runs and event markers for each image cue.",
+  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system with 32 electrodes in the 10-20 layout at 1000 Hz, referenced to CPz with Fpz as ground. fNIRS was recorded with a Hitachi ETG continuous-wave system (22 channels, 695/830 nm, 10 Hz). Participants performed visual imagery of a dog, a cup and the letter A, with 10 s image cues.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,15 +27,20 @@
       "term": "visual imagery"
     },
     {
-      "term": "Imagination",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007092"
-    },
-    {
-      "term": "multimodal neuroimaging"
+      "term": "multimodal"
     },
     {
       "term": "brain-computer interface"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Imagination",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007092"
     }
   ],
   "related_identifiers": [
@@ -78,5 +83,5 @@
     ".txt",
     ".zip"
   ],
-  "source_hash": "199dbebb9f7452c59a982d73c754fff7de98b9b64e728d98d2e00313c3cae990"
+  "source_hash": "cd9e2ff9c5cae977f3f3e42dc801d80d156e9110ac023b4147f54661ca927bb9"
 }
