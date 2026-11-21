@@ -47,3 +47,5 @@
   - README: new Known issues section (zero or negative raw-intensity samples counted, kept as released); data unchanged
 1.0.0
   - Initial private deposit.
+
+- Privacy correction: identifying values masked in 23 file(s).
