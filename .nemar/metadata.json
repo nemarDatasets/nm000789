@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG-fNIRS Dataset for Visual Imagery (fNIRS part)",
-  "description": "Simultaneous fNIRS and EEG recordings from 23 young male participants performing a visual imagery task in which they imagined three images: a dog, a cup and the letter 'A'. The fNIRS data are raw continuous-wave light intensity (695/830 nm, 22 channels, Hitachi ETG, 10 Hz) converted to BIDS-NIRS (SNIRF). The EEG was recorded with a 32-channel BioSemi ActiveTwo system at 1000 Hz and is included alongside the fNIRS runs.",
-  "methods_description": "fNIRS was acquired with a Hitachi ETG system in continuous mode (22 channels, wavelengths 695 and 830 nm, 10 Hz sampling). EEG was acquired with a 32-electrode BioSemi ActiveTwo system placed according to the 10-20 system (reference CPz, ground Fpz, 1000 Hz). Participants performed visual imagery of a dog, a cup and the letter A in response to each presented image (10 s cue).",
+  "description": "Simultaneous EEG and fNIRS recordings from 23 young male participants performing a visual imagery task, imagining three images: a dog, a cup and the letter 'A'. The fNIRS data were acquired with a Hitachi ETG system (22 channels, 695/830 nm) and the EEG with a 32-channel BioSemi ActiveTwo system. This NEMAR copy converts the public figshare release to BIDS-NIRS (SNIRF) and adds the BDF EEG recordings.",
+  "methods_description": "fNIRS was recorded with a Hitachi ETG continuous-wave system (22 channels, 695/830 nm, 10 Hz) and EEG with a BioSemi ActiveTwo 32-electrode system placed according to the 10-20 system (1000 Hz, reference CPz, ground Fpz). Participants performed visual imagery of a dog, a cup and the letter A, with 10 s cue trials. The release was converted to BIDS with SNIRF files for the fNIRS data and BDF files for the EEG.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,15 +27,15 @@
       "term": "visual imagery"
     },
     {
-      "term": "Imagination",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007092"
+      "term": "brain-computer interface"
     },
     {
       "term": "multimodal neuroimaging"
     },
     {
-      "term": "brain-computer interface"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -52,6 +52,11 @@
     {
       "identifier": "https://nemar.org/dataset/nm000789",
       "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1038/s41597-026-08421-7",
+      "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
     }
   ],
@@ -79,5 +84,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "e9ecfe3c03c21f2f2bc5683816da9a567f6c54fd3c34b5cff893152a376d9dac"
+  "source_hash": "8dc3fb831e30ecf9f997a4a14f695c35aafaaf0f0a37885c0f360593b2f2f7cb"
 }
