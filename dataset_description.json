@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS and EEG during visual imagery of a dog, a cup and a letter in young men (Li 2026)",
+  "Name": "EEG-fNIRS Dataset for Visual Imagery (fNIRS part)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
