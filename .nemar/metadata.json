@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS and EEG during visual imagery of a dog, a cup and a letter in young men (Li 2026)",
-  "description": "Simultaneous EEG and fNIRS recordings from 23 young male participants performing a visual imagery task, in which they imagined three images: a dog, a cup and the letter 'A'. EEG was acquired with a 32-channel BioSemi ActiveTwo system, and fNIRS with a Hitachi ETG system using 22 channels at 695/830 nm. This NEMAR copy converts the public figshare release to BIDS (fNIRS as SNIRF, EEG as BDF) and includes event markers for each imagery trial.",
-  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system (32 electrodes, 10-20 placement, 1000 Hz sampling, CPz reference). fNIRS was recorded with a Hitachi ETG continuous-wave system (22 channels, wavelengths 695/830 nm, 10 Hz sampling). Participants performed visual imagery of a dog, a cup and the letter A across 92 runs.",
+  "title": "EEG-fNIRS Dataset for Visual Imagery (fNIRS part)",
+  "description": "Simultaneous fNIRS and EEG recordings from 23 young male participants performing a visual imagery task in which they imagined three images: a dog, a cup and the letter 'A'. The fNIRS data are raw continuous-wave light intensity (695/830 nm, 22 channels, Hitachi ETG, 10 Hz) converted to BIDS-NIRS (SNIRF). The EEG was recorded with a 32-channel BioSemi ActiveTwo system at 1000 Hz and is included alongside the fNIRS runs.",
+  "methods_description": "fNIRS was acquired with a Hitachi ETG system in continuous mode (22 channels, wavelengths 695 and 830 nm, 10 Hz sampling). EEG was acquired with a 32-electrode BioSemi ActiveTwo system placed according to the 10-20 system (reference CPz, ground Fpz, 1000 Hz). Participants performed visual imagery of a dog, a cup and the letter A in response to each presented image (10 s cue).",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,21 +18,21 @@
   },
   "keywords": [
     {
-      "term": "EEG"
+      "term": "fNIRS"
     },
     {
-      "term": "fNIRS"
+      "term": "EEG"
     },
     {
       "term": "visual imagery"
     },
     {
-      "term": "Imagery, Psychotherapy",
+      "term": "Imagination",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019018"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007092"
     },
     {
-      "term": "multimodal recording"
+      "term": "multimodal neuroimaging"
     },
     {
       "term": "brain-computer interface"
@@ -76,7 +76,8 @@
     ".snirf",
     ".tsv",
     ".txt",
+    ".yml",
     ".zip"
   ],
-  "source_hash": "a6adebc88b50c434c6da663f9da725033ef0572498d43f5f9facc65283ccb161"
+  "source_hash": "e9ecfe3c03c21f2f2bc5683816da9a567f6c54fd3c34b5cff893152a376d9dac"
 }
