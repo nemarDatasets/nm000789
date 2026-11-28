@@ -35,7 +35,6 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 - Hitachi ETG continuous-mode CSV export (header block, 'Data' line, then 'Probe1' sample-index column and CH<k>(<wavelength>) raw-intensity columns, 22 channels x 2 wavelengths, Wave[nm] 695/830).
 - Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 92 of 92 converted files open with mne.io.read_raw_snirf (MNE-Python).
 - Notes from the readers: signal table without a probe layout: source/detector indices are the table channel numbers; time = sample index / 10.0 Hz (file header 'Sampling Period[s],0.1' (census fs_src 'header: Sampling Period[s],0.1')).
 
 ## Known issues
@@ -88,3 +87,6 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 - Agrees (1): participants.n (23).
 - Filled in from the repository record (1): ManufacturersModelName = ETG-one in *_nirs.json (92 files) (doi:10.6084/m9.figshare.30958199.v4, record > description (Abstract), paragraph 4; note: model name as written in the README; manufacturer not named).
 - Disagrees (2): placement.n_sources: deposit 22, repository record 8; placement.n_detectors: deposit 22, repository record 7. The data were kept; see Known issues.
+## SNIRF container notes
+- Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
+- All 92 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
