@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG-fNIRS Dataset for Visual Imagery (fNIRS part)",
-  "description": "Simultaneous EEG and fNIRS recordings from 23 young male participants performing a visual imagery task, imagining three images: a dog, a cup and the letter 'A'. The fNIRS data were acquired with a Hitachi ETG system (22 channels, 695/830 nm) and the EEG with a 32-channel BioSemi ActiveTwo system. This NEMAR copy converts the public figshare release to BIDS-NIRS (SNIRF) and adds the BDF EEG recordings.",
-  "methods_description": "fNIRS was recorded with a Hitachi ETG continuous-wave system (22 channels, 695/830 nm, 10 Hz) and EEG with a BioSemi ActiveTwo 32-electrode system placed according to the 10-20 system (1000 Hz, reference CPz, ground Fpz). Participants performed visual imagery of a dog, a cup and the letter A, with 10 s cue trials. The release was converted to BIDS with SNIRF files for the fNIRS data and BDF files for the EEG.",
+  "description": "Simultaneous EEG and fNIRS recordings from 23 young male participants performing a visual imagery task, in which they imagined three images: a dog, a cup and the letter 'A'. EEG was recorded with a 32-channel BioSemi ActiveTwo system and fNIRS with a Hitachi ETG system (22 channels, 695/830 nm). This NEMAR copy converts the fNIRS data to BIDS-NIRS (SNIRF) and adds the raw BDF EEG recordings.",
+  "methods_description": "EEG was acquired with a BioSemi ActiveTwo system using 32 electrodes in the 10-20 layout, sampled at 1000 Hz. fNIRS was acquired with a Hitachi ETG continuous-wave system sampled at 10 Hz, with wavelengths of 695 and 830 nm. Participants performed visual imagery of a dog, a cup and the letter 'A' for 10 s per cue.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,10 +18,10 @@
   },
   "keywords": [
     {
-      "term": "fNIRS"
+      "term": "EEG"
     },
     {
-      "term": "EEG"
+      "term": "fNIRS"
     },
     {
       "term": "visual imagery"
@@ -33,9 +33,9 @@
       "term": "multimodal neuroimaging"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
+      "term": "Imagination",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007092"
     }
   ],
   "related_identifiers": [
@@ -84,5 +84,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "8dc3fb831e30ecf9f997a4a14f695c35aafaaf0f0a37885c0f360593b2f2f7cb"
+  "source_hash": "d919aa59ac3174e2caf13f474622bdb2085018b3484665f338ebe04490deac60"
 }
