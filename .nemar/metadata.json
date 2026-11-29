@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "EEG-fNIRS Dataset for Visual Imagery (fNIRS part)",
-  "description": "Simultaneous EEG and fNIRS recordings from 23 young male participants performing a visual imagery task, in which they imagined three images: a dog, a cup and the letter 'A'. EEG was recorded with a 32-channel BioSemi ActiveTwo system and fNIRS with a Hitachi ETG system (22 channels, 695/830 nm). This NEMAR copy converts the fNIRS data to BIDS-NIRS (SNIRF) and adds the raw BDF EEG recordings.",
-  "methods_description": "EEG was acquired with a BioSemi ActiveTwo system using 32 electrodes in the 10-20 layout, sampled at 1000 Hz. fNIRS was acquired with a Hitachi ETG continuous-wave system sampled at 10 Hz, with wavelengths of 695 and 830 nm. Participants performed visual imagery of a dog, a cup and the letter 'A' for 10 s per cue.",
+  "title": "EEG-fNIRS视觉影像数据集",
+  "description": "A simultaneous EEG and functional near-infrared spectroscopy (fNIRS) dataset recorded from 23 young participants during a visual imagery task. Participants imagined three images (a dog, a cup and the letter 'A') while 32-channel BioSemi EEG and 22-channel Hitachi continuous-wave fNIRS were collected over 92 runs. This copy is converted to BIDS (SNIRF for fNIRS, BDF for EEG) and is intended for multi-class visual imagery classification and multimodal brain-computer interface research.",
+  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system (32 electrodes, 10-20 placement, 1000 Hz, reference CPz, ground Fpz). fNIRS was recorded with a Hitachi ETG system in continuous-wave mode (22 channels, wavelengths 695/830 nm, 10 Hz sampling). Participants performed cued visual imagery of a dog, a cup and the letter A, with 10 s cue periods.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -33,9 +33,9 @@
       "term": "multimodal neuroimaging"
     },
     {
-      "term": "Imagination",
+      "term": "Imagery, Psychotherapy",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007092"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019018"
     }
   ],
   "related_identifiers": [
@@ -67,7 +67,7 @@
     "nirs"
   ],
   "sizes": [
-    "20.24 GB (352 files)"
+    "20.52 GB (444 files)"
   ],
   "formats": [
     ".7z",
@@ -84,5 +84,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "d919aa59ac3174e2caf13f474622bdb2085018b3484665f338ebe04490deac60"
+  "source_hash": "98bd148ef401c88fe5841b27793b563516cab8444fcaa417cad4bede0c0ccfd7"
 }
