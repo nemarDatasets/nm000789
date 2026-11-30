@@ -39,8 +39,8 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release (see SourceDatasets).",
-  "DatasetVersion": "1.0.14",
-  "Version": "1.0.14",
+  "DatasetVersion": "1.0.15",
+  "Version": "1.0.15",
   "EthicsApprovals": [
     "Ethics Committee of Kunming University of Science and Technology (Approval No. KMUST-MEC-2023-029)"
   ]
