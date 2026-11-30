@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG-fNIRS视觉影像数据集",
-  "description": "A simultaneous EEG and functional near-infrared spectroscopy (fNIRS) dataset recorded from 23 young participants during a visual imagery task. Participants imagined three images (a dog, a cup and the letter 'A') while 32-channel BioSemi EEG and 22-channel Hitachi continuous-wave fNIRS were collected over 92 runs. This copy is converted to BIDS (SNIRF for fNIRS, BDF for EEG) and is intended for multi-class visual imagery classification and multimodal brain-computer interface research.",
-  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system (32 electrodes, 10-20 placement, 1000 Hz, reference CPz, ground Fpz). fNIRS was recorded with a Hitachi ETG system in continuous-wave mode (22 channels, wavelengths 695/830 nm, 10 Hz sampling). Participants performed cued visual imagery of a dog, a cup and the letter A, with 10 s cue periods.",
+  "description": "A simultaneous EEG and fNIRS dataset from 23 young participants performing a visual imagery task. Participants imagined three images (a dog, a cup and the letter 'A') while 32-channel BioSemi EEG and 22-channel Hitachi continuous-wave fNIRS (695/830 nm) were recorded. This NEMAR copy converts the public figshare release to BIDS, with the fNIRS data in SNIRF format and the raw EEG in BDF format.",
+  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system using 32 electrodes placed according to the 10-20 system, sampled at 1000 Hz. fNIRS was recorded with a Hitachi ETG system in continuous-wave mode (22 channels, 695/830 nm, 10 Hz). Participants performed visual imagery of a dog, a cup and the letter A in response to image cues of 10 s each.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -33,9 +33,9 @@
       "term": "multimodal neuroimaging"
     },
     {
-      "term": "Imagery, Psychotherapy",
+      "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019018"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -84,5 +84,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "98bd148ef401c88fe5841b27793b563516cab8444fcaa417cad4bede0c0ccfd7"
+  "source_hash": "d36c8f257a10863e87f0ded5692e6c2365c82cbdece5e402ef71d8f17bf4ed7c"
 }
