@@ -1,4 +1,4 @@
-# EEG-fNIRS视觉影像数据集
+# A Simultaneous EEG-fNIRS Dataset for Multi-class Visual Imagery Classification
 
 In short: fNIRS and EEG during visual imagery of a dog, a cup and a letter in young men (Li 2026).
 
@@ -23,9 +23,9 @@ Li Zhengshaung, Liu Yao, Gao Jing'ao, Huang Kaixin, Wang fan, Zhao Lei, Li Tianw
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
 
 
-## Licence and ethics status (2026-12-01)
+## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0 (confirmed by the upstream Figshare record https://doi.org/10.6084/m9.figshare.30958199.v4).
 - Ethics approvals recorded in dataset_description.json: Ethics Committee of Kunming University of Science and Technology (Approval No. KMUST-MEC-2023-029).
 
 
