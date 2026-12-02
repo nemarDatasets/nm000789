@@ -8,6 +8,11 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 数据集描述 该数据集包含23名参与者的脑电图和fNIRS数据。该任务是视觉意象，参与者需想象三种不同的图像：狗、杯子和字母“A”。实验过程中，参与者被要求对每张展示的图像进行视觉意象反应。 ###EEG 设备：使用BioSemi ActiveTwo系统收集脑电图数据。 电极配置：根据国际10-20系统放置了32个电极。电极的位置和名称如下： [...]
 
+
+## Citation and contact
+
+Li Zhengshaung, Liu Yao, Gao Jing'ao, Huang Kaixin, Wang fan, Zhao Lei, Li Tianwen, Fu Yunfa. "EEG-fNIRS视觉影像数据集". https://figshare.com/articles/dataset/EEG-fNIRS_Dataset_for_Visual_Imagery/30958199. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 
 - Repository: figshare (figshare:30958199)
@@ -16,6 +21,17 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 - Authors (from the source dataset description; the repository account list differs): Li Zhengshaung; Liu Yao; Gao Jing'ao; Huang Kaixin; Wang fan; Zhao Lei; Li Tianwen; Fu Yunfa
 - Publication year: 2026
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Ethics Committee of Kunming University of Science and Technology (Approval No. KMUST-MEC-2023-029).
+
+
+## At a glance
+
+- 23 participant(s); 92 SNIRF recording(s); task(s): VI; device (sidecar): ETG-one; sampling 10.0 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
