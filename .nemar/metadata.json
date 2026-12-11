@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "EEG-fNIRS视觉影像数据集",
-  "description": "A simultaneous EEG and functional near-infrared spectroscopy (fNIRS) dataset recorded from 23 participants performing a visual imagery task. Participants imagined three different images: a dog, a cup, and the letter 'A'. EEG was recorded with a 32-channel BioSemi ActiveTwo system and fNIRS with a Hitachi ETG continuous-wave device. The data are converted to BIDS (SNIRF for fNIRS, BDF for EEG).",
-  "methods_description": "EEG was acquired with a BioSemi ActiveTwo system (32 electrodes, 10-20 placement, 1000 Hz sampling, reference CPz, ground Fpz). fNIRS was acquired with a Hitachi ETG continuous-wave system (22 channels, wavelengths 695/830 nm, 10 Hz sampling). Participants performed visual imagery of a dog, a cup and the letter A across 92 runs in total.",
+  "title": "A Simultaneous EEG-fNIRS Dataset for Multi-class Visual Imagery Classification",
+  "description": "A simultaneous EEG and functional near-infrared spectroscopy (fNIRS) dataset recorded from 23 participants performing a multi-class visual imagery task, in which they imagined a dog, a cup and the letter 'A'. EEG was acquired with a 32-channel BioSemi ActiveTwo system and fNIRS with a Hitachi ETG continuous-wave system. The dataset comprises 92 paired recordings in BIDS format (SNIRF and BDF), intended for visual imagery classification and multimodal brain-computer interface research.",
+  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system (32 electrodes, 10-20 placement, 1000 Hz sampling). fNIRS was recorded with a Hitachi ETG continuous-wave device (22 channels, wavelengths 695/830 nm, 10 Hz sampling). Participants performed visual imagery of three images (dog, cup, letter A) across 92 runs, with event markers recorded.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -33,14 +33,7 @@
       "term": "multimodal neuroimaging"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "classification"
     }
   ],
   "related_identifiers": [
@@ -78,6 +71,7 @@
     ".7z",
     ".bdf",
     ".fif",
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -88,5 +82,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "0a8ecd83deea79929d58f4793efddf76cd401f57a8222c4a3346dcdfb23ea2f1"
+  "source_hash": "6ddbcd74f3fa82f5d58286f45781c8dd0c6f6d6d7ccec834f0ef90ba2a9247a7"
 }
