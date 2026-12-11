@@ -35,7 +35,8 @@
   "SourceDatasets": [
     {
       "DOI": "10.6084/m9.figshare.30958199.v4",
-      "URL": "https://figshare.com/articles/dataset/EEG-fNIRS_Dataset_for_Visual_Imagery/30958199"
+      "URL": "https://figshare.com/articles/dataset/EEG-fNIRS_Dataset_for_Visual_Imagery/30958199",
+      "Version": "1"
     }
   ],
   "HowToAcknowledge": "Please cite Li Zhengshaung, Liu Yao, Gao Jing'ao, Huang Kaixin, Wang fan, Zhao Lei, Li Tianwen, Fu Yunfa. \"EEG-fNIRS视觉影像数据集\". https://figshare.com/articles/dataset/EEG-fNIRS_Dataset_for_Visual_Imagery/30958199, and this NEMAR deposit.",
