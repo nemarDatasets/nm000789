@@ -11,7 +11,7 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 ## Citation and contact
 
-Li Zhengshaung, Liu Yao, Gao Jing'ao, Huang Kaixin, Wang fan, Zhao Lei, Li Tianwen, Fu Yunfa. "EEG-fNIRS视觉影像数据集". https://figshare.com/articles/dataset/EEG-fNIRS_Dataset_for_Visual_Imagery/30958199. This deposit is a signal-identical BIDS conversion of that release.
+Li Zhengshaung, Liu Yao, Gao Jing'ao, Huang Kaixin, Wang fan, Zhao Lei, Li Tianwen, Fu Yunfa. "EEG-fNIRS视觉影像数据集". https://figshare.com/articles/dataset/EEG-fNIRS_Dataset_for_Visual_Imagery/30958199. This deposit is a converted from upstream recordings BIDS conversion of that release.
 
 ## Source
 
@@ -31,7 +31,7 @@ Li Zhengshaung, Liu Yao, Gao Jing'ao, Huang Kaixin, Wang fan, Zhao Lei, Li Tianw
 
 ## At a glance
 
-- 23 participant(s); 92 SNIRF recording(s); task(s): VI; device (sidecar): ETG-one; sampling 10.0 Hz (conversion is signal-identical; details in Conversion below).
+- 23 participant(s); 92 SNIRF recording(s); task(s): VI; device (sidecar): ETG-one; sampling 10.0 Hz (conversion is converted from upstream recordings; details in Conversion below).
 
 ## Contents of this copy
 

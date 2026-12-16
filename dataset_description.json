@@ -39,7 +39,7 @@
       "Version": "1"
     }
   ],
-  "HowToAcknowledge": "Please cite Li Zhengshaung, Liu Yao, Gao Jing'ao, Huang Kaixin, Wang fan, Zhao Lei, Li Tianwen, Fu Yunfa. \"EEG-fNIRS视觉影像数据集\". https://figshare.com/articles/dataset/EEG-fNIRS_Dataset_for_Visual_Imagery/30958199, and this NEMAR deposit.",
+  "HowToAcknowledge": "Please cite Li Zhengshaung, Liu Yao, Gao Jing'ao, Huang Kaixin, Wang fan, Zhao Lei, Li Tianwen, Fu Yunfa. \"EEG-fNIRS\u89c6\u89c9\u5f71\u50cf\u6570\u636e\u96c6\". https://figshare.com/articles/dataset/EEG-fNIRS_Dataset_for_Visual_Imagery/30958199, and this NEMAR deposit.",
   "DatasetVersion": "1.0.17",
   "Version": "1.0.17",
   "EthicsApprovals": [
