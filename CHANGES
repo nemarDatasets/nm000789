@@ -1,4 +1,5 @@
 1.0.17 2026-12-02
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Name updated to "A Simultaneous EEG-fNIRS Dataset for Multi-class Visual Imagery Classification" (>=25 characters, verbatim title of the associated publication doi:10.1038/s41597-026-08421-7); README H1 updated to match.
   - Removed stale no-licence boilerplate from README (upstream CC-BY-4.0 licence confirmed) and updated code/README and code/qc/README to note that QC PNG plots are not included.
   - Version and DatasetVersion in dataset_description.json set to 1.0.17 (was 1.0.16).
