@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG-fNIRS视觉影像数据集 (Li et al., 2026)",
-  "description": "English title: EEG-fNIRS Dataset for Visual Imagery (Li et al., 2026). This dataset provides simultaneous raw EEG and continuous-wave fNIRS recordings from 23 participants performing a visual imagery task with three image classes. Each participant completed four runs in one session, yielding 92 runs with paired BDF (BioSemi, 32 EEG channels) and SNIRF (Hitachi ETG-one, 44 channels) files. It is a BIDS conversion of the public Figshare release and supports multimodal visual imagery classification research. The associated data paper is 'A Simultaneous EEG-fNIRS Dataset for Multi-class Visual Imagery Classification' (Zhao et al., Scientific Data, 2026).",
-  "methods_description": "EEG was recorded at 1000 Hz with a BioSemi ActiveTwo system (32 EEG channels plus a Status trigger channel; CPz reference, Fpz ground). fNIRS was recorded with a Hitachi ETG-one at 10 Hz, with 22 measurement pairs at two nominal wavelengths (695 and 830 nm) giving 44 channels. Each run contained 30 cued imagery trials, ten per image class (A, cup, dog).",
+  "description": "A simultaneous EEG and continuous-wave fNIRS dataset recorded from 23 participants performing a multi-class visual imagery task (three imagery cues: A, cup, dog). Each participant completed four runs in one session, giving 92 runs with paired BioSemi BDF EEG (32 channels, 1000 Hz) and Hitachi ETG-one SNIRF (44 channels, 10 Hz) recordings. The data are converted to BIDS with event markers, channel quality annotations and conversion notes on cross-modal timing alignment.",
+  "methods_description": "EEG was recorded at 1000 Hz with a BioSemi ActiveTwo system (32 EEG channels plus a Status trigger channel; CPz reference, Fpz ground; 10-10 placement). Optical data were acquired with a Hitachi ETG-one continuous-wave fNIRS system at 10 Hz, with 22 measurement pairs at 695 and 830 nm. Each run contained 30 visual imagery cues, ten per image class.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,20 +28,12 @@
       "term": "brain-computer interface"
     },
     {
-      "term": "Electroencephalography",
+      "term": "classification"
+    },
+    {
+      "term": "Imagination",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "simultaneous EEG-fNIRS"
-    },
-    {
-      "term": "mental imagery classification"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007092"
     }
   ],
   "related_identifiers": [
@@ -87,5 +79,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "e779aae34204da7486e33e5e1799caf197d2560c22646a816124665d3bb516b8"
+  "source_hash": "6d2a586b23b531317d48151df469fd78149dc7fabcc1657b1f719278f5617655"
 }
