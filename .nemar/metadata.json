@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
-  "title": "A Simultaneous EEG-fNIRS Dataset for Multi-class Visual Imagery Classification",
-  "description": "A simultaneous EEG and functional near-infrared spectroscopy (fNIRS) dataset recorded from 23 participants performing a visual imagery task. Participants imagined three images: a dog, a cup and the letter 'A'. The dataset has 92 runs with 32-channel BioSemi EEG and 22-channel Hitachi ETG continuous-wave fNIRS. It is organized in BIDS (SNIRF and BDF) for multi-class visual imagery classification.",
-  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system (32 electrodes, 10-20 system, 1000 Hz). fNIRS was recorded with a Hitachi ETG continuous-wave system (22 channels, wavelengths 695/830 nm, 10 Hz). Participants performed visual imagery of a dog, a cup and the letter A over 92 runs. Ethics approval was obtained from Kunming University of Science and Technology.",
+  "pipeline_stage": "enriched",
+  "title": "EEG-fNIRS视觉影像数据集",
+  "description": "This dataset provides simultaneous raw EEG and continuous-wave fNIRS recordings from 23 participants performing a visual imagery task (English title: 'EEG-fNIRS Dataset for Visual Imagery'). Each participant completed four runs in a single session, with 30 cues per run covering three imagery categories (A, cup, dog). EEG was acquired at 1000 Hz with 32 channels on a BioSemi ActiveTwo, and fNIRS at 10 Hz with a Hitachi ETG-one at 695 and 830 nm. The data are converted to BIDS, with BDF and SNIRF files. The associated article is 'A Simultaneous EEG-fNIRS Dataset for Multi-class Visual Imagery Classification' (Scientific Data, 2026).",
+  "methods_description": "EEG was recorded with a BioSemi ActiveTwo at 1000 Hz (32 EEG channels plus a Status trigger channel; CPz reference, Fpz ground). fNIRS was recorded with a Hitachi ETG-one at 10 Hz using eight emitters and seven detectors, giving 22 measurement pairs at two wavelengths (44 intensity channels). Each participant completed four runs of 30 visual imagery cues, ten per image category.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,11 +14,27 @@
     "Wang fan": {},
     "Zhao Lei": {},
     "Li Tianwen": {},
-    "Fu Yunfa": {}
+    "Fu Yunfa": {},
+    "Zhengshuang Li": {
+      "orcid": "0009-0002-8370-112X"
+    }
   },
   "keywords": [
     {
-      "term": "EEG"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Imagination",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH"
     },
     {
       "term": "fNIRS"
@@ -27,13 +43,10 @@
       "term": "visual imagery"
     },
     {
-      "term": "brain-computer interface"
+      "term": "simultaneous EEG-fNIRS"
     },
     {
-      "term": "multimodal neuroimaging"
-    },
-    {
-      "term": "classification"
+      "term": "multimodal"
     }
   ],
   "related_identifiers": [
@@ -79,5 +92,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "9851a24eb8277a49cef716dcc5e11d6dc8321fecc1adb011e5abdb0be084c3bb"
+  "source_hash": "2e6b1a786bd8e433cdb0ccd6ecc8b0648207b7ef8f35495296983f950bc29a84"
 }
