@@ -15,7 +15,7 @@ FT8	EEG	µV	0.0	500.0	ElectroEncephaloGram	1000.0	good	n/a
 Cz	EEG	µV	0.0	500.0	ElectroEncephaloGram	1000.0	good	n/a
 C3	EEG	µV	0.0	500.0	ElectroEncephaloGram	1000.0	good	n/a
 C4	EEG	µV	0.0	500.0	ElectroEncephaloGram	1000.0	good	n/a
-T7	EEG	µV	0.0	500.0	ElectroEncephaloGram	1000.0	good	n/a
+T7	EEG	µV	0.0	500.0	ElectroEncephaloGram	1000.0	bad	no usable signal: one constant value in 77.7% of the samples, with large jumps
 T8	EEG	µV	0.0	500.0	ElectroEncephaloGram	1000.0	good	n/a
 CP3	EEG	µV	0.0	500.0	ElectroEncephaloGram	1000.0	good	n/a
 CP4	EEG	µV	0.0	500.0	ElectroEncephaloGram	1000.0	good	n/a

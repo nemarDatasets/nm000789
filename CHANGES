@@ -1,5 +1,7 @@
 1.0.21	2026-12-26
   - Flag 25 optical channel entries across 12 runs for flat intervals or repeated extreme values and document the criteria in the channel tables.
+  - Mark EEG channel T7 of sub-01 as bad in runs 2 to 4, with the reason in the channel tables.
+  - README: state the EEG step sizes, give the English title of the study and correct the note on archives in earlier commits. No recording or event file changed.
 
 1.0.20	2026-12-26
   - Restore git-annex symlinks for 92 BDF and 92 SNIRF recordings, preserving all recording keys.
