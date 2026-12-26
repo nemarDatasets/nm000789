@@ -1,27 +1,27 @@
 {
-    "onset": {
-        "Description": "Onset (in seconds) of the event from the beginning of the first datapoint. Negative onsets account for events before the first stored data point.",
-        "Units": "s"
-    },
-    "duration": {
-        "Description": "Duration of the event in seconds from onset. Must be zero, positive, or 'n/a' if unavailable. A zero value indicates an impulse event. ",
-        "Units": "s"
-    },
-    "sample": {
-        "Description": "The event onset time in number of sampling points.First sample is 0."
-    },
-    "value": {
-        "Description": "The event code (also known as trigger code or event ID) associated with the event."
-    },
-    "trial_type": {
-        "Description": "The type, category, or name of the event.",
-        "Levels": {
-            "1": "imagery of the letter A",
-            "2": "imagery of a cup",
-            "3": "imagery of a dog",
-            "A": "meaning not stated in the source",
-            "cup": "meaning not stated in the source",
-            "dog": "meaning not stated in the source"
-        }
+  "onset": {
+    "Description": "Onset (in seconds) of the event from the beginning of the first datapoint. Negative onsets account for events before the first stored data point.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Duration of the event in seconds from onset. Must be zero, positive, or 'n/a' if unavailable. A zero value indicates an impulse event. ",
+    "Units": "s"
+  },
+  "sample": {
+    "Description": "The event onset time in number of sampling points.First sample is 0."
+  },
+  "value": {
+    "Description": "Cue code from the EEG events table (1 = A, 2 = cup, 3 = dog)."
+  },
+  "trial_type": {
+    "Description": "Visual imagery cue. EEG uses image names and fNIRS uses numeric markers.",
+    "Levels": {
+      "A": "Letter A",
+      "cup": "Cup",
+      "dog": "Dog",
+      "1": "Letter A",
+      "2": "Cup",
+      "3": "Dog"
     }
+  }
 }

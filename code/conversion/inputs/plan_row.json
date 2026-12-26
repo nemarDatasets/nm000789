@@ -13,6 +13,6 @@
  "size_gb": "9.75",
  "n_files": "148",
  "bids_compliant": "yes",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/figshare/30958199",
+ "local_path": "./fnirs500-20261103/data/figshare/30958199",
  "title": "EEG-fNIRS\u89c6\u89c9\u5f71\u50cf\u6570\u636e\u96c6"
 }

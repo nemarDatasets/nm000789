@@ -1,15 +1,12 @@
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "Unique BIDS participant label shared by EEG and fNIRS runs."
   },
   "sex": {
     "Description": "sex of the participant",
     "Levels": {
       "M": "male"
     }
-  },
-  "age      hand": {
-    "Description": "age      hand as given in the source per-subject table or folder layout"
   },
   "age": {
     "Description": "age of the participant",
@@ -19,7 +16,6 @@
     "Description": "Handedness of the participant, as given per participant by the source participants.tsv (fourth cell of each row; the source header names it 'hand' in the cell 'age      hand')",
     "Levels": {
       "R": "right"
-    },
-    "Source": "Per-participant values from the source table sourcedata/figshare_30958199/participants.tsv (column '(col 4)'); source rows matched to participant_id with the conversion subject map. Added by the wave E demographics lane."
+    }
   }
 }

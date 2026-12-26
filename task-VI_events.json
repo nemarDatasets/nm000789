@@ -8,14 +8,14 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)",
+    "Description": "Visual imagery cue. EEG uses image names and fNIRS uses numeric markers.",
     "Levels": {
-      "1": "imagery of the letter A",
-      "2": "imagery of a cup",
-      "3": "imagery of a dog",
-      "A": "meaning not stated in the source",
-      "cup": "meaning not stated in the source",
-      "dog": "meaning not stated in the source"
+      "A": "Letter A",
+      "cup": "Cup",
+      "dog": "Dog",
+      "1": "Letter A",
+      "2": "Cup",
+      "3": "Dog"
     }
   },
   "value": {

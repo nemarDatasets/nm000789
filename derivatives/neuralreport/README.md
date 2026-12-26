@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `A Simultaneous EEG-fNIRS Dataset for Multi-class Visual Imagery Classification`.
+Automated signal quality and feasibility summary for `EEG-fNIRS视觉影像数据集`.
 
 - **QC Status**: PASSED
 - **Modality**: EEG

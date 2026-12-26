@@ -1,322 +1,313 @@
 {
- "nm": "nm000789",
- "written_utc": "2026-11-08T21:56:10Z",
- "matched_against": {
-  "repo": "nemarDatasets/nm000789",
-  "branch": "main",
-  "sha": "69ffb5516a101ca821a980c9cb7bad22d6b3d5ab",
-  "commit_date": "2026-11-08T19:00:17+00:00",
-  "commit_subject": "Update NEMAR metadata (pipeline: validated) [skip ci]",
-  "cloned_utc": "2026-11-08T21:42:43.172264+00:00",
-  "method": "fresh exact main clone; root-subject sidecar/channel/header comparison, counts, maps and Known issues re-evaluated; no signal downloads"
- },
- "document": {
-  "k": 9,
-  "doi": "10.6084/m9.figshare.30958199.v4",
-  "title": "EEG-fNIRS视觉影像数据集",
-  "source_kind": "repository record (DataCite / repository API + attached release documents)",
-  "source_url": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.30958199.v4",
-  "indexed_text": "text/nm000789__9.txt",
-  "kind": "repository-record",
-  "first_author": "Zhengshuang Li",
-  "year": 2026,
-  "licence_of_this_copy": "https://creativecommons.org/licenses/by/4.0/legalcode",
-  "plain_text": "text/nm000789.txt",
-  "meta": "text/nm000789.meta.json"
- },
- "association": {
-  "verdict": "no-paper",
-  "evidence": [
-   {
-    "what": "data statement",
-    "paper": "figshare record + attached README.txt of this release",
-    "deposit": "ReferencesAndLinks doi:10.6084/m9.figshare.30958199.v4",
-    "quote": "This dataset contains EEG and fNIRS data from 23 participants.",
-    "location": "attached document README.txt > README.txt",
-    "source": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.30958199.v4 [repository record (DataCite / repository API + attached release documents); paper doi:10.6084/m9.figshare.30958199.v4; attached document README.txt > README.txt, paragraph 8 of text/nm000789__9.txt]",
-    "prior_deposit_snapshot": "ReferencesAndLinks doi:10.6084/m9.figshare.30958199.v4"
-   },
-   {
-    "what": "N",
-    "paper": "23 participants",
-    "deposit": "Current exact main: 23 subjects; nirs92, eeg92",
-    "quote": "This dataset contains EEG and fNIRS data from 23 participants.",
-    "location": "attached document README.txt > README.txt",
-    "source": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.30958199.v4 [repository record (DataCite / repository API + attached release documents); paper doi:10.6084/m9.figshare.30958199.v4; attached document README.txt > README.txt, paragraph 8 of text/nm000789__9.txt]",
-    "prior_deposit_snapshot": "23 sub-* folders"
-   },
-   {
-    "what": "task",
-    "paper": "visual imagery of a dog, a cup and the letter A",
-    "deposit": "Current tasks {\"VI\": 92}",
-    "quote": "The task is visual imagery, where participants are asked to imagine three different images",
-    "location": "attached document README.txt > README.txt",
-    "source": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.30958199.v4 [repository record (DataCite / repository API + attached release documents); paper doi:10.6084/m9.figshare.30958199.v4; attached document README.txt > README.txt, paragraph 8 of text/nm000789__9.txt]",
-    "prior_deposit_snapshot": "TaskName VI, 92 recordings"
-   },
-   {
-    "what": "device",
-    "paper": "'ETG-one system', 8 light sources and 7 detectors, CW",
-    "deposit": "Current NIRS metadata: {\"Manufacturer\": null, \"ManufacturersModelName\": null, \"SamplingFrequency\": {\"10.0\": 92}, \"NIRSSourceOptodeCount\": {\"22\": 92}, \"NIRSDetectorOptodeCount\": {\"22\": 92}}",
-    "quote": "Device: fNIRS data were collected using the ETG-one system.",
-    "location": "record > description (Abstract)",
-    "source": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.30958199.v4 [repository record (DataCite / repository API + attached release documents); paper doi:10.6084/m9.figshare.30958199.v4; record > description (Abstract), paragraph 4 of text/nm000789__9.txt]",
-    "prior_deposit_snapshot": "table export, 10 Hz, 695/830 nominal, 22 pairs"
-   },
-   {
-    "what": "authors",
-    "paper": "Zhengshuang Li (figshare creator)",
-    "deposit": "Authors: Li Zhengshaung; Liu Yao; ... Fu Yunfa",
-    "prior_deposit_snapshot": "Authors: Li Zhengshaung; Liu Yao; ... Fu Yunfa"
-   }
-  ],
-  "note": "no paper; README of the release only. The 1000 Hz rate and the 10-20 system in the README refer to the EEG"
- },
- "fields": [
-  {
-   "fact": "device.model",
-   "deposit": null,
-   "paper": {
-    "value": "ETG-one",
-    "quote": "Device: fNIRS data were collected using the ETG-one system.",
-    "location": "record > description (Abstract)",
-    "source": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.30958199.v4 [repository record (DataCite / repository API + attached release documents); paper doi:10.6084/m9.figshare.30958199.v4; record > description (Abstract), paragraph 4 of text/nm000789__9.txt]"
-   },
-   "verdict": "fill",
-   "note": "model name as written in the README; manufacturer not named"
+  "nm": "nm000789",
+  "written_utc": "2026-11-08T21:56:10Z",
+  "matched_against": {
+    "repo": "nemarDatasets/nm000789",
+    "branch": "main",
+    "sha": "69ffb5516a101ca821a980c9cb7bad22d6b3d5ab",
+    "commit_date": "2026-11-08T19:00:17+00:00",
+    "commit_subject": "Update NEMAR metadata (pipeline: validated) [skip ci]",
+    "cloned_utc": "2026-11-08T21:42:43.172264+00:00",
+    "method": "fresh exact main clone; root-subject sidecar/channel/header comparison, counts, maps and Known issues re-evaluated; no signal downloads"
   },
-  {
-   "fact": "placement.n_sources",
-   "deposit": {
-    "value": 22,
-    "file": "sub-01/ses-01/nirs/sub-01_ses-01_task-VI_run-1_nirs.json (NIRSSourceOptodeCount; 1 distinct value(s) over 92 sidecars)"
-   },
-   "paper": {
-    "value": 8,
-    "quote": "Optode Configuration: The system is equipped with 8 light sources and 7 detectors to measure the absorption of light by the brain.",
-    "location": "record > description (Abstract)",
-    "source": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.30958199.v4 [repository record (DataCite / repository API + attached release documents); paper doi:10.6084/m9.figshare.30958199.v4; record > description (Abstract), paragraph 4 of text/nm000789__9.txt]"
-   },
-   "verdict": "disagree",
-   "keep": "deposited file/data value; no overwrite proposed",
-   "propose_overwrite": false
+  "document": {
+    "k": 9,
+    "doi": "10.6084/m9.figshare.30958199.v4",
+    "title": "EEG-fNIRS视觉影像数据集",
+    "source_kind": "repository record (DataCite / repository API + attached release documents)",
+    "source_url": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.30958199.v4",
+    "indexed_text": "text/nm000789__9.txt",
+    "kind": "repository-record",
+    "first_author": "Zhengshuang Li",
+    "year": 2026,
+    "licence_of_this_copy": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "plain_text": "text/nm000789.txt",
+    "meta": "text/nm000789.meta.json"
   },
-  {
-   "fact": "placement.n_detectors",
-   "deposit": {
-    "value": 22,
-    "file": "sub-01/ses-01/nirs/sub-01_ses-01_task-VI_run-1_nirs.json (NIRSDetectorOptodeCount; 1 distinct value(s) over 92 sidecars)"
-   },
-   "paper": {
-    "value": 7,
-    "quote": "Optode Configuration: The system is equipped with 8 light sources and 7 detectors to measure the absorption of light by the brain.",
-    "location": "record > description (Abstract)",
-    "source": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.30958199.v4 [repository record (DataCite / repository API + attached release documents); paper doi:10.6084/m9.figshare.30958199.v4; record > description (Abstract), paragraph 4 of text/nm000789__9.txt]"
-   },
-   "verdict": "disagree",
-   "keep": "deposited file/data value; no overwrite proposed",
-   "propose_overwrite": false
-  },
-  {
-   "fact": "participants.n",
-   "deposit": {
-    "value": 23,
-    "file": "sub-* folders (23); participants.tsv rows 23"
-   },
-   "paper": {
-    "value": 23,
-    "quote": "This dataset contains EEG and fNIRS data from 23 participants.",
-    "location": "attached document README.txt > README.txt",
-    "source": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.30958199.v4 [repository record (DataCite / repository API + attached release documents); paper doi:10.6084/m9.figshare.30958199.v4; attached document README.txt > README.txt, paragraph 8 of text/nm000789__9.txt]"
-   },
-   "verdict": "agree"
-  }
- ],
- "ethics": {
-  "committee": null,
-  "protocol_number": null,
-  "consent": null
- },
- "name_check": {
-  "name": "EEG and fNIRS during visual image viewing (Li 2026)",
-  "mismatches": [],
-  "note": "no paper matched; name not checked automatically"
- },
- "recheck": {
-  "round": "2026-11-08 21:33 bounded stale round",
-  "inspection": "inspection record of this recheck (internal file, not part of this dataset)",
-  "root_actual": {
-   "subjects": 23,
-   "participant_rows": 23,
-   "modalities": {
-    "nirs": {
-     "recordings": 92,
-     "subjects": 23,
-     "values": {
-      "SamplingFrequency": {
-       "10.0": 92
+  "association": {
+    "verdict": "no-paper",
+    "evidence": [
+      {
+        "what": "data statement",
+        "paper": "figshare record + attached README.txt of this release",
+        "deposit": "ReferencesAndLinks doi:10.6084/m9.figshare.30958199.v4",
+        "quote": "This dataset contains EEG and fNIRS data from 23 participants.",
+        "location": "attached document README.txt > README.txt",
+        "source": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.30958199.v4 [repository record (DataCite / repository API + attached release documents); paper doi:10.6084/m9.figshare.30958199.v4; attached document README.txt > README.txt, paragraph 8 of text/nm000789__9.txt]",
+        "prior_deposit_snapshot": "ReferencesAndLinks doi:10.6084/m9.figshare.30958199.v4"
       },
-      "NIRSChannelCount": {
-       "44": 92
+      {
+        "what": "N",
+        "paper": "23 participants",
+        "deposit": "Current exact main: 23 subjects; nirs92, eeg92",
+        "quote": "This dataset contains EEG and fNIRS data from 23 participants.",
+        "location": "attached document README.txt > README.txt",
+        "source": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.30958199.v4 [repository record (DataCite / repository API + attached release documents); paper doi:10.6084/m9.figshare.30958199.v4; attached document README.txt > README.txt, paragraph 8 of text/nm000789__9.txt]",
+        "prior_deposit_snapshot": "23 sub-* folders"
       },
-      "NIRSSourceOptodeCount": {
-       "22": 92
+      {
+        "what": "task",
+        "paper": "visual imagery of a dog, a cup and the letter A",
+        "deposit": "Current tasks {\"VI\": 92}",
+        "quote": "The task is visual imagery, where participants are asked to imagine three different images",
+        "location": "attached document README.txt > README.txt",
+        "source": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.30958199.v4 [repository record (DataCite / repository API + attached release documents); paper doi:10.6084/m9.figshare.30958199.v4; attached document README.txt > README.txt, paragraph 8 of text/nm000789__9.txt]",
+        "prior_deposit_snapshot": "TaskName VI, 92 recordings"
       },
-      "NIRSDetectorOptodeCount": {
-       "22": 92
+      {
+        "what": "device",
+        "paper": "'ETG-one system', 8 light sources and 7 detectors, CW",
+        "deposit": "Current NIRS metadata: {\"Manufacturer\": null, \"ManufacturersModelName\": null, \"SamplingFrequency\": {\"10.0\": 92}, \"NIRSSourceOptodeCount\": {\"22\": 92}, \"NIRSDetectorOptodeCount\": {\"22\": 92}}",
+        "quote": "Device: fNIRS data were collected using the ETG-one system.",
+        "location": "record > description (Abstract)",
+        "source": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.30958199.v4 [repository record (DataCite / repository API + attached release documents); paper doi:10.6084/m9.figshare.30958199.v4; record > description (Abstract), paragraph 4 of text/nm000789__9.txt]",
+        "prior_deposit_snapshot": "table export, 10 Hz, 695/830 nominal, 22 pairs"
       },
-      "TaskName": {
-       "\"VI\"": 92
+      {
+        "what": "authors",
+        "paper": "Zhengshuang Li (figshare creator)",
+        "deposit": "Authors: Li Zhengshaung; Liu Yao; ... Fu Yunfa",
+        "prior_deposit_snapshot": "Authors: Li Zhengshaung; Liu Yao; ... Fu Yunfa"
       }
-     },
-     "examples": {
-      "SamplingFrequency": "sub-20/ses-01/nirs/sub-20_ses-01_task-VI_run-3_nirs.json",
-      "NIRSChannelCount": "sub-20/ses-01/nirs/sub-20_ses-01_task-VI_run-3_nirs.json",
-      "NIRSSourceOptodeCount": "sub-20/ses-01/nirs/sub-20_ses-01_task-VI_run-3_nirs.json",
-      "NIRSDetectorOptodeCount": "sub-20/ses-01/nirs/sub-20_ses-01_task-VI_run-3_nirs.json",
-      "TaskName": "sub-20/ses-01/nirs/sub-20_ses-01_task-VI_run-3_nirs.json"
-     }
-    },
-    "eeg": {
-     "recordings": 92,
-     "subjects": 23,
-     "values": {
-      "SamplingFrequency": {
-       "1000.0": 92
-      },
-      "Manufacturer": {
-       "\"BioSemi\"": 92
-      },
-      "ManufacturersModelName": {
-       "\"ActiveTwo\"": 92
-      },
-      "EEGChannelCount": {
-       "32": 92
-      },
-      "EEGReference": {
-       "\"CPz\"": 92
-      },
-      "TaskName": {
-       "\"VI\"": 92
-      }
-     },
-     "examples": {
-      "SamplingFrequency": "sub-20/ses-01/eeg/sub-20_ses-01_task-VI_run-1_eeg.json",
-      "Manufacturer": "sub-20/ses-01/eeg/sub-20_ses-01_task-VI_run-1_eeg.json",
-      "ManufacturersModelName": "sub-20/ses-01/eeg/sub-20_ses-01_task-VI_run-1_eeg.json",
-      "EEGChannelCount": "sub-20/ses-01/eeg/sub-20_ses-01_task-VI_run-1_eeg.json",
-      "EEGReference": "sub-20/ses-01/eeg/sub-20_ses-01_task-VI_run-1_eeg.json",
-      "TaskName": "sub-20/ses-01/eeg/sub-20_ses-01_task-VI_run-1_eeg.json"
-     }
-    }
-   },
-   "nirs_wavelengths": [
-    695.0,
-    830.0
-   ],
-   "nirs_pairs": {
-    "22": 92
-   },
-   "nirs_channel_rows": {
-    "44": 92
-   },
-   "nirs_channel_files": 92,
-   "short_rows": {},
-   "coordsystems": [
+    ],
+    "note": "no paper; README of the release only. The 1000 Hz rate and the 10-20 system in the README refer to the EEG"
+  },
+  "fields": [
     {
-     "system": "Other",
-     "units": "n/a",
-     "description": "The source file stores no optode positions; optodes.tsv coordinates are n/a.",
-     "files": 23
+      "fact": "device.model",
+      "deposit": null,
+      "paper": {
+        "value": "ETG-one",
+        "quote": "Device: fNIRS data were collected using the ETG-one system.",
+        "location": "record > description (Abstract)",
+        "source": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.30958199.v4 [repository record (DataCite / repository API + attached release documents); paper doi:10.6084/m9.figshare.30958199.v4; record > description (Abstract), paragraph 4 of text/nm000789__9.txt]"
+      },
+      "verdict": "fill",
+      "note": "model name as written in the README; manufacturer not named"
+    },
+    {
+      "fact": "placement.n_sources",
+      "deposit": {
+        "value": 22,
+        "file": "sub-01/ses-01/nirs/sub-01_ses-01_task-VI_run-1_nirs.json (NIRSSourceOptodeCount; 1 distinct value(s) over 92 sidecars)"
+      },
+      "paper": {
+        "value": 8,
+        "quote": "Optode Configuration: The system is equipped with 8 light sources and 7 detectors to measure the absorption of light by the brain.",
+        "location": "record > description (Abstract)",
+        "source": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.30958199.v4 [repository record (DataCite / repository API + attached release documents); paper doi:10.6084/m9.figshare.30958199.v4; record > description (Abstract), paragraph 4 of text/nm000789__9.txt]"
+      },
+      "verdict": "disagree",
+      "keep": "deposited file/data value; no overwrite proposed",
+      "propose_overwrite": false
+    },
+    {
+      "fact": "placement.n_detectors",
+      "deposit": {
+        "value": 22,
+        "file": "sub-01/ses-01/nirs/sub-01_ses-01_task-VI_run-1_nirs.json (NIRSDetectorOptodeCount; 1 distinct value(s) over 92 sidecars)"
+      },
+      "paper": {
+        "value": 7,
+        "quote": "Optode Configuration: The system is equipped with 8 light sources and 7 detectors to measure the absorption of light by the brain.",
+        "location": "record > description (Abstract)",
+        "source": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.30958199.v4 [repository record (DataCite / repository API + attached release documents); paper doi:10.6084/m9.figshare.30958199.v4; record > description (Abstract), paragraph 4 of text/nm000789__9.txt]"
+      },
+      "verdict": "disagree",
+      "keep": "deposited file/data value; no overwrite proposed",
+      "propose_overwrite": false
+    },
+    {
+      "fact": "participants.n",
+      "deposit": {
+        "value": 23,
+        "file": "sub-* folders (23); participants.tsv rows 23"
+      },
+      "paper": {
+        "value": 23,
+        "quote": "This dataset contains EEG and fNIRS data from 23 participants.",
+        "location": "attached document README.txt > README.txt",
+        "source": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.30958199.v4 [repository record (DataCite / repository API + attached release documents); paper doi:10.6084/m9.figshare.30958199.v4; attached document README.txt > README.txt, paragraph 8 of text/nm000789__9.txt]"
+      },
+      "verdict": "agree"
     }
-   ],
-   "subject_modality_coverage": {
-    "all_nirs_subjects_have_eeg": true
-   }
-  },
-  "source_maps": [
-   {
-    "file": "sourcedata/subject_map.tsv",
-    "rows": 23,
-    "sha256": "6357ea802da4bccbb10e5580a485e980ebba5e8825bb21003d4838a9973e2c47",
-    "old_map_rows": 23,
-    "old_pairs_unchanged": true
-   }
   ],
-  "known_issues_and_gaps": [
-   {
-    "line": 42,
-    "text": "## Known issues"
-   },
-   {
-    "line": 43,
-    "text": ""
-   },
-   {
-    "line": 44,
-    "text": "- Raw light intensity as released contains zero or negative samples in 39 of 92 runs (95 of 4048 channel recordings; 1.5% of all samples). Light intensity is positive, so these are dark or disconnected channels, or values from which the device or export subtracted an offset; the release does not say which. The values are kept as released, so a logarithmic optical-density conversion is undefined for these samples."
-   },
-   {
-    "line": 45,
-    "text": ""
-   },
-   {
-    "line": 56,
-    "text": "## Known gaps"
-   },
-   {
-    "line": 57,
-    "text": ""
-   },
-   {
-    "line": 58,
-    "text": "- no associated paper identified."
-   },
-   {
-    "line": 59,
-    "text": "- skiprows 40 counted on the inspected header block (Header ... Exception Ch, 6 blank lines, 'Data'); a file with a different header length fails loudly (no CH columns selected)."
-   },
-   {
-    "line": 60,
-    "text": "- per-channel measured wavelengths (e.g. 700.6-704.6 / 826.5-827.3 nm) are mapped to the nominal 695/830 nm stated in 'Wave[nm]'."
-   },
-   {
-    "line": 61,
-    "text": "- signal unit not stated -> n/a; trailing Hitachi columns Mark (-> events, non-zero codes), Time (clock string), BodyMovement, RemovalMark, PreScan; only Mark is used (column names read from the run-1 file of sub-21, the inspection row was truncated)."
-   },
-   {
-    "line": 62,
-    "text": "- the sub<N>.7z/<n>.mat files are EEG (EEGLAB struct, 32 channels) and are excluded; header Name/ID fields are not copied. The raw EEG (BDF) of every fNIRS run is included (section 'EEG (added to this copy)')."
-   },
-   {
-    "line": 63,
-    "text": "- the release's own dataset_description.json states License CC0 while the figshare record states CC-BY-4.0; the repository licence is used."
-   },
-   {
-    "line": 64,
-    "text": "- probe holder 'Mode: 3x5' (source fnirs.json); no optode coordinates are provided."
-   },
-   {
-    "line": 65,
-    "text": ""
-   }
-  ],
-  "notes": [],
-  "receipts": [],
-  "signals_read": false,
-  "other_ids_untouched": true,
-  "warning": "No modality header/device value is silently corrected from a paper; manufacturer defaults may be wrong, disagreements are documentary."
- },
- "_paperenrich": {
-  "written_by": "enrichment pipeline (paper/report match)",
-  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
-  "withheld_paths": [],
-  "copy_licence": "CC-BY",
-  "quotes": "as matched",
-  "NIRSPlacementScheme_rule": {
-   "class": "none",
-   "why": "no placement facts"
+  "ethics": {
+    "committee": null,
+    "protocol_number": null,
+    "consent": null
   },
-  "cap_rule": "no holder fact"
- }
+  "name_check": {
+    "name": "EEG and fNIRS during visual image viewing (Li 2026)",
+    "mismatches": [],
+    "note": "no paper matched; name not checked automatically"
+  },
+  "recheck": {
+    "round": "2026-11-08 21:33 bounded stale round",
+    "inspection": "inspection record of this recheck (internal file, not part of this dataset)",
+    "root_actual": {
+      "subjects": 23,
+      "participant_rows": 23,
+      "modalities": {
+        "nirs": {
+          "recordings": 92,
+          "subjects": 23,
+          "values": {
+            "SamplingFrequency": {
+              "10.0": 92
+            },
+            "NIRSChannelCount": {
+              "44": 92
+            },
+            "NIRSSourceOptodeCount": {
+              "22": 92
+            },
+            "NIRSDetectorOptodeCount": {
+              "22": 92
+            },
+            "TaskName": {
+              "\"VI\"": 92
+            }
+          },
+          "examples": {
+            "SamplingFrequency": "sub-20/ses-01/nirs/sub-20_ses-01_task-VI_run-3_nirs.json",
+            "NIRSChannelCount": "sub-20/ses-01/nirs/sub-20_ses-01_task-VI_run-3_nirs.json",
+            "NIRSSourceOptodeCount": "sub-20/ses-01/nirs/sub-20_ses-01_task-VI_run-3_nirs.json",
+            "NIRSDetectorOptodeCount": "sub-20/ses-01/nirs/sub-20_ses-01_task-VI_run-3_nirs.json",
+            "TaskName": "sub-20/ses-01/nirs/sub-20_ses-01_task-VI_run-3_nirs.json"
+          }
+        },
+        "eeg": {
+          "recordings": 92,
+          "subjects": 23,
+          "values": {
+            "SamplingFrequency": {
+              "1000.0": 92
+            },
+            "Manufacturer": {
+              "\"BioSemi\"": 92
+            },
+            "ManufacturersModelName": {
+              "\"ActiveTwo\"": 92
+            },
+            "EEGChannelCount": {
+              "32": 92
+            },
+            "EEGReference": {
+              "\"CPz\"": 92
+            },
+            "TaskName": {
+              "\"VI\"": 92
+            }
+          },
+          "examples": {
+            "SamplingFrequency": "sub-20/ses-01/eeg/sub-20_ses-01_task-VI_run-1_eeg.json",
+            "Manufacturer": "sub-20/ses-01/eeg/sub-20_ses-01_task-VI_run-1_eeg.json",
+            "ManufacturersModelName": "sub-20/ses-01/eeg/sub-20_ses-01_task-VI_run-1_eeg.json",
+            "EEGChannelCount": "sub-20/ses-01/eeg/sub-20_ses-01_task-VI_run-1_eeg.json",
+            "EEGReference": "sub-20/ses-01/eeg/sub-20_ses-01_task-VI_run-1_eeg.json",
+            "TaskName": "sub-20/ses-01/eeg/sub-20_ses-01_task-VI_run-1_eeg.json"
+          }
+        }
+      },
+      "nirs_wavelengths": [
+        695.0,
+        830.0
+      ],
+      "nirs_pairs": {
+        "22": 92
+      },
+      "nirs_channel_rows": {
+        "44": 92
+      },
+      "nirs_channel_files": 92,
+      "short_rows": {},
+      "coordsystems": [
+        {
+          "system": "Other",
+          "units": "n/a",
+          "description": "The source file stores no optode positions; optodes.tsv coordinates are n/a.",
+          "files": 23
+        }
+      ],
+      "subject_modality_coverage": {
+        "all_nirs_subjects_have_eeg": true
+      }
+    },
+    "known_issues_and_gaps": [
+      {
+        "line": 42,
+        "text": "## Known issues"
+      },
+      {
+        "line": 43,
+        "text": ""
+      },
+      {
+        "line": 44,
+        "text": "- Raw light intensity as released contains zero or negative samples in 39 of 92 runs (95 of 4048 channel recordings; 1.5% of all samples). Light intensity is positive, so these are dark or disconnected channels, or values from which the device or export subtracted an offset; the release does not say which. The values are kept as released, so a logarithmic optical-density conversion is undefined for these samples."
+      },
+      {
+        "line": 45,
+        "text": ""
+      },
+      {
+        "line": 56,
+        "text": "## Known gaps"
+      },
+      {
+        "line": 57,
+        "text": ""
+      },
+      {
+        "line": 58,
+        "text": "- no associated paper identified."
+      },
+      {
+        "line": 59,
+        "text": "- skiprows 40 counted on the inspected header block (Header ... Exception Ch, 6 blank lines, 'Data'); a file with a different header length fails loudly (no CH columns selected)."
+      },
+      {
+        "line": 60,
+        "text": "- per-channel measured wavelengths (e.g. 700.6-704.6 / 826.5-827.3 nm) are mapped to the nominal 695/830 nm stated in 'Wave[nm]'."
+      },
+      {
+        "line": 61,
+        "text": "- signal unit not stated -> n/a; trailing Hitachi columns Mark (-> events, non-zero codes), Time (clock string), BodyMovement, RemovalMark, PreScan; only Mark is used (column names read from the run-1 file of sub-21, the inspection row was truncated)."
+      },
+      {
+        "line": 62,
+        "text": "- the sub<N>.7z/<n>.mat files are EEG (EEGLAB struct, 32 channels) and are excluded; header Name/ID fields are not copied. The raw EEG (BDF) of every fNIRS run is included (section 'EEG (added to this copy)')."
+      },
+      {
+        "line": 63,
+        "text": "- the release's own dataset_description.json states License CC0 while the figshare record states CC-BY-4.0; the repository licence is used."
+      },
+      {
+        "line": 64,
+        "text": "- probe holder 'Mode: 3x5' (source fnirs.json); no optode coordinates are provided."
+      },
+      {
+        "line": 65,
+        "text": ""
+      }
+    ],
+    "notes": [],
+    "receipts": [],
+    "signals_read": false,
+    "other_ids_untouched": true,
+    "warning": "No modality header/device value is silently corrected from a paper; manufacturer defaults may be wrong, disagreements are documentary."
+  },
+  "_paperenrich": {
+    "written_by": "enrichment pipeline (paper/report match)",
+    "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+    "withheld_paths": [],
+    "copy_licence": "CC-BY",
+    "quotes": "as matched",
+    "NIRSPlacementScheme_rule": {
+      "class": "none",
+      "why": "no placement facts"
+    },
+    "cap_rule": "no holder fact"
+  }
 }

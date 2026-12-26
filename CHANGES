@@ -1,11 +1,17 @@
-1.0.17 2026-12-02
+1.0.18	2026-12-26
+  - Pin Figshare v4 (10.6084/m9.figshare.30958199.v4), restore the registered title and creator, and cite the study approval.
+  - Document paired EEG and fNIRS runs, cue meanings, timing limitations and historical archive and plot coverage.
+  - Consolidate duplicate age fields, describe the optical system, clarify event codes and sanitize conversion records.
+  - Use the official CC-BY-4.0 license text.
+
+1.0.17	2026-12-02
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Name updated to "A Simultaneous EEG-fNIRS Dataset for Multi-class Visual Imagery Classification" (>=25 characters, verbatim title of the associated publication doi:10.1038/s41597-026-08421-7); README H1 updated to match.
   - Removed stale no-licence boilerplate from README (upstream CC-BY-4.0 licence confirmed) and updated code/README and code/qc/README to note that QC PNG plots are not included.
   - Version and DatasetVersion in dataset_description.json set to 1.0.17 (was 1.0.16).
   - No data file changed.
 
-1.0.16 2026-12-02
+1.0.16	2026-12-02
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: HowToAcknowledge citation.
   - Enrichment: README citation section.
@@ -14,68 +20,68 @@
   - Enrichment: removed 3 doc/image files.
   - Version in dataset_description.json set to 1.0.16 (was 1.0.15).
 
-1.0.15 2026-11-30
+1.0.15	2026-11-30
   - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included).
   - sourcedata/README: heading no longer calls this copy private.
   - No data file changed.
   - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
 
-1.0.14 2026-11-29
+1.0.14	2026-11-29
   - CHANGES rewritten in the BIDS layout: newest version first, one entry per version, each dated with the day it was first recorded in the repository history. No change description was removed.
   - Name set to "EEG-fNIRS视觉影像数据集", the title of the upstream record 10.6084/m9.figshare.30958199.v4 as its registry gives it (was "EEG-fNIRS Dataset for Visual Imagery (fNIRS part)"); README title set to match.
   - Version and DatasetVersion in dataset_description.json set to 1.0.14.
   - No data file changed.
 
-1.0.13 2026-11-28
+1.0.13	2026-11-28
   - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
   - No data value was changed; README and *_nirs.json sidecars document the above.
 
-1.0.12 2026-11-18
+1.0.12	2026-11-18
   - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
 
-1.0.11 2026-11-18
+1.0.11	2026-11-18
   - Version 1.0.11 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
 
-1.0.10 2026-11-18
+1.0.10	2026-11-18
 
-1.0.9 2026-11-17
+1.0.9	2026-11-17
   - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
 
-1.0.8 2026-11-14
+1.0.8	2026-11-14
   - Name changed to "fNIRS and EEG during visual imagery of a dog, a cup and a letter in young men (Li 2026)" (was "EEG and fNIRS during visual image viewing (Li 2026)"); README title updated to match
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
 
-1.0.7 2026-11-13
+1.0.7	2026-11-13
   - Paper-match notes: internal tool names and local paths removed; no fact, value or verdict changed.
 
-1.0.6 2026-11-12
+1.0.6	2026-11-12
   - Track 2 wave DCE follow-up (Bruno 2026-11-11), additions only: payload kinds that the earlier wave DCE commit did not add; nothing already in the deposit was changed.
   - 93 events.json file(s): Levels of the "trial_type" column added (558 code(s)); existing Levels kept.
   - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json, entry 1 of "followups" (the earlier record kept as it was).
 
-1.0.5 2026-11-11
+1.0.5	2026-11-11
   - Track 2 wave DCE enrichment (Bruno 2026-11-11), additions only: nothing already in the deposit was changed.
   - participants.tsv: column(s) handedness added from per-participant source tables; descriptions in participants.json.
   - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
 
-1.0.4 2026-11-08
+1.0.4	2026-11-08
   - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 69ffb5516a10; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
   - sourcedata/paper/ added: 10.6084_m9.figshare.30958199.v4.txt, LICENSE.txt (CC-BY).
   - *_nirs.json: ManufacturersModelName added to 92 sidecar files (descriptive fields stated by the repository record); no value from the data changed.
   - README Known issues: 2 disagreement(s) between the repository record and the data recorded; the data were kept.
 
-1.0.3 2026-11-08
+1.0.3	2026-11-08
   - Added EEG: 92 BioSemi BDF recordings (23 subjects, one per fNIRS run) under sub-*/ses-01/eeg/, copied from the per-subject archives with anonymised BDF headers; events from the release's EEG events.tsv (checked against the Status triggers); code/modalities/ (converter and per-run report); README section 'EEG (added to this copy)'; dataset_description GeneratedBy entry for the conversion.
 
-1.0.2 2026-11-05
+1.0.2	2026-11-05
   - code/ added: converter snapshot ca02b73ce3, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
   - code/qc/ added: unit check OK (raw (note): 9% of channels have non-positive samples, 7% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)); channel layout CONSISTENT, 1 outlier recordings.
   - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
   - Name changed to "EEG and fNIRS during visual image viewing (Li 2026)" (was "EEG-fNIRS Dataset for Visual Imagery (fNIRS part)").
 
-1.0.1 2026-11-05
+1.0.1	2026-11-05
   - README: new Known issues section (zero or negative raw-intensity samples counted, kept as released); data unchanged
 
-1.0.0 2026-11-05
+1.0.0	2026-11-05
   - Initial NEMAR deposit: BIDS-NIRS conversion of the public source release.
   - Privacy correction: identifying values masked in 23 file(s).

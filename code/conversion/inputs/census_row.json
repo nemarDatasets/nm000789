@@ -94,7 +94,7 @@
  "size_gb": "9.75",
  "checksums_available": "yes",
  "checksums_src": "repository checksums verified for 148 files at download",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/figshare/30958199",
+ "local_path": "./fnirs500-20261103/data/figshare/30958199",
  "mirrors": "10.6084/m9.figshare.30958199 (DataCite related); figshare:33412456 (content copy, 48/48 recordings)",
  "flags": "check: text mentions animals (dog)",
  "notes": "none",

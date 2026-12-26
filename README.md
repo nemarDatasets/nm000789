@@ -1,0 +1,35 @@
+# EEG-fNIRS视觉影像数据集
+
+This BIDS conversion contains simultaneous raw EEG and continuous-wave fNIRS from 23 participants performing visual imagery. Each participant completed four runs in one session. Each of the 92 runs has one BDF and one SNIRF recording.
+
+## Source
+
+Zhengshuang Li, [EEG-fNIRS视觉影像数据集](https://figshare.com/articles/dataset/EEG-fNIRS_Dataset_for_Visual_Imagery/30958199/4), Figshare v4, 2026. Dataset DOI https://doi.org/10.6084/m9.figshare.30958199.v4.
+
+The Figshare record lists one creator. The accompanying study is [A Simultaneous EEG-fNIRS Dataset for Multi-class Visual Imagery Classification](https://doi.org/10.1038/s41597-026-08421-7).
+
+The versioned DataCite record and the upstream README.txt specify [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We use those terms for this conversion despite the CC0 field in the source EEG metadata.
+
+## Recording scope and conversion
+
+The conversion used the raw runs in the 22 participant ZIP files and one participant 7z file with a hyphenated name. It copied 92 extensionless BioSemi recordings to BDF with anonymized headers and converted 92 optical CSV tables to SNIRF. The current tree excludes all source archives, the processed MATLAB and ICA files, source analysis scripts and template electrode coordinates. The conversion and quality checks are documented in the code directory.
+
+- EEG was recorded at 1000 Hz with a BioSemi ActiveTwo. Each file has 32 EEG channels in microvolts plus a Status trigger channel. The release specifies CPz as reference and Fpz as ground. Large DC offsets can affect analyses of the raw EEG.
+- The Hitachi ETG-one sampled at 10 Hz. The source describes eight emitters and seven detectors. The 22 measurement pairs at two nominal wavelengths (695 and 830 nm) yield 44 intensity channels per file. The CSV export lacks a physical pair map. SNIRF uses 22 numbered source and detector placeholders each to preserve channel order. Coordinates are unavailable. Intensity units are unspecified. Nonpositive samples in 39 runs need attention before logarithmic conversion.
+- The participant table contains one row per person. The source table combines age and hand in its header. The third and fourth fields give age and handedness respectively.
+
+## Tasks and timing
+
+Session 01 contains runs 1 through 4. Task VI means visual imagery. Each run has 30 cues, ten per image. The EEG trial labels A, cup and dog correspond to numeric values 1, 2 and 3. The optical trial labels use the numeric markers. Each modality has 2,760 event rows.
+
+EEG events come from the source event tables and optical events from the Mark column. The conversion report records full alignment after a constant time shift in 62 run pairs, partial alignment in 26 and poor alignment in four. Check timing before combining modalities.
+
+## Ethics
+
+The [study article](https://doi.org/10.1038/s41597-026-08421-7) states
+
+> This study was conducted in accordance with the Declaration of Helsinki and was approved by the Ethics Committee of Kunming University of Science and Technology (Approval No. KMUST-MEC-2023-029).
+
+## Earlier revisions
+
+The current tree contains no native archives or QC images. Earlier commits retain 24 7z archives. These include source EEG containers and have not been cleared for redistribution as part of this conversion. The three historical PNGs were generated during conversion from the CC BY 4.0 data. Visual and metadata review found channel counts, signal statistics and a channel variability heatmap with no names, faces or personal identifiers. They contain no third-party stimulus artwork.

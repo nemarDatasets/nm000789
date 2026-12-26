@@ -9,7 +9,7 @@
     "C": {
      "base": "d4c2632539933a3023218ac8caf4c4ccc9d66556",
      "json_sha256": "48416a538fb3c75ebd191ea0f7b9a81d48b9e4a9c4c1a24e343fc8110e567fda",
-     "path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/wave_c_1111/levels/nm000789.json",
+     "path": "./fnirs-bids-20261104/audit317/wave_c_1111/levels/nm000789.json",
      "ready_sha256": "83724a0d052905ee4ae3886f1554cb56f8fccb1361cd3d0d09f9a64e009a0608"
     }
    },
@@ -651,7 +651,7 @@
   "E": {
    "base": "f59c440acda7",
    "json_sha256": "7c24524ea3c0cd62a1865886fd255a35f233b6260ebc0833affc7a3d7472c526",
-   "path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/wave_e_1111/participants/nm000789.tsv",
+   "path": "./fnirs-bids-20261104/audit317/wave_e_1111/participants/nm000789.tsv",
    "ready_sha256": "5ed840e6c909e5bbbb9a4a4fafdb75b2922ee4330737d93aadf4b4c61245cfc6",
    "tsv_sha256": "f644872409ba57c32608baee5b004555f814adae95cc25dcbde3875c28a5b1df"
   }
