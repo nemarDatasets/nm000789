@@ -2,6 +2,7 @@
   - Restore git-annex symlinks for 92 BDF and 92 SNIRF recordings, preserving all recording keys.
   - Distinguish the current inventory from historical archives, plots, FIF and earlier SNIRF objects in the README.
   - Explain the difference between Figshare v4 electrode placement descriptions in the README and code/source_review/MATCH.md.
+  - Regenerate the light EEG NeuralReport with 92 recordings from 23 participants.
 
 1.0.19	2026-12-26
   - Add the study author and year to the short title and align the catalog creator with Figshare v4.
