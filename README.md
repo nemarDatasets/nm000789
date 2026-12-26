@@ -1,12 +1,12 @@
-# EEG-fNIRS视觉影像数据集
+# EEG-fNIRS视觉影像数据集 (Li et al., 2026)
 
-This BIDS conversion contains simultaneous raw EEG and continuous-wave fNIRS from 23 participants performing visual imagery. Each participant completed four runs in one session. Each of the 92 runs has one BDF and one SNIRF recording.
+This BIDS conversion contains simultaneous raw EEG and continuous-wave fNIRS from 23 participants performing visual imagery. Each participant completed four runs in one session. There are 184 recordings across both modalities. Each of the 92 runs has one BDF and one SNIRF recording.
 
 ## Source
 
 Zhengshuang Li, [EEG-fNIRS视觉影像数据集](https://figshare.com/articles/dataset/EEG-fNIRS_Dataset_for_Visual_Imagery/30958199/4), Figshare v4, 2026. Dataset DOI https://doi.org/10.6084/m9.figshare.30958199.v4.
 
-The Figshare record lists one creator. The accompanying study is [A Simultaneous EEG-fNIRS Dataset for Multi-class Visual Imagery Classification](https://doi.org/10.1038/s41597-026-08421-7).
+The Figshare record lists one creator, Zhengshuang Li. The author-year suffix refers to the study team. The accompanying study is [A Simultaneous EEG-fNIRS Dataset for Multi-class Visual Imagery Classification](https://doi.org/10.1038/s41597-026-08421-7).
 
 The versioned DataCite record and the upstream README.txt specify [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We use those terms for this conversion despite the CC0 field in the source EEG metadata.
 
@@ -14,8 +14,8 @@ The versioned DataCite record and the upstream README.txt specify [CC BY 4.0](ht
 
 The conversion used the raw runs in the 22 participant ZIP files and one participant 7z file with a hyphenated name. It copied 92 extensionless BioSemi recordings to BDF with anonymized headers and converted 92 optical CSV tables to SNIRF. The current tree excludes all source archives, the processed MATLAB and ICA files, source analysis scripts and template electrode coordinates. The conversion and quality checks are documented in the code directory.
 
-- EEG was recorded at 1000 Hz with a BioSemi ActiveTwo. Each file has 32 EEG channels in microvolts plus a Status trigger channel. The release specifies CPz as reference and Fpz as ground. Large DC offsets can affect analyses of the raw EEG.
-- The Hitachi ETG-one sampled at 10 Hz. The source describes eight emitters and seven detectors. The 22 measurement pairs at two nominal wavelengths (695 and 830 nm) yield 44 intensity channels per file. The CSV export lacks a physical pair map. SNIRF uses 22 numbered source and detector placeholders each to preserve channel order. Coordinates are unavailable. Intensity units are unspecified. Nonpositive samples in 39 runs need attention before logarithmic conversion.
+- EEG was recorded at 1000 Hz with a BioSemi ActiveTwo. Each BDF file has 33 channels, including 32 EEG channels in microvolts and one Status trigger channel. The release specifies CPz as reference and Fpz as ground. Large DC offsets can affect analyses of the raw EEG.
+- The Hitachi ETG-one sampled at 10 Hz. The source describes eight emitters and seven detectors. The 22 measurement pairs at two nominal wavelengths (695 and 830 nm) yield 44 channels per SNIRF file. The CSV export lacks a physical pair map. SNIRF uses 22 numbered source and detector placeholders each to preserve channel order. Coordinates are unavailable. Intensity units are unspecified. Nonpositive samples in 39 runs need attention before logarithmic conversion.
 - The participant table contains one row per person. The source table combines age and hand in its header. The third and fourth fields give age and handedness respectively.
 
 ## Tasks and timing

@@ -1,7 +1,7 @@
 # Review packet: figshare_30958199
 
 - cid: figshare:30958199 | family: table | census format: generic:csv; generic:mat | device: unknown | licence: CC-BY-4.0 | census hours 22.51 | census participants 23
-- BIDS tree: ./fnirs-bids-20261104/work/figshare_30958199/bids
+- BIDS tree: .
 - converter snapshot: ./fnirs-bids-20261104/code/fc1fc6c232/scripts/fnirs_bids (commit fc1fc6c232)
 - dataset config: ./fnirs-bids-20261104/code/fc1fc6c232/scripts/fnirs_bids/configs/figshare_30958199.json
 

@@ -1,0 +1,28 @@
+{
+  "source": {
+    "DOI": "10.6084/m9.figshare.30958199.v4",
+    "URL": "https://figshare.com/articles/dataset/EEG-fNIRS_Dataset_for_Visual_Imagery/30958199/4",
+    "Version": "4"
+  },
+  "creator": "Zhengshuang Li",
+  "study": "https://doi.org/10.1038/s41597-026-08421-7",
+  "approval": "This study was conducted in accordance with the Declaration of Helsinki and was approved by the Ethics Committee of Kunming University of Science and Technology (Approval No. KMUST-MEC-2023-029).",
+  "participants": 23,
+  "runs_per_participant": 4,
+  "EEG": {
+    "channels": 32,
+    "triggers": 1,
+    "sampling_hz": 1000,
+    "reference": "CPz"
+  },
+  "NIRS": {
+    "physical_sources": 8,
+    "physical_detectors": 7,
+    "measurement_pairs": 22,
+    "nominal_wavelengths_nm": [
+      695,
+      830
+    ],
+    "sampling_hz": 10
+  }
+}

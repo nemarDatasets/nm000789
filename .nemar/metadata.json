@@ -1,23 +1,13 @@
 {
   "version": "2.0",
   "pipeline_stage": "enriched",
-  "title": "EEG-fNIRS视觉影像数据集",
+  "title": "EEG-fNIRS视觉影像数据集 (Li et al., 2026)",
   "description": "This dataset provides simultaneous raw EEG and continuous-wave fNIRS recordings from 23 participants performing a visual imagery task (English title: 'EEG-fNIRS Dataset for Visual Imagery'). Each participant completed four runs in a single session, with 30 cues per run covering three imagery categories (A, cup, dog). EEG was acquired at 1000 Hz with 32 channels on a BioSemi ActiveTwo, and fNIRS at 10 Hz with a Hitachi ETG-one at 695 and 830 nm. The data are converted to BIDS, with BDF and SNIRF files. The associated article is 'A Simultaneous EEG-fNIRS Dataset for Multi-class Visual Imagery Classification' (Scientific Data, 2026).",
   "methods_description": "EEG was recorded with a BioSemi ActiveTwo at 1000 Hz (32 EEG channels plus a Status trigger channel; CPz reference, Fpz ground). fNIRS was recorded with a Hitachi ETG-one at 10 Hz using eight emitters and seven detectors, giving 22 measurement pairs at two wavelengths (44 intensity channels). Each participant completed four runs of 30 visual imagery cues, ten per image category.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
-    "Li Zhengshaung": {},
-    "Liu Yao": {},
-    "Gao Jing'ao": {},
-    "Huang Kaixin": {},
-    "Wang fan": {},
-    "Zhao Lei": {},
-    "Li Tianwen": {},
-    "Fu Yunfa": {},
-    "Zhengshuang Li": {
-      "orcid": "0009-0002-8370-112X"
-    }
+    "Zhengshuang Li": {}
   },
   "keywords": [
     {

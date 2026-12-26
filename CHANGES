@@ -1,3 +1,7 @@
+1.0.19	2026-12-26
+  - Add the study author and year to the short title and align the catalog creator with Figshare v4.
+  - Specify 184 recordings and per-file channel counts. Update conversion inputs and document source checks.
+
 1.0.18	2026-12-26
   - Pin Figshare v4 (10.6084/m9.figshare.30958199.v4), restore the registered title and creator, and cite the study approval.
   - Document paired EEG and fNIRS runs, cue meanings, timing limitations and historical archive and plot coverage.
@@ -21,7 +25,7 @@
   - Version in dataset_description.json set to 1.0.16 (was 1.0.15).
 
 1.0.15	2026-11-30
-  - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included).
+  - The README described the historical participant label table, since removed with the source files.
   - sourcedata/README: heading no longer calls this copy private.
   - No data file changed.
   - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
@@ -65,8 +69,8 @@
   - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
 
 1.0.4	2026-11-08
-  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 69ffb5516a10; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
-  - sourcedata/paper/ added: 10.6084_m9.figshare.30958199.v4.txt, LICENSE.txt (CC-BY).
+  - Compared the conversion with the release record and recorded the device and optode count differences.
+  - Added a source record excerpt and its license, later removed with the other source files.
   - *_nirs.json: ManufacturersModelName added to 92 sidecar files (descriptive fields stated by the repository record); no value from the data changed.
   - README Known issues: 2 disagreement(s) between the repository record and the data recorded; the data were kept.
 

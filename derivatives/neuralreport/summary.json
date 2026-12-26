@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-26T15:56:49+00:00",
   "dataset_id": "nm000789",
-  "dataset_title": "EEG-fNIRS\u89c6\u89c9\u5f71\u50cf\u6570\u636e\u96c6",
+  "dataset_title": "EEG-fNIRS视觉影像数据集 (Li et al., 2026)",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
   "tier": "light",

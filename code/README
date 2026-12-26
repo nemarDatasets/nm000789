@@ -10,3 +10,5 @@
 - summary.json: conversion summary written by the converter.
 
 These are historical conversion and review materials. Local paths, contact addresses and unrelated repository references have been removed or generalized. The source archives are available separately on Figshare.
+
+The recording inventory retains the source recording descriptors, participant table locations and extension counts consumed by the converter. The source_review directory documents the acquisition and channel checks for Figshare v4.

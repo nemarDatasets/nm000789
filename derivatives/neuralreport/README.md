@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `EEG-fNIRS视觉影像数据集`.
+Automated signal quality and feasibility summary for `EEG-fNIRS视觉影像数据集 (Li et al., 2026)`.
 
 - **QC Status**: PASSED
 - **Modality**: EEG
