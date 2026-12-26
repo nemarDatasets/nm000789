@@ -1,3 +1,6 @@
+1.0.21	2026-12-26
+  - Flag 25 optical channel entries across 12 runs for flat intervals or repeated extreme values and document the criteria in the channel tables.
+
 1.0.20	2026-12-26
   - Restore git-annex symlinks for 92 BDF and 92 SNIRF recordings, preserving all recording keys.
   - Distinguish the current inventory from historical archives, plots, FIF and earlier SNIRF objects in the README.

@@ -18,6 +18,8 @@ The conversion used the raw runs in the 22 participant ZIP files and one partici
 - The Hitachi ETG-one sampled at 10 Hz. The source describes eight emitters and seven detectors. The 22 measurement pairs at two nominal wavelengths (695 and 830 nm) yield 44 channels per SNIRF file. The CSV export lacks a physical pair map. SNIRF uses 22 numbered source and detector placeholders each to preserve channel order. Coordinates are unavailable. Intensity units are unspecified. Nonpositive samples in 39 runs need attention before logarithmic conversion.
 - The participant table contains one row per person. The source table combines age and hand in its header. The third and fourth fields give age and handedness respectively.
 
+Optical quality checks flagged 25 additional channel entries across 12 runs. The channel tables mark these as bad and describe the observed signal pattern. The recordings retain all samples.
+
 ## Tasks and timing
 
 Session 01 contains runs 1 through 4. Task VI means visual imagery. Each run has 30 cues, ten per image. The EEG trial labels A, cup and dog correspond to numeric values 1, 2 and 3. The optical trial labels use the numeric markers. Each modality has 2,760 event rows.
