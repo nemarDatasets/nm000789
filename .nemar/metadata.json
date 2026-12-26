@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG-fNIRS视觉影像数据集 (Li et al., 2026)",
-  "description": "Simultaneous raw EEG and continuous-wave fNIRS recordings from 23 participants performing a multi-class visual imagery task (three image classes, 30 cues per run, four runs per participant). EEG was acquired at 1000 Hz with a 32-channel BioSemi ActiveTwo system, and fNIRS at 10 Hz with a Hitachi ETG-one (44 channels at 695 and 830 nm). The data are a BIDS conversion of the public Figshare release, with 92 runs, each stored as a BDF and a SNIRF file.",
-  "methods_description": "EEG was recorded with a BioSemi ActiveTwo at 1000 Hz (32 EEG channels plus a Status trigger channel, CPz reference, Fpz ground). fNIRS was recorded with a Hitachi ETG-one at 10 Hz using 8 emitters and 7 detectors (22 measurement pairs, wavelengths 695 and 830 nm). Each participant completed four runs of 30 visual imagery cues, ten per image class.",
+  "description": "Simultaneous raw EEG and continuous-wave fNIRS recordings from 23 participants performing a visual imagery task. Each participant completed four runs in one session, with 30 cues per run covering three imagery classes (A, cup, dog). EEG was recorded with a 32-channel BioSemi ActiveTwo system and fNIRS with a Hitachi ETG-one, and the data are provided in BIDS format (BDF and SNIRF).",
+  "methods_description": "EEG was recorded at 1000 Hz with a BioSemi ActiveTwo (32 EEG channels plus a Status trigger channel, CPz reference, Fpz ground). fNIRS was recorded with a Hitachi ETG-one at 10 Hz using eight emitters and seven detectors, giving 22 measurement pairs at 695 and 830 nm (44 channels). Each of the four runs per participant contained 30 cues, ten per image.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,18 +19,31 @@
       "term": "fNIRS"
     },
     {
+      "term": "near-infrared spectroscopy"
+    },
+    {
       "term": "visual imagery"
+    },
+    {
+      "term": "multimodal"
     },
     {
       "term": "brain-computer interface"
     },
     {
-      "term": "multimodal neuroimaging"
-    },
-    {
       "term": "Electroencephalography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Imagination",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007092"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -76,5 +89,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "55e18fd31123bf75df147dcc2605d329e8c41d05962668612ca2edbe97908fb2"
+  "source_hash": "701fd830849c2ea529ecf37415ac6b4e2240753a50a505237b0398a639c94e68"
 }
