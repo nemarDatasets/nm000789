@@ -1,6 +1,7 @@
 1.0.22	2026-12-29
   - Marked 47 optical channel entries in 28 runs as bad (46 mostly zero or negative, 1 almost dark), with the reason in the channel tables; README updated. No recording changed.
   - Name: kept the title of the source and added an English description.
+  - README and code/: wording on file headers. No recording, channel or event file changed.
 
 1.0.21	2026-12-26
   - code/: neutral path in the deposit script (2026-12-28).

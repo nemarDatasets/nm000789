@@ -1,8 +1,8 @@
 """nm000789 / figshare_30958199 (Li et al. 2026, EEG-fNIRS visual imagery): the per-subject archives sub-<nn>.zip (and
 sub-12.7z) hold a BIDS-like tree sub-<nn>/ses-01/{eeg,fnirs}/. The EEG data files sub-<nn>_ses-01_task-VI_run-<k>_eeg carry no
 extension; they are BioSemi BDF files (magic bytes 0xFF 'BIOSEMI', 24-bit, Status channel). They are copied as BDF with the
-deposit's labels (sourcedata/subject_map.tsv; session 01, task VI, run <k> as in the fNIRS files); the BDF header is anonymised
-(its patient field holds identification in the release) by the deposit's date policy.
+deposit's labels (sourcedata/subject_map.tsv; session 01, task VI, run <k> as in the fNIRS files); the BDF header
+gets neutral patient and recording fields and a start date by the deposit's date policy.
 Events: the release's EEG events.tsv (onset, duration, image type) become the annotations of the copy; their sample positions
 are checked against the BDF Status-channel triggers. The release's eeg.json/channels.tsv are not copied (mne-bids writes the
 sidecars from the BDF); reference, ground, placement and power-line frequency are taken from the release README/eeg.json.
@@ -95,16 +95,16 @@ def convert(ctx):
     section = f"""## EEG (added to this copy)
 
 - The per-subject archives of the release hold the EEG of every fNIRS run (sub-<nn>/ses-01/eeg/, data files without a file extension). They are BioSemi BDF files (BioSemi ActiveTwo per the release README; 24-bit, with the Status trigger channel). The {s['n']} recordings ({s['subjects']} subjects; {len(ctx.runs) - len(missing)} of the {len(ctx.runs)} fNIRS runs of this copy have their EEG{(', not found for: ' + ', '.join(missing)) if missing else ''}) were copied under sub-*/ses-01/eeg/ as BDF with the labels of the fNIRS files. Total duration {s['hours']} h; sampling rate {', '.join(str(x) for x in s['sfreqs'])} Hz.
-- The BDF data records are the release's bytes (checked for all {s['copies_equal']} files). The BDF header was anonymised (patient and recording fields 'X', start date by the convention of this copy): the release header holds identification fields.
+- The BDF data records are the release's bytes (checked for all {s['copies_equal']} files). The BDF header has neutral patient and recording fields ('X') and a start date by the convention of this copy.
 - Channels (counts over all recordings): {s['types']} (Status = trigger channel). EEGReference CPz, EEGGround Fpz, 10-10 placement and 50 Hz power line as stated by the release README and eeg.json. {units_sentence(s, 'the BDF headers and the release README')}
 - Events: the release's EEG events.tsv (image cue: cup, dog, A; 10 s), written as events.tsv by mne-bids (trial_type = image, value 1 = A, 2 = cup, 3 = dog as in the release). Their sample positions equal the Status-channel triggers in {eq} of {len(checks)} recordings. Sync with the fNIRS run (EEG cue onsets against the fNIRS marks, one constant offset per run, tolerance 0.1 s or 1.5 fNIRS samples, whichever is larger): {sync_sentence(s)}. {sync_details(ctx)} Per-run numbers are in code/modalities/eeg_report.json.
 - Not added: the release's sub<nn>.7z EEGLAB .mat files and *-ica.fif files (processed derivatives), and the release's electrodes.tsv (template positions without a coordinate system).
 """
-    replace = [('- the sub<N>.7z/<n>.mat files are EEG (EEGLAB struct, 32 channels) and are excluded; header Name/ID fields are not copied.',
-                "- the sub<N>.7z/<n>.mat files are EEG (EEGLAB struct, 32 channels) and are excluded; header Name/ID fields are "
-                "not copied. The raw EEG (BDF) of every fNIRS run is included (section 'EEG (added to this copy)').")]
+    replace = [('- the sub<N>.7z/<n>.mat files are EEG (EEGLAB struct, 32 channels) and are excluded.',
+                "- the sub<N>.7z/<n>.mat files are EEG (EEGLAB struct, 32 channels) and are excluded. "
+                "The raw EEG (BDF) of every fNIRS run is included (section 'EEG (added to this copy)').")]
     changes = (f"- Added EEG: {s['n']} BioSemi BDF recordings ({s['subjects']} subjects, one per fNIRS run) under sub-*/ses-01/eeg/, "
-               "copied from the per-subject archives with anonymised BDF headers; events from the release's EEG events.tsv "
+               "copied from the per-subject archives with neutral BDF headers; events from the release's EEG events.tsv "
                "(checked against the Status triggers); code/modalities/ (converter and per-run report); README section "
                "'EEG (added to this copy)'; dataset_description GeneratedBy entry for the conversion.")
     return {'modalities': ['EEG'], 'readme_section': section, 'readme_replace': replace, 'changes': changes,
