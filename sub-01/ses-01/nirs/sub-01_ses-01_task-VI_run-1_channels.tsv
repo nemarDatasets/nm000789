@@ -1,11 +1,11 @@
 name	type	source	detector	wavelength_nominal	units	status	status_description
-S1_D1 695	NIRSCWAMPLITUDE	S1	D1	695.0	n/a	good	n/a
+S1_D1 695	NIRSCWAMPLITUDE	S1	D1	695.0	n/a	bad	no usable light: zero or negative in at least half of the samples
 S1_D1 830	NIRSCWAMPLITUDE	S1	D1	830.0	n/a	good	n/a
 S2_D2 695	NIRSCWAMPLITUDE	S2	D2	695.0	n/a	good	n/a
 S2_D2 830	NIRSCWAMPLITUDE	S2	D2	830.0	n/a	good	n/a
-S3_D3 695	NIRSCWAMPLITUDE	S3	D3	695.0	n/a	good	n/a
+S3_D3 695	NIRSCWAMPLITUDE	S3	D3	695.0	n/a	bad	no usable light: zero or negative in at least half of the samples
 S3_D3 830	NIRSCWAMPLITUDE	S3	D3	830.0	n/a	good	n/a
-S4_D4 695	NIRSCWAMPLITUDE	S4	D4	695.0	n/a	good	n/a
+S4_D4 695	NIRSCWAMPLITUDE	S4	D4	695.0	n/a	bad	no usable light: zero or negative in at least half of the samples
 S4_D4 830	NIRSCWAMPLITUDE	S4	D4	830.0	n/a	good	n/a
 S5_D5 695	NIRSCWAMPLITUDE	S5	D5	695.0	n/a	good	n/a
 S5_D5 830	NIRSCWAMPLITUDE	S5	D5	830.0	n/a	good	n/a

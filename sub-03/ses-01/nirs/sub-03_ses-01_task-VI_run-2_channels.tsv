@@ -34,12 +34,12 @@ S16_D16 830	NIRSCWAMPLITUDE	S16	D16	830.0	n/a	good	n/a
 S17_D17 695	NIRSCWAMPLITUDE	S17	D17	695.0	n/a	bad	Constant in over 20% of one-second windows
 S17_D17 830	NIRSCWAMPLITUDE	S17	D17	830.0	n/a	good	n/a
 S18_D18 695	NIRSCWAMPLITUDE	S18	D18	695.0	n/a	bad	Constant in over 20% of one-second windows. At least half of samples at one observed extreme
-S18_D18 830	NIRSCWAMPLITUDE	S18	D18	830.0	n/a	good	n/a
+S18_D18 830	NIRSCWAMPLITUDE	S18	D18	830.0	n/a	bad	no usable light: zero or negative in at least half of the samples
 S19_D19 695	NIRSCWAMPLITUDE	S19	D19	695.0	n/a	good	n/a
 S19_D19 830	NIRSCWAMPLITUDE	S19	D19	830.0	n/a	good	n/a
 S20_D20 695	NIRSCWAMPLITUDE	S20	D20	695.0	n/a	good	n/a
 S20_D20 830	NIRSCWAMPLITUDE	S20	D20	830.0	n/a	good	n/a
 S21_D21 695	NIRSCWAMPLITUDE	S21	D21	695.0	n/a	good	n/a
 S21_D21 830	NIRSCWAMPLITUDE	S21	D21	830.0	n/a	good	n/a
-S22_D22 695	NIRSCWAMPLITUDE	S22	D22	695.0	n/a	good	n/a
+S22_D22 695	NIRSCWAMPLITUDE	S22	D22	695.0	n/a	bad	no usable light: zero or negative in at least half of the samples
 S22_D22 830	NIRSCWAMPLITUDE	S22	D22	830.0	n/a	good	n/a

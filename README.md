@@ -1,4 +1,4 @@
-# EEG-fNIRS视觉影像数据集 (Li et al., 2026)
+# EEG-fNIRS视觉影像数据集 (Li et al., 2026): simultaneous EEG and fNIRS during visual imagery, 23 participants
 
 English title of the accompanying study: *A Simultaneous EEG-fNIRS Dataset for Multi-class Visual Imagery Classification*.
 
@@ -22,7 +22,7 @@ The conversion used the raw runs in the 22 participant ZIP files and one partici
 - The Hitachi ETG-one sampled at 10 Hz. The source describes eight emitters and seven detectors. The 22 measurement pairs at two nominal wavelengths (695 and 830 nm) yield 44 channels per SNIRF file. The CSV export lacks a physical pair map. SNIRF uses 22 numbered source and detector placeholders each to preserve channel order. Coordinates are unavailable. Intensity units are unspecified. Nonpositive samples in 39 runs need attention before logarithmic conversion.
 - The participant table contains one row per person. The source table combines age and hand in its header. The third and fourth fields give age and handedness respectively.
 
-Optical quality checks flagged 25 additional channel entries across 12 runs. The channel tables mark these as bad and describe the observed signal pattern. The recordings retain all samples.
+In the optical channel tables 72 channel entries across 33 runs are marked `bad`, with the reason. 25 of them are constant or stay at one extreme value. The other 47, in 28 runs of 11 participants, hold no usable light: 46 are zero or negative in at least half of the samples, and one is almost dark. Two more are weak and stay `good`, because the heartbeat test does not work in these runs: `S12_D12 695` in `sub-11` run 2 and `S18_D18 830` in `sub-12` run 3. The recordings retain all samples.
 
 ## Tasks and timing
 

@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-26T17:56:09+00:00",
   "dataset_id": "nm000789",
-  "dataset_title": "EEG-fNIRS视觉影像数据集 (Li et al., 2026)",
+  "dataset_title": "EEG-fNIRS视觉影像数据集 (Li et al., 2026): simultaneous EEG and fNIRS during visual imagery, 23 participants",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
   "tier": "light",
