@@ -1,4 +1,5 @@
 1.0.21	2026-12-26
+  - code/: neutral path in the deposit script (2026-12-28).
   - README and code/review/: wording on contents; this history shortened (2026-12-28).
   - Flagged 25 optical channel entries across 12 runs for flat intervals or repeated extreme values; criteria in the channel tables.
   - Marked EEG channel T7 of sub-01 bad in runs 2 to 4, with the reason in the channel tables.
