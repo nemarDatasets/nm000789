@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "EEG-fNIRS视觉影像数据集 (Li et al., 2026)",
-  "description": "A simultaneous EEG and continuous-wave fNIRS dataset from 23 participants performing visual imagery of three image classes (A, cup, dog). Each participant completed four runs in one session, giving 92 runs with paired BioSemi BDF and SNIRF recordings and 30 cues per run. The dataset supports multi-class visual imagery classification and multimodal EEG-fNIRS analysis.",
-  "methods_description": "EEG was recorded at 1000 Hz with a BioSemi ActiveTwo using 32 EEG channels plus a Status trigger channel, with CPz as reference and Fpz as ground. fNIRS was recorded with a Hitachi ETG-one at 10 Hz, using 22 measurement pairs at 695 and 830 nm (44 channels). Each run had 30 visual imagery cues, ten per image. Raw recordings were converted to BDF and SNIRF in a BIDS structure.",
+  "title": "EEG-fNIRS视觉影像数据集 (Li et al., 2026): simultaneous EEG and fNIRS during visual imagery, 23 participants",
+  "description": "Simultaneous raw EEG (32-channel BioSemi, 1000 Hz) and continuous-wave fNIRS (Hitachi ETG-one, 44 channels, 10 Hz) recorded from 23 participants performing multi-class visual imagery. Each participant completed four runs of 30 cues, ten per image category, and the BIDS conversion provides 92 BDF and 92 SNIRF recordings with event tables and quality annotations.",
+  "methods_description": "EEG was recorded with a BioSemi ActiveTwo at 1000 Hz (32 EEG channels plus a Status trigger channel, CPz reference, Fpz ground). fNIRS was recorded with a Hitachi ETG-one at 10 Hz using eight emitters and seven detectors (22 measurement pairs at 695 and 830 nm). Each participant completed four runs in one session of a visual imagery task with 30 cues per run.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,9 +28,7 @@
       "term": "brain-computer interface"
     },
     {
-      "term": "Imagination",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007092"
+      "term": "classification"
     }
   ],
   "related_identifiers": [
@@ -62,7 +60,7 @@
     "nirs"
   ],
   "sizes": [
-    "14.29 GB (322 files)"
+    "8.10 GB (185 files)"
   ],
   "formats": [
     ".bdf",
@@ -76,5 +74,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "0a6a07a21aff6d30c45a634ede6aa857def3d152903525de0c3765f397df88c0"
+  "source_hash": "7c43551a700c2711d9ce8107a9479e99b6c6989c2075cbbcddd1069663b6d3c2"
 }
