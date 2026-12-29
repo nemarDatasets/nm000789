@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG-fNIRS视觉影像数据集 (Li et al., 2026)",
-  "description": "A simultaneous EEG and continuous-wave fNIRS dataset recorded from 23 participants performing a multi-class visual imagery task (three imagery cues: A, cup, dog). Each participant completed four runs in one session, giving 92 runs with paired BioSemi BDF EEG (32 channels, 1000 Hz) and Hitachi ETG-one SNIRF (44 channels, 10 Hz) recordings. The data are converted to BIDS with event markers, channel quality annotations and conversion notes on cross-modal timing alignment.",
-  "methods_description": "EEG was recorded at 1000 Hz with a BioSemi ActiveTwo system (32 EEG channels plus a Status trigger channel; CPz reference, Fpz ground; 10-10 placement). Optical data were acquired with a Hitachi ETG-one continuous-wave fNIRS system at 10 Hz, with 22 measurement pairs at 695 and 830 nm. Each run contained 30 visual imagery cues, ten per image class.",
+  "description": "A simultaneous EEG and continuous-wave fNIRS dataset from 23 participants performing visual imagery of three image classes (A, cup, dog). Each participant completed four runs in one session, giving 92 runs with paired BioSemi BDF and SNIRF recordings and 30 cues per run. The dataset supports multi-class visual imagery classification and multimodal EEG-fNIRS analysis.",
+  "methods_description": "EEG was recorded at 1000 Hz with a BioSemi ActiveTwo using 32 EEG channels plus a Status trigger channel, with CPz as reference and Fpz as ground. fNIRS was recorded with a Hitachi ETG-one at 10 Hz, using 22 measurement pairs at 695 and 830 nm (44 channels). Each run had 30 visual imagery cues, ten per image. Raw recordings were converted to BDF and SNIRF in a BIDS structure.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,9 +26,6 @@
     },
     {
       "term": "brain-computer interface"
-    },
-    {
-      "term": "classification"
     },
     {
       "term": "Imagination",
@@ -79,5 +76,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "6d2a586b23b531317d48151df469fd78149dc7fabcc1657b1f719278f5617655"
+  "source_hash": "0a6a07a21aff6d30c45a634ede6aa857def3d152903525de0c3765f397df88c0"
 }
