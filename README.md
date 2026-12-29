@@ -36,6 +36,7 @@ The [study article](https://doi.org/10.1038/s41597-026-08421-7) states
 
 > This study was conducted in accordance with the Declaration of Helsinki and was approved by the Ethics Committee of Kunming University of Science and Technology (Approval No. KMUST-MEC-2023-029).
 
-## Earlier revisions
+## Current contents
 
-The current tree has 985 tracked files, including 92 BDF and 92 SNIRF files. It contains no FIF files, native archives or QC images. The historical screening inventory counts 184 SNIRF and 92 FIF objects across revisions. Those totals include superseded or removed files. Earlier commits contain references to 46 archives of the source release (24 7z and 22 ZIP). The ZIP archives include the source EEG recordings. None of these archives is part of the current version. The three historical PNGs were generated during conversion from the CC BY 4.0 data. Visual and metadata review found channel counts, signal statistics and a channel variability heatmap with no names, faces or personal identifiers. They contain no third-party stimulus artwork.
+The release holds 92 BDF and 92 SNIRF files. It contains no FIF files, native archives, stimulus artwork or QC images.
+

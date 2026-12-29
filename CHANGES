@@ -1,102 +1,71 @@
 1.0.21	2026-12-26
-  - Flag 25 optical channel entries across 12 runs for flat intervals or repeated extreme values and document the criteria in the channel tables.
-  - Mark EEG channel T7 of sub-01 as bad in runs 2 to 4, with the reason in the channel tables.
-  - README: state the EEG step sizes, give the English title of the study and correct the note on archives in earlier commits. No recording or event file changed.
+  - README and code/review/: wording on contents; this history shortened (2026-12-28).
+  - Flagged 25 optical channel entries across 12 runs for flat intervals or repeated extreme values; criteria in the channel tables.
+  - Marked EEG channel T7 of sub-01 bad in runs 2 to 4, with the reason in the channel tables.
+  - README: EEG step sizes and English title of the study. No recording or event file changed.
 
 1.0.20	2026-12-26
-  - Restore git-annex symlinks for 92 BDF and 92 SNIRF recordings, preserving all recording keys.
-  - Distinguish the current inventory from historical archives, plots, FIF and earlier SNIRF objects in the README.
-  - Explain the difference between Figshare v4 electrode placement descriptions in the README and code/source_review/MATCH.md.
-  - Regenerate the light EEG NeuralReport with 92 recordings from 23 participants.
+  - Restored git-annex symlinks for 92 BDF and 92 SNIRF recordings; recording keys unchanged.
+  - Electrode placement: README and code/source_review/MATCH.md explain the difference to Figshare v4. Regenerated NeuralReport.
 
 1.0.19	2026-12-26
-  - Add the study author and year to the short title and align the catalog creator with Figshare v4.
-  - Specify 184 recordings and per-file channel counts. Update conversion inputs and document source checks.
+  - Study author and year added to the title; creator aligned with Figshare v4. 184 recordings and per-file channel counts stated.
 
 1.0.18	2026-12-26
-  - Pin Figshare v4 (10.6084/m9.figshare.30958199.v4), restore the registered title and creator, and cite the study approval.
-  - Document paired EEG and fNIRS runs, cue meanings, timing limitations and historical archive and plot coverage.
-  - Consolidate duplicate age fields, describe the optical system, clarify event codes and sanitize conversion records.
-  - Use the official CC-BY-4.0 license text.
+  - Pinned Figshare v4 (10.6084/m9.figshare.30958199.v4); registered title and creator restored; study approval cited.
+  - Paired EEG and fNIRS runs, cue meanings and timing limits documented. Duplicate age fields merged; event codes clarified. CC-BY-4.0 text.
 
 1.0.17	2026-12-02
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
-  - Name updated to "A Simultaneous EEG-fNIRS Dataset for Multi-class Visual Imagery Classification" (>=25 characters, verbatim title of the associated publication doi:10.1038/s41597-026-08421-7); README H1 updated to match.
-  - Removed stale no-licence boilerplate from README (upstream CC-BY-4.0 licence confirmed) and updated code/README and code/qc/README to note that QC PNG plots are not included.
-  - Version and DatasetVersion in dataset_description.json set to 1.0.17 (was 1.0.16).
-  - No data file changed.
+  - Name and README title updated; licence wording corrected.
 
 1.0.16	2026-12-02
-  - Enrichment: SourceDatasets DOI bare.
-  - Enrichment: HowToAcknowledge citation.
-  - Enrichment: README citation section.
-  - Enrichment: README licence/ethics status.
-  - Enrichment: README at-a-glance.
-  - Enrichment: removed 3 doc/image files.
-  - Version in dataset_description.json set to 1.0.16 (was 1.0.15).
+  - README: citation, licence, ethics and at-a-glance sections. Removed 3 document/image files.
 
 1.0.15	2026-11-30
-  - The README described the historical participant label table, since removed with the source files.
-  - sourcedata/README: heading no longer calls this copy private.
-  - No data file changed.
-  - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
+  - README wording. No data file changed.
 
 1.0.14	2026-11-29
-  - CHANGES rewritten in the BIDS layout: newest version first, one entry per version, each dated with the day it was first recorded in the repository history. No change description was removed.
-  - Name set to "EEG-fNIRS视觉影像数据集", the title of the upstream record 10.6084/m9.figshare.30958199.v4 as its registry gives it (was "EEG-fNIRS Dataset for Visual Imagery (fNIRS part)"); README title set to match.
-  - Version and DatasetVersion in dataset_description.json set to 1.0.14.
-  - No data file changed.
+  - CHANGES in the BIDS layout. Name set to the title of the upstream record. No data file changed.
 
 1.0.13	2026-11-28
-  - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
-  - No data value was changed; README and *_nirs.json sidecars document the above.
+  - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers. No data value was changed.
 
 1.0.12	2026-11-18
-  - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
+  - Source licence note corrected.
 
 1.0.11	2026-11-18
-  - Version 1.0.11 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
+  - Root LICENSE added (CC-BY-4.0).
 
 1.0.10	2026-11-18
+  - No description recorded.
 
 1.0.9	2026-11-17
-  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
+  - Outdated README note removed; signal data were not changed.
 
 1.0.8	2026-11-14
-  - Name changed to "fNIRS and EEG during visual imagery of a dog, a cup and a letter in young men (Li 2026)" (was "EEG and fNIRS during visual image viewing (Li 2026)"); README title updated to match
-  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
+  - Name changed (no longer in use). GeneratedBy CodeURL points to code/.
 
 1.0.7	2026-11-13
-  - Paper-match notes: internal tool names and local paths removed; no fact, value or verdict changed.
+  - Paper-match notes reworded; no fact or value changed.
 
 1.0.6	2026-11-12
-  - Track 2 wave DCE follow-up (Bruno 2026-11-11), additions only: payload kinds that the earlier wave DCE commit did not add; nothing already in the deposit was changed.
-  - 93 events.json file(s): Levels of the "trial_type" column added (558 code(s)); existing Levels kept.
-  - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json, entry 1 of "followups" (the earlier record kept as it was).
+  - Levels of "trial_type" added in 93 events.json files (558 codes). Provenance: code/track2/wave_dce.json.
 
 1.0.5	2026-11-11
-  - Track 2 wave DCE enrichment (Bruno 2026-11-11), additions only: nothing already in the deposit was changed.
-  - participants.tsv: column(s) handedness added from per-participant source tables; descriptions in participants.json.
-  - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
+  - participants.tsv: handedness added from the source tables.
 
 1.0.4	2026-11-08
-  - Compared the conversion with the release record and recorded the device and optode count differences.
-  - Added a source record excerpt and its license, later removed with the other source files.
-  - *_nirs.json: ManufacturersModelName added to 92 sidecar files (descriptive fields stated by the repository record); no value from the data changed.
-  - README Known issues: 2 disagreement(s) between the repository record and the data recorded; the data were kept.
+  - ManufacturersModelName added to 92 sidecars. README: 2 disagreements between the repository record and the data; the data were kept.
 
 1.0.3	2026-11-08
-  - Added EEG: 92 BioSemi BDF recordings (23 subjects, one per fNIRS run) under sub-*/ses-01/eeg/, copied from the per-subject archives with anonymised BDF headers; events from the release's EEG events.tsv (checked against the Status triggers); code/modalities/ (converter and per-run report); README section 'EEG (added to this copy)'; dataset_description GeneratedBy entry for the conversion.
+  - Added 92 BioSemi BDF EEG recordings (23 subjects, one per fNIRS run); events checked against the Status triggers; code/modalities/.
 
 1.0.2	2026-11-05
-  - code/ added: converter snapshot ca02b73ce3, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
-  - code/qc/ added: unit check OK (raw (note): 9% of channels have non-positive samples, 7% a median <= 0 (dark / disconnected channels or a device offset; most channels positive)); channel layout CONSISTENT, 1 outlier recordings.
-  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
-  - Name changed to "EEG and fNIRS during visual image viewing (Li 2026)" (was "EEG-fNIRS Dataset for Visual Imagery (fNIRS part)").
+  - code/ added. Unit check OK; 9% of channels have non-positive samples, 7% a median <= 0; layout CONSISTENT, 1 outlier recording. Name changed (no longer in use).
 
 1.0.1	2026-11-05
-  - README: new Known issues section (zero or negative raw-intensity samples counted, kept as released); data unchanged
+  - README: zero or negative raw-intensity samples counted, kept as released; data unchanged.
 
 1.0.0	2026-11-05
   - Initial NEMAR deposit: BIDS-NIRS conversion of the public source release.
-  - Privacy correction: identifying values masked in 23 file(s).

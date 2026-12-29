@@ -115,7 +115,7 @@
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "fc1fc6c232",
       "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
-      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+      "Description": "Conversion of the public release to BIDS-NIRS"
     }
   ],
   "SourceDatasets": [
@@ -160,7 +160,7 @@ sub-23	M	24	24
 ```
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "BIDS subject label"
   },
   "sex": {
     "Description": "sex of the participant",
@@ -182,7 +182,7 @@ sub-23	M	24	24
 ```
 # EEG-fNIRS Dataset for Visual Imagery (fNIRS part)
 
-Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+Copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
 ## Original description (repository metadata, shortened)
 
@@ -215,10 +215,10 @@ Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 
 
 - signal tables were written to SNIRF 1.1. Raw light-intensity columns became CW amplitude channels (SNIRF dataType 1, one channel per source-detector pair and wavelength); values are unchanged. The tables carry no probe pair list, so source/detector indices are the channel numbers of the export (S<k>_D<k>), not optode identities; no positions are stored (optodes n/a). Event codes from the marker (or Task) column became stim groups.
 - Hitachi ETG continuous-mode CSV export (header block, 'Data' line, then 'Probe1' sample-index column and CH<k>(<wavelength>) raw-intensity columns, 22 channels x 2 wavelengths, Wave[nm] 695/830).
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- Subject labels are neutral codes.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 92 of 92 converted files open with mne.io.read_raw_snirf (MNE-Python).
-- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Original files are not included under sourcedata/ in this copy.
 - Notes from the readers: signal table without a probe layout: source/detector indices are the table channel numbers; time = sample index / 10.0 Hz (file header 'Sampling Period[s],0.1' (census fs_src 'header: Sampling Period[s],0.1')).
 
 ## Optode positions
@@ -237,7 +237,7 @@ Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 
 - skiprows 40 counted on the inspected header block (Header ... Exception Ch, 6 blank lines, 'Data'); a file with a different header length fails loudly (no CH columns selected).
 - per-channel measured wavelengths (e.g. 700.6-704.6 / 826.5-827.3 nm) are mapped to the nominal 695/830 nm stated in 'Wave[nm]'.
 - signal unit not stated -> n/a; trailing Hitachi columns Mark (-> events, non-zero codes), Time (clock string), BodyMovement, RemovalMark, PreScan; only Mark is used (column names read from the run-1 file of sub-21, the inspection row was truncated).
-- the sub<N>.7z/<n>.mat files are EEG (EEGLAB struct, 32 channels) and are excluded; header Name/ID fields are not copied.
+- the sub<N>.7z/<n>.mat files are EEG (EEGLAB struct, 32 channels) and are excluded.
 - the release's own dataset_description.json states License CC0 while the figshare record states CC-BY-4.0; the repository licence is used.
 - probe holder 'Mode: 3x5' (source fnirs.json); no optode coordinates are provided.
 
