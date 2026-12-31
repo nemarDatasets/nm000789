@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG-fNIRS视觉影像数据集 (Li et al., 2026): simultaneous EEG and fNIRS during visual imagery, 23 participants",
-  "description": "This dataset provides simultaneous EEG (32-channel BioSemi, 1000 Hz) and continuous-wave fNIRS (Hitachi ETG-one, 44 channels at 10 Hz) recordings from 23 participants performing visual imagery. Each participant completed four runs in one session, with 30 cues per run covering three imagery classes (A, cup, dog). The data are intended for multi-class visual imagery classification and multimodal EEG-fNIRS research, and are converted to BIDS with BDF and SNIRF files.",
-  "methods_description": "EEG was recorded with a BioSemi ActiveTwo at 1000 Hz using 32 EEG channels plus a Status trigger channel (CPz reference, Fpz ground, 10-10 placement). fNIRS was recorded with a Hitachi ETG-one at 10 Hz with eight emitters and seven detectors, giving 22 measurement pairs at 695 and 830 nm. Participants performed cued visual imagery of three images across four runs of 30 trials each.",
+  "description": "This dataset contains simultaneous raw EEG (BioSemi, 32 channels, 1000 Hz) and continuous-wave fNIRS (Hitachi ETG-one, 44 channels, 10 Hz) recordings from 23 participants performing visual imagery of three image categories. Each participant completed four runs of 30 cues in one session, giving 92 runs with paired BDF and SNIRF files. It supports multi-class visual imagery classification and multimodal EEG-fNIRS analysis. Known caveats: event alignment between EEG and fNIRS is full after a constant shift in 62 run pairs, partial in 26 and poor in four. Some fNIRS channels are marked bad (no usable light or constant signal). Twelve EEG files have coarse quantization steps larger than 1 microvolt.",
+  "methods_description": "EEG was recorded with a BioSemi ActiveTwo at 1000 Hz using 32 electrodes (CPz reference, Fpz ground). fNIRS was recorded with a Hitachi ETG-one at 10 Hz using eight emitters and seven detectors, giving 22 measurement pairs at 695 and 830 nm. Participants performed a visual imagery task with 30 cues per run (ten per image) over four runs. The raw data were converted to BIDS, with EEG kept as BDF and the optical CSV tables converted to SNIRF.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -22,29 +22,26 @@
       "term": "visual imagery"
     },
     {
+      "term": "mental imagery"
+    },
+    {
+      "term": "classification"
+    },
+    {
       "term": "multimodal"
     },
     {
       "term": "brain-computer interface"
     },
     {
-      "term": "classification"
-    },
-    {
       "term": "Electroencephalography",
-      "subject_scheme": "MeSH"
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Imagination",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH"
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -90,5 +87,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "5fa5ee070c199e6a29e8ece401f300fa7c814a5e2eba7da06d760f71f1a886f0"
+  "source_hash": "352d45cc7d0f9dd29b956f770f90249af9bc50a4b2ae75134a8e249ad5a2887a"
 }
