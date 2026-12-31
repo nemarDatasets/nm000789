@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000789-blue)](https://doi.org/10.82901/nemar.nm000789)
+
 # EEG-fNIRS视觉影像数据集 (Li et al., 2026): simultaneous EEG and fNIRS during visual imagery, 23 participants
 
 English title of the accompanying study: *A Simultaneous EEG-fNIRS Dataset for Multi-class Visual Imagery Classification*.
