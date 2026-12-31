@@ -35,5 +35,6 @@
   "Version": "1.0.22",
   "EthicsApprovals": [
     "This study was conducted in accordance with the Declaration of Helsinki and was approved by the Ethics Committee of Kunming University of Science and Technology (Approval No. KMUST-MEC-2023-029)."
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm000789"
 }
